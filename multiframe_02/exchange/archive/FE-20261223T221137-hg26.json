@@ -1,0 +1,72 @@
+{
+ "entry": "FE-20261223T221137-hg26",
+ "comment": "Cayenne Centre, Apr 2027, Budget, -21 EUR",
+ "rows": [
+  {
+   "store": "CAY",
+   "family": "HOME",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 7129,
+   "units": 1066,
+   "costLC": 4885
+  },
+  {
+   "store": "CAY",
+   "family": "LESS",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 3843,
+   "units": 590,
+   "costLC": 2646
+  },
+  {
+   "store": "CAY",
+   "family": "PAP",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 1735,
+   "units": 502,
+   "costLC": 1267
+  },
+  {
+   "store": "CAY",
+   "family": "SKIN",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 3393,
+   "units": 676,
+   "costLC": 2033
+  },
+  {
+   "store": "CAY",
+   "family": "HAIR",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 2773,
+   "units": 588,
+   "costLC": 1785
+  },
+  {
+   "store": "CAY",
+   "family": "DEO",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 2914,
+   "units": 605,
+   "costLC": 1804
+  },
+  {
+   "store": "CAY",
+   "family": "BAIN",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 2139,
+   "units": 519,
+   "costLC": 1367
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "1f929454046f9a9c0704e44012dca7f56f1356dc",
+ "status": "Loaded"
+}
