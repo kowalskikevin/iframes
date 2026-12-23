@@ -1,0 +1,72 @@
+{
+ "entry": "FE-20261223T213624-5368",
+ "comment": "Rennes Colombier, Dec 2026, Budget, +12345 EUR",
+ "rows": [
+  {
+   "store": "RNS",
+   "family": "HOME",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 9395,
+   "units": 1616,
+   "costLC": 6430
+  },
+  {
+   "store": "RNS",
+   "family": "LESS",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 6762,
+   "units": 1245,
+   "costLC": 4696
+  },
+  {
+   "store": "RNS",
+   "family": "PAP",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 2457,
+   "units": 835,
+   "costLC": 1843
+  },
+  {
+   "store": "RNS",
+   "family": "SKIN",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 7073,
+   "units": 1666,
+   "costLC": 4432
+  },
+  {
+   "store": "RNS",
+   "family": "HAIR",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 4884,
+   "units": 1222,
+   "costLC": 3222
+  },
+  {
+   "store": "RNS",
+   "family": "DEO",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 3402,
+   "units": 831,
+   "costLC": 2202
+  },
+  {
+   "store": "RNS",
+   "family": "BAIN",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 4192,
+   "units": 1140,
+   "costLC": 2915
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "c4a292024105e146a51721eff5a4c6ebcdd0b47b",
+ "status": "Loaded"
+}
