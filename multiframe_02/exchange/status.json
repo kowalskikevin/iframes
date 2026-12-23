@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-23T22:15:23Z",
+ "updatedAt": "2026-12-23T22:18:17Z",
  "entries": [
+  {
+   "entry": "FE-20261223T222200-e012",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51451339719",
+   "user": "kowalskikevin",
+   "commit": "c7081c2819c2879b948aacabc5a6934bbf579dab",
+   "enteredAt": "2026-12-23 22:16:56",
+   "comment": "Test error: Closed month Nov.26, second retest",
+   "status": "Rejected: missing or closed",
+   "loadedAt": "",
+   "rowsSent": "1",
+   "rowsLoaded": "0"
+  },
+  {
+   "entry": "FE-20261223T222100-rst4",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51451339719",
+   "user": "kowalskikevin",
+   "commit": "c7081c2819c2879b948aacabc5a6934bbf579dab",
+   "enteredAt": "2026-12-23 22:16:56",
+   "comment": "Test campaign: back to the starting values, part 2",
+   "status": "Loaded",
+   "loadedAt": "23/12/2026 23:17:50",
+   "rowsSent": "861",
+   "rowsLoaded": "861"
+  },
+  {
+   "entry": "FE-20261223T222000-rst3",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51451339719",
+   "user": "kowalskikevin",
+   "commit": "c7081c2819c2879b948aacabc5a6934bbf579dab",
+   "enteredAt": "2026-12-23 22:16:56",
+   "comment": "Test campaign: back to the starting values, part 1",
+   "status": "Loaded",
+   "loadedAt": "23/12/2026 23:17:28",
+   "rowsSent": "862",
+   "rowsLoaded": "862"
+  },
   {
    "entry": "FE-20261223T221500-e011",
    "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51450467919",
@@ -929,5 +965,5 @@
    "rowsLoaded": "7"
   }
  ],
- "liveAt": "2026-12-23T22:15:25Z"
+ "liveAt": "2026-12-23T22:18:19Z"
 }
