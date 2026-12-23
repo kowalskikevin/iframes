@@ -1,0 +1,81 @@
+{
+ "entry": "FE-20261223T213635-dzny",
+ "comment": "Barcelona Diagonal, Nov 2027, Custom, +60 EUR",
+ "rows": [
+  {
+   "store": "BCN",
+   "family": "HOME",
+   "month": "202711",
+   "scenario": "FC_CUSTOM",
+   "salesLC": 21905,
+   "units": 4177,
+   "costLC": 14955
+  },
+  {
+   "store": "BCN",
+   "family": "LESS",
+   "month": "202711",
+   "scenario": "FC_CUSTOM",
+   "salesLC": 14340,
+   "units": 2840,
+   "costLC": 9726
+  },
+  {
+   "store": "BCN",
+   "family": "PAP",
+   "month": "202711",
+   "scenario": "FC_CUSTOM",
+   "salesLC": 11014,
+   "units": 4198,
+   "costLC": 8207
+  },
+  {
+   "store": "BCN",
+   "family": "SKIN",
+   "month": "202711",
+   "scenario": "FC_CUSTOM",
+   "salesLC": 12439,
+   "units": 3319,
+   "costLC": 7070
+  },
+  {
+   "store": "BCN",
+   "family": "HAIR",
+   "month": "202711",
+   "scenario": "FC_CUSTOM",
+   "salesLC": 8413,
+   "units": 2336,
+   "costLC": 5184
+  },
+  {
+   "store": "BCN",
+   "family": "DEO",
+   "month": "202711",
+   "scenario": "FC_CUSTOM",
+   "salesLC": 8284,
+   "units": 2291,
+   "costLC": 5308
+  },
+  {
+   "store": "BCN",
+   "family": "BAIN",
+   "month": "202711",
+   "scenario": "FC_CUSTOM",
+   "salesLC": 7185,
+   "units": 2228,
+   "costLC": 4809
+  },
+  {
+   "store": "BCN",
+   "family": "RAS",
+   "month": "202711",
+   "scenario": "FC_CUSTOM",
+   "salesLC": 3830,
+   "units": 976,
+   "costLC": 2265
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "c4a292024105e146a51721eff5a4c6ebcdd0b47b",
+ "status": "Loaded"
+}
