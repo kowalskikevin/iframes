@@ -9451,12 +9451,12 @@ var BSY_TEXT={
     bs_prev:'{s} · {p}: {a} → {b} ({n} cells). Units and cost follow, at constant price and margin rate.',bs_lock:'This store is locked in the forecast workflow: no entry on this version.',bs_zero:'Enter an amount different from zero, for example 100 or -100.',bs_neg:'The decrease is larger than the current value.',
     bs_tok:'GitHub token',bs_tok_ph:'Fine-grained token, repository iframes, Contents: read and write',bs_conn:'Connect',bs_as:'Connected as {u}',bs_off:'Disconnect',bs_tok_note:'Kept in this tab only. It identifies the user in the audit.',bs_bad_tok:'GitHub refused this token.',
     bs_send:'Send to Board',bs_ref:'Refresh from Board',bs_sending:'Sending the entry to GitHub',bs_wait:'Entry {e} sent. Waiting for Board ({s} s)',bs_late:'No answer from Board yet. The entry stays in the queue: use Refresh from Board later.',bs_done:'Board answered: {s}',bs_fail:'The entry was not sent: {m}',
-    bs_live:'Board values applied: {n} cells, published {d}',bs_nolive:'No value published by Board yet.',bs_hist:'Last entries (audit read from Board)',bs_when:'Entered (UTC)',bs_who:'User',bs_what:'Entry',bs_stat:'Status',bs_rows:'Rows loaded',bs_none:'No entry yet.'},
+    bs_live:'Board values applied: {n} cells, published {d}',bs_nolive:'No value published by Board yet.',bs_hist:'Last entries (audit read from Board)',bs_when:'Entered',bs_who:'User',bs_what:'Entry',bs_stat:'Status',bs_rows:'Rows loaded',bs_none:'No entry yet.'},
   fr:{bs_title:'Saisie envoyée à Board',bs_sub:'Écrite dans BF_MultiFrame_V2, puis relue depuis Board',bs_ver:'Version',bs_site:'Magasin',bs_per:'Période',bs_amt:'Variation en EUR',bs_note:'Commentaire',bs_year:'Année {y}',
     bs_prev:'{s} · {p} : {a} → {b} ({n} cellules). Unités et coût suivent, à prix et taux de marge constants.',bs_lock:'Ce magasin est verrouillé dans le workflow du forecast : pas de saisie sur cette version.',bs_zero:'Saisissez un montant différent de zéro, par exemple 100 ou -100.',bs_neg:'La baisse dépasse la valeur actuelle.',
     bs_tok:'Jeton GitHub',bs_tok_ph:'Jeton fine-grained, dépôt iframes, Contents : lecture et écriture',bs_conn:'Se connecter',bs_as:'Connecté : {u}',bs_off:'Se déconnecter',bs_tok_note:'Conservé dans cet onglet seulement. Il identifie l’utilisateur dans l’audit.',bs_bad_tok:'GitHub a refusé ce jeton.',
     bs_send:'Envoyer à Board',bs_ref:'Rafraîchir depuis Board',bs_sending:'Envoi de la saisie à GitHub',bs_wait:'Saisie {e} envoyée. Attente de Board ({s} s)',bs_late:'Pas encore de réponse de Board. La saisie reste dans la file : utilisez Rafraîchir depuis Board plus tard.',bs_done:'Réponse de Board : {s}',bs_fail:'La saisie n’est pas partie : {m}',
-    bs_live:'Valeurs Board appliquées : {n} cellules, publiées le {d}',bs_nolive:'Aucune valeur publiée par Board pour le moment.',bs_hist:'Dernières saisies (audit lu depuis Board)',bs_when:'Saisie (UTC)',bs_who:'Utilisateur',bs_what:'Saisie',bs_stat:'Statut',bs_rows:'Lignes chargées',bs_none:'Aucune saisie pour le moment.'}
+    bs_live:'Valeurs Board appliquées : {n} cellules, publiées le {d}',bs_nolive:'Aucune valeur publiée par Board pour le moment.',bs_hist:'Dernières saisies (audit lu depuis Board)',bs_when:'Date',bs_who:'Utilisateur',bs_what:'Saisie',bs_stat:'Statut',bs_rows:'Lignes chargées',bs_none:'Aucune saisie pour le moment.'}
 };
 Object.keys(I18N).forEach(function(l){Object.assign(I18N[l],BSY_TEXT[l]||BSY_TEXT.en);});
 try{BSY.tok=sessionStorage.getItem('bsy_t')||null;BSY.who=sessionStorage.getItem('bsy_w')||null;}catch(e){}
@@ -9481,7 +9481,8 @@ function bsySet(sc,s,f,mi,lc,u,cl){
 function bsyApply(j){var n=0;(j&&j.rows||[]).forEach(function(r){var s=SIDX[r[0]],f=FIDX[r[1]],mi=mIndex(r[2]);if(s==null||f==null||mi<0||['BU','FC_CUSTOM'].indexOf(r[3])<0||!isNum(r[4])||!isNum(r[5])||!isNum(r[6]))return;if(bsySet(r[3],s,f,mi,r[4],r[5],r[6]))n++;});
   BSY.cells=n;BSY.liveAt=j&&j.updatedAt||null;if(n){plCacheReset();rebuildSim();}return n;}
 function bsyRefresh(fresh){return Promise.all([(fresh?bsyRead:bsyRaw)('live.json'),(fresh?bsyRead:bsyRaw)('status.json')]).then(function(a){bsyApply(a[0]);BSY.st=a[1];return a;});}
-function bsyStart(){bsyRefresh(false).then(function(){if(BSY.cells||state.screen==='forecast')refresh();}).catch(function(){});}
+/* à l'ouverture : API GitHub (valeurs fraîches), sinon fichier brut (jusqu'à 5 minutes de cache) si la limite horaire est atteinte */
+function bsyStart(){bsyRefresh(true).catch(function(){return bsyRefresh(false);}).then(function(){if(BSY.cells||state.screen==='forecast')refresh();}).catch(function(){});}
 
 /* répartition : montant entier en EUR, au prorata, plus fort reste ; la somme est exacte */
 function bsyPlan(){

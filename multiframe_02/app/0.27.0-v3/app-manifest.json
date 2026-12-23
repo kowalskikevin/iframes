@@ -2,13 +2,13 @@
  "schema": "board-framy/app@1",
  "frame": "board-international",
  "version": "0.27.0",
- "builtAt": "2026-12-23T20:23:54.000Z",
+ "builtAt": "2026-12-23T21:06:01.000Z",
  "entry": "index.html",
  "files": [
   {
    "name": "index.html",
-   "bytes": 3163454,
-   "sha256": "aeced17cf567cb9d537e5c6106da02cb1691ec249896bdbbf4b0c4fdbac39ffc"
+   "bytes": 3163622,
+   "sha256": "52b459264741952309cadcbffa721f9b9ba4a7052ed5f30c5b6783397e9d471b"
   },
   {
    "name": "assets/worker-assets.zip",
