@@ -1,4 +1,4 @@
-# Page de test Web Viewer, version 0.1.0 (23/12/2026)
+# Page de test Web Viewer, version 0.2.0 (23/12/2026)
 
 But : vérifier qu'une page publiée depuis un dépôt GitHub privé par Azure Static Web Apps s'affiche dans un Web Viewer Board, lit un CSV et reçoit la sélection de l'écran. Ce n'est pas une frame métier. Toutes les données sont fictives.
 
@@ -23,7 +23,15 @@ Grain : marché, mois, scénario. Séparateur `;`, UTF-8.
 
 ## Paramètres d'URL
 
-`?market=FR&month=202609&scenario=ACT`. Chacun est facultatif et accepte un seul membre. Pour le marché et le scénario, la page accepte le code ou le libellé et indique lequel elle a reçu. Une valeur inconnue n'affiche aucune donnée.
+`?market=FR&month=202609&scenario=ACT`. Chacun est facultatif et accepte un ou plusieurs membres séparés par une virgule, avec ou sans espace, comme Board les envoie : `?market=FR, DE&month=202609&scenario=ACT`. Pour le marché et le scénario, la page accepte le code ou le libellé.
+
+| Valeur reçue | Comportement |
+|---|---|
+| `FR, DE` | Données des deux marchés |
+| `All` | Tous les membres du fichier |
+| `FR, XX` | Données de FR, et XX signalé en rouge |
+| `XX` ou valeur vide | Aucune donnée |
+| `12/84` | Aucune donnée : Board a envoyé un nombre de membres et non leurs codes |
 
 Ce filtre ne protège pas les données : toute personne qui a l'URL du site peut télécharger le CSV complet.
 
@@ -42,8 +50,14 @@ Ce filtre ne protège pas les données : toute personne qui a l'URL du site peut
 | Mettre cette URL dans un Web Viewer | « Page intégrée dans un autre écran », 1 ligne |
 | Construire l'URL avec la sélection Board, puis changer de marché | La page suit la sélection et affiche la valeur reçue |
 
-## Tests exécutés le 23/12/2026
+## Tests exécutés le 23/12/2026 (version 0.1.0)
 
 En local, avec Chromium sans interface, hors d'Azure et hors de Board : sans paramètre, avec codes, avec libellés, marché inconnu, marché vide, mois sans données, texte HTML dans l'URL, page dans l'iframe d'un autre site, CSV absent. Les 9 cas donnent le résultat attendu.
 
 Non testé : publication Azure, Web Viewer Board, valeurs réellement envoyées par les Substitution Formulas.
+
+## Tests exécutés le 23/12/2026 (version 0.2.0)
+
+En local, avec Chromium sans interface : 13 URL, dont `FR, DE`, plusieurs mois et scénarios, `All`, `FR, XX`, valeur vide, `12/84`, `@Market` et du texte HTML. Les 13 cas donnent le résultat attendu.
+
+Non testé : la version 0.2.0 dans le Web Viewer Board, et les valeurs que Board envoie réellement pour `All` et au-delà de 10 membres.
