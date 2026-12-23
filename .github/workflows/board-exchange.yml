@@ -120,6 +120,12 @@ jobs:
             const rows = (await query('Frame_Live_Values')).map(r => [get(r, 'Store'), get(r, 'Family'), String(get(r, 'Month')), get(r, 'Scenario'), get(r, 'salesLC'), get(r, 'units'), get(r, 'costLC')]);
             await write('live.json', { updatedAt: now(), columns: ['store', 'family', 'month', 'scenario', 'salesLC', 'units', 'costLC'], rows }, 'Exchange: live values');
             console.log('live values', rows.length); st.liveAt = now();
+            // Entries typed in Board: listed for the frame without the name of the user (public repository); the name stays in the Board audit.
+            const known = new Set(st.entries.map(x => x.entry));
+            for (const r of (await query('Frame_Entries')).filter(r => /^BE-/.test(get(r, 'Frame Entry') || '')).slice(-20)) {
+              const id = get(r, 'Frame Entry'); if (known.has(id)) continue;
+              put({ entry: id, user: 'Board user', enteredAt: get(r, 'enteredAt'), comment: 'Budget entry screen (Board)', status: get(r, 'status') || '', loadedAt: get(r, 'loadedAt'), rowsSent: get(r, 'rowsSent'), rowsLoaded: get(r, 'rowsLoaded'), runUrl });
+            }
           } catch (err) { console.error(err.message); st.liveError = text(err.message, 160); failed = true; }
           await write('status.json', st, 'Exchange: status');
           process.exit(failed ? 1 : 0);
