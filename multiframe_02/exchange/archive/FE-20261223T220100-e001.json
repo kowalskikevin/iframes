@@ -1,0 +1,18 @@
+{
+ "entry": "FE-20261223T220100-e001",
+ "comment": "Test error: Entry on Actual",
+ "rows": [
+  {
+   "store": "OSL",
+   "family": "HOME",
+   "month": "202705",
+   "scenario": "AC",
+   "salesLC": 1000,
+   "units": 10,
+   "costLC": 500
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "c4a292024105e146a51721eff5a4c6ebcdd0b47b",
+ "status": "Refused: invalid coordinates"
+}
