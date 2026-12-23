@@ -1,0 +1,81 @@
+{
+ "entry": "FE-20261223T213621-x6g4",
+ "comment": "Board International CA online, Mar 2027, Budget, +5000 EUR",
+ "rows": [
+  {
+   "store": "WCA",
+   "family": "HOME",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 44505.77,
+   "units": 4725,
+   "costLC": 31213.69
+  },
+  {
+   "store": "WCA",
+   "family": "LESS",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 30109.89,
+   "units": 3399,
+   "costLC": 20640.4
+  },
+  {
+   "store": "WCA",
+   "family": "PAP",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 17991.35,
+   "units": 3956,
+   "costLC": 13383.69
+  },
+  {
+   "store": "WCA",
+   "family": "SKIN",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 19112.04,
+   "units": 2827,
+   "costLC": 11473.93
+  },
+  {
+   "store": "WCA",
+   "family": "HAIR",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 14507.35,
+   "units": 2307,
+   "costLC": 8997.12
+  },
+  {
+   "store": "WCA",
+   "family": "DEO",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 14362.9,
+   "units": 2283,
+   "costLC": 9375.04
+  },
+  {
+   "store": "WCA",
+   "family": "BAIN",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 14585.33,
+   "units": 2555,
+   "costLC": 9624.66
+  },
+  {
+   "store": "WCA",
+   "family": "RAS",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 6469.15,
+   "units": 915,
+   "costLC": 3817.96
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "c4a292024105e146a51721eff5a4c6ebcdd0b47b",
+ "status": "Loaded"
+}
