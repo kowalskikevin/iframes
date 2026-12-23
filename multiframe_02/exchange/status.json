@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-23T21:55:30Z",
+ "updatedAt": "2026-12-23T21:57:38Z",
  "entries": [
+  {
+   "entry": "BE-23122026-225646",
+   "user": "Board user",
+   "enteredAt": "23/12/2026 22:56:46",
+   "comment": "Budget entry screen (Board)",
+   "status": "Loaded",
+   "loadedAt": "23/12/2026 22:56:46",
+   "rowsSent": "67",
+   "rowsLoaded": "67",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51447561737"
+  },
+  {
+   "entry": "FE-20261223T215900-rst2",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51447561737",
+   "user": "kowalskikevin",
+   "commit": "19634568e9cc41b94ad62cb53d389636f4d7b75b",
+   "enteredAt": "2026-12-23 21:56:37",
+   "comment": "Test campaign: back to the starting value, Oslo Nov 2026",
+   "status": "Loaded",
+   "loadedAt": "23/12/2026 22:57:24",
+   "rowsSent": "1",
+   "rowsLoaded": "1"
+  },
   {
    "entry": "BE-23122026-224802",
    "user": "Board user",
@@ -729,5 +752,5 @@
    "rowsLoaded": "7"
   }
  ],
- "liveAt": "2026-12-23T21:55:48Z"
+ "liveAt": "2026-12-23T21:57:38Z"
 }
