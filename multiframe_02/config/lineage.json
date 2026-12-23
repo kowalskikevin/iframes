@@ -1,0 +1,1569 @@
+{
+ "_comment": "Lignage des valeurs affichées (choix CoE). Noms de Cubes, Rules, Data Readers et procédures INDICATIFS ET SIMULÉS : en pilote, ce fichier est produit depuis l'extraction des métadonnées du modèle réel (meta.js).",
+ "synthetic": true,
+ "dataModel": "BI_Retail_Demo",
+ "nodes": {
+  "CA_LC": {
+   "type": "Cube",
+   "label": "Sales in local currency",
+   "label_fr": "Chiffre d'affaires en devise locale",
+   "structure": [
+    "Magasin",
+    "Famille",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_VENTES",
+    "BU": "DR_BUDGET",
+    "FC_BEST": "PRC_FC_SCENARIOS",
+    "FC_WORST": "PRC_FC_SCENARIOS",
+    "FC_CUSTOM": "DE_FORECAST"
+   },
+   "grain": "Magasin x Famille x Month x Scenario",
+   "unit": "LC"
+  },
+  "COUT_LC": {
+   "type": "Cube",
+   "label": "Cost of sales in local currency",
+   "label_fr": "Coût d'achat des ventes en devise locale",
+   "structure": [
+    "Magasin",
+    "Famille",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_VENTES",
+    "BU": "DR_BUDGET",
+    "FC_BEST": "PRC_FC_SCENARIOS",
+    "FC_WORST": "PRC_FC_SCENARIOS",
+    "FC_CUSTOM": "DE_FORECAST"
+   },
+   "grain": "Magasin x Famille x Month x Scenario",
+   "unit": "LC"
+  },
+  "UNITES": {
+   "type": "Cube",
+   "label": "Units sold",
+   "label_fr": "Unités vendues",
+   "structure": [
+    "Magasin",
+    "Famille",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_VENTES",
+    "BU": "DR_BUDGET",
+    "FC_BEST": "PRC_FC_SCENARIOS",
+    "FC_WORST": "PRC_FC_SCENARIOS",
+    "FC_CUSTOM": "DE_FORECAST"
+   },
+   "grain": "Magasin x Famille x Month x Scenario",
+   "unit": "u"
+  },
+  "TAUX_CHANGE": {
+   "type": "Cube",
+   "label": "Exchange rate (currency per 1 EUR)",
+   "label_fr": "Taux de change (devise pour 1 EUR)",
+   "structure": [
+    "Currency",
+    "Month",
+    "RateType"
+   ],
+   "feeds": {
+    "*": "DR_FX"
+   },
+   "grain": "Currency x Month x RateType"
+  },
+  "R_CA_EUR": {
+   "type": "Rule",
+   "label": "Sales in EUR",
+   "label_fr": "CA en EUR",
+   "formula": "CA_LC / TAUX_CHANGE[Currency du Pays, Month, AVG si ACT sinon BUD]",
+   "inputs": [
+    "CA_LC",
+    "TAUX_CHANGE"
+   ],
+   "op": "fx"
+  },
+  "R_COUT_EUR": {
+   "type": "Rule",
+   "label": "Cost of sales in EUR",
+   "label_fr": "Coût des ventes en EUR",
+   "formula": "COUT_LC / TAUX_CHANGE[...]",
+   "inputs": [
+    "COUT_LC",
+    "TAUX_CHANGE"
+   ],
+   "op": "fx"
+  },
+  "R_MARGE": {
+   "type": "Rule",
+   "label": "Gross margin",
+   "label_fr": "Marge brute",
+   "formula": "CA - COUT",
+   "inputs": [
+    "R_CA_EUR",
+    "R_COUT_EUR"
+   ],
+   "op": "-"
+  },
+  "R_TAUX_MARGE": {
+   "type": "Rule",
+   "label": "Gross margin rate",
+   "label_fr": "Taux de marge",
+   "formula": "100 x MARGE / CA",
+   "inputs": [
+    "R_MARGE",
+    "R_CA_EUR"
+   ],
+   "op": "%"
+  },
+  "R_PRIX_MOYEN": {
+   "type": "Rule",
+   "label": "Average price",
+   "label_fr": "Prix moyen",
+   "formula": "CA / UNITES",
+   "inputs": [
+    "R_CA_EUR",
+    "UNITES"
+   ],
+   "op": "/"
+  },
+  "PLAN_ZONE_SURFACE": {
+   "type": "Cube",
+   "label": "Zone floor area (m²)",
+   "label_fr": "Surface de zone (m²)",
+   "structure": [
+    "Magasin",
+    "Famille"
+   ],
+   "feeds": {
+    "*": "DR_PLANOGRAMME"
+   }
+  },
+  "R_CA_M2": {
+   "type": "Rule",
+   "label": "Sales per m²",
+   "label_fr": "CA par m²",
+   "formula": "CA / PLAN_ZONE_SURFACE",
+   "inputs": [
+    "R_CA_EUR",
+    "PLAN_ZONE_SURFACE"
+   ],
+   "op": "/"
+  },
+  "REMISES_LC": {
+   "type": "Cube",
+   "label": "Discounts",
+   "label_fr": "Remises",
+   "structure": [
+    "Magasin",
+    "Famille",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_VENTES"
+   }
+  },
+  "CA_PROMO_LC": {
+   "type": "Cube",
+   "label": "Sales on promotion",
+   "label_fr": "CA sous promotion",
+   "structure": [
+    "Magasin",
+    "Famille",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_VENTES"
+   }
+  },
+  "STOCK_QTE": {
+   "type": "Cube",
+   "label": "Month-end stock (qty)",
+   "label_fr": "Stock fin de mois (quantité)",
+   "structure": [
+    "Magasin",
+    "Famille",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_STOCK"
+   }
+  },
+  "STOCK_VAL_LC": {
+   "type": "Cube",
+   "label": "Month-end stock (value)",
+   "label_fr": "Stock fin de mois (valeur)",
+   "structure": [
+    "Magasin",
+    "Famille",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_STOCK"
+   }
+  },
+  "RUPTURE_PCT": {
+   "type": "Cube",
+   "label": "Out-of-stock rate",
+   "label_fr": "Taux de rupture",
+   "structure": [
+    "Magasin",
+    "Famille",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_STOCK"
+   }
+  },
+  "R_COUVERTURE": {
+   "type": "Rule",
+   "label": "Stock cover (days)",
+   "label_fr": "Couverture de stock (jours)",
+   "formula": "STOCK_QTE / (UNITES / 30)",
+   "inputs": [
+    "STOCK_QTE",
+    "UNITES"
+   ],
+   "op": "cov"
+  },
+  "TICKETS": {
+   "type": "Cube",
+   "label": "Receipts",
+   "label_fr": "Tickets",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_VENTES"
+   }
+  },
+  "VISITEURS": {
+   "type": "Cube",
+   "label": "Visitors (door count)",
+   "label_fr": "Visiteurs (comptage)",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_TRAFIC"
+   }
+  },
+  "R_PANIER": {
+   "type": "Rule",
+   "label": "Average basket",
+   "label_fr": "Panier moyen",
+   "formula": "CA / TICKETS",
+   "inputs": [
+    "R_CA_EUR",
+    "TICKETS"
+   ],
+   "op": "/"
+  },
+  "R_TAUX_TRANSFO": {
+   "type": "Rule",
+   "label": "Conversion rate",
+   "label_fr": "Taux de transformation",
+   "formula": "100 x TICKETS / VISITEURS",
+   "inputs": [
+    "TICKETS",
+    "VISITEURS"
+   ],
+   "op": "%"
+  },
+  "ETP": {
+   "type": "Cube",
+   "label": "Headcount (FTE)",
+   "label_fr": "Effectif (ETP)",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_RH"
+   }
+  },
+  "HEURES": {
+   "type": "Cube",
+   "label": "Hours worked",
+   "label_fr": "Heures travaillées",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_RH"
+   }
+  },
+  "MASSE_SAL_LC": {
+   "type": "Cube",
+   "label": "Payroll",
+   "label_fr": "Masse salariale",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_RH"
+   }
+  },
+  "OBJECTIF_CA_LC": {
+   "type": "Cube",
+   "label": "Sales target",
+   "label_fr": "Objectif de CA",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "BU": "DR_BUDGET"
+   }
+  },
+  "TRANSPORT_LC": {
+   "type": "Cube",
+   "label": "Transport costs",
+   "label_fr": "Coûts de transport",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_GL",
+    "BU": "DR_BUDGET",
+    "FC_CUSTOM": "DE_FORECAST"
+   },
+   "grain": "Magasin x Month x Scenario",
+   "unit": "LC"
+  },
+  "LOYER_LC": {
+   "type": "Cube",
+   "label": "Rent",
+   "label_fr": "Loyer",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_GL",
+    "BU": "DR_BUDGET",
+    "FC_CUSTOM": "DE_FORECAST"
+   },
+   "grain": "Magasin x Month x Scenario",
+   "unit": "LC"
+  },
+  "MARKETING_LC": {
+   "type": "Cube",
+   "label": "Marketing",
+   "label_fr": "Marketing",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_GL",
+    "BU": "DR_BUDGET",
+    "FC_CUSTOM": "DE_FORECAST"
+   },
+   "grain": "Magasin x Month x Scenario",
+   "unit": "LC"
+  },
+  "AUTRES_LC": {
+   "type": "Cube",
+   "label": "Other operating costs",
+   "label_fr": "Autres charges",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_GL",
+    "BU": "DR_BUDGET",
+    "FC_CUSTOM": "DE_FORECAST"
+   },
+   "grain": "Magasin x Month x Scenario",
+   "unit": "LC"
+  },
+  "AMORT_LC": {
+   "type": "Cube",
+   "label": "Depreciation",
+   "label_fr": "Amortissements",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_GL",
+    "BU": "DR_BUDGET",
+    "FC_CUSTOM": "DE_FORECAST"
+   },
+   "grain": "Magasin x Month x Scenario",
+   "unit": "LC"
+  },
+  "EFFECTIF": {
+   "type": "Cube",
+   "label": "Headcount (persons)",
+   "label_fr": "Effectif (personnes)",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_RH",
+    "BU": "DR_BUDGET",
+    "FC_CUSTOM": "DE_FORECAST"
+   },
+   "grain": "Magasin x Month x Scenario",
+   "unit": "pers."
+  },
+  "DETTES_FOURN_LC": {
+   "type": "Cube",
+   "label": "Supplier payables",
+   "label_fr": "Dettes fournisseurs",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_GL",
+    "BU": "DR_BUDGET"
+   },
+   "grain": "Magasin x Month x Scenario",
+   "unit": "LC"
+  },
+  "IMMO_NETTES_LC": {
+   "type": "Cube",
+   "label": "Net fixed assets",
+   "label_fr": "Immobilisations nettes",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_GL",
+    "BU": "DR_BUDGET"
+   },
+   "grain": "Magasin x Month x Scenario",
+   "unit": "LC"
+  },
+  "ENTREES_U": {
+   "type": "Cube",
+   "label": "Stock inflows (units)",
+   "label_fr": "Entrées en stock (unités)",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_STOCK"
+   },
+   "grain": "Magasin x Month x Scenario",
+   "unit": "u"
+  },
+  "SORTIES_U": {
+   "type": "Cube",
+   "label": "Stock outflows (units)",
+   "label_fr": "Sorties de stock (unités)",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_STOCK"
+   },
+   "grain": "Magasin x Month x Scenario",
+   "unit": "u"
+  },
+  "MARCHE_LC": {
+   "type": "Cube",
+   "label": "Market size (panel)",
+   "label_fr": "Taille du marché (panel)",
+   "structure": [
+    "Pays",
+    "Famille",
+    "Month"
+   ],
+   "feeds": {
+    "*": "DR_PANEL"
+   },
+   "grain": "Pays x Famille x Month",
+   "unit": "LC"
+  },
+  "R_EBITDA": {
+   "type": "Rule",
+   "label": "EBITDA",
+   "label_fr": "EBITDA",
+   "formula": "MARGE - MASSE_SAL - TRANSPORT - LOYER - MARKETING - AUTRES",
+   "inputs": [
+    "R_MARGE",
+    "MASSE_SAL_LC",
+    "TRANSPORT_LC",
+    "LOYER_LC",
+    "MARKETING_LC",
+    "AUTRES_LC"
+   ],
+   "op": "-"
+  },
+  "R_EBIT": {
+   "type": "Rule",
+   "label": "EBIT",
+   "label_fr": "Résultat d'exploitation",
+   "formula": "EBITDA - AMORT",
+   "inputs": [
+    "R_EBITDA",
+    "AMORT_LC"
+   ],
+   "op": "-"
+  },
+  "R_PART_MARCHE": {
+   "type": "Rule",
+   "label": "Market share",
+   "label_fr": "Part de marché",
+   "formula": "100 x CA_LC / MARCHE_LC (pays ISO du périmètre)",
+   "inputs": [
+    "CA_LC",
+    "MARCHE_LC"
+   ],
+   "op": "%"
+  },
+  "R_COUT_ETP": {
+   "type": "Rule",
+   "label": "Cost per employee (FTE, annualised)",
+   "label_fr": "Coût par employé (ETP, annualisé)",
+   "formula": "12 x MASSE_SAL / ETP",
+   "inputs": [
+    "MASSE_SAL_LC",
+    "ETP"
+   ],
+   "op": "/"
+  },
+  "R_BFR": {
+   "type": "Rule",
+   "label": "Trade working capital",
+   "label_fr": "BFR commercial",
+   "formula": "STOCK_VAL - DETTES_FOURN",
+   "inputs": [
+    "STOCK_VAL_LC",
+    "DETTES_FOURN_LC"
+   ],
+   "op": "-"
+  },
+  "EXPE_UNITES": {
+   "type": "Cube",
+   "label": "Units shipped",
+   "label_fr": "Unités expédiées",
+   "structure": [
+    "Entrepot",
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_WMS"
+   },
+   "grain": "Entrepot x Magasin x Month x Scenario",
+   "unit": "u"
+  },
+  "EXPE_NB": {
+   "type": "Cube",
+   "label": "Number of shipments",
+   "label_fr": "Nombre d'expéditions",
+   "structure": [
+    "Entrepot",
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_WMS"
+   },
+   "unit": "nb"
+  },
+  "EXPE_DELAI_J": {
+   "type": "Cube",
+   "label": "Actual lead time (days)",
+   "label_fr": "Délai réel (jours)",
+   "structure": [
+    "Entrepot",
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_WMS"
+   },
+   "unit": "j"
+  },
+  "EXPE_OTIF": {
+   "type": "Cube",
+   "label": "On time in full (%)",
+   "label_fr": "Livré à l'heure et complet (%)",
+   "structure": [
+    "Entrepot",
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_WMS"
+   },
+   "unit": "%"
+  },
+  "EXPE_CO2": {
+   "type": "Cube",
+   "label": "Transport CO2 (kg)",
+   "label_fr": "CO2 du transport (kg)",
+   "structure": [
+    "Entrepot",
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_WMS"
+   },
+   "unit": "kg"
+  },
+  "APPRO_ENTREPOT": {
+   "type": "Cube",
+   "label": "Sourcing warehouse",
+   "label_fr": "Entrepôt d'approvisionnement",
+   "structure": [
+    "Magasin",
+    "SousFamille",
+    "Month"
+   ],
+   "feeds": {
+    "*": "DR_APPRO"
+   },
+   "note": "Cube de type entité (Entrepot) ou cube de correspondance : choix à tester."
+  },
+  "DISPO_ENTREPOT": {
+   "type": "Cube",
+   "label": "Sub-family stocked in warehouse",
+   "label_fr": "Sous-famille stockée par l'entrepôt",
+   "structure": [
+    "Entrepot",
+    "SousFamille"
+   ],
+   "feeds": {
+    "*": "DR_APPRO"
+   }
+  },
+  "DELAI_NOMINAL_J": {
+   "type": "Cube",
+   "label": "Nominal lead time (days)",
+   "label_fr": "Délai nominal (jours)",
+   "structure": [
+    "Entrepot",
+    "Magasin"
+   ],
+   "feeds": {
+    "*": "DR_APPRO"
+   }
+  },
+  "R_DELAI_MOYEN": {
+   "type": "Rule",
+   "label": "Average lead time",
+   "label_fr": "Délai moyen d'approvisionnement",
+   "formula": "somme(EXPE_DELAI_J x EXPE_UNITES) / somme(EXPE_UNITES)",
+   "inputs": [
+    "EXPE_DELAI_J",
+    "EXPE_UNITES"
+   ],
+   "op": "/"
+  },
+  "ABSENCE_H": {
+   "type": "Cube",
+   "label": "Absence hours",
+   "label_fr": "Heures d'absence",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_RH",
+    "BU": "DR_BUDGET"
+   }
+  },
+  "DEPARTS": {
+   "type": "Cube",
+   "label": "Leavers",
+   "label_fr": "Départs",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_RH",
+    "BU": "DR_BUDGET"
+   }
+  },
+  "NPS": {
+   "type": "Cube",
+   "label": "Net Promoter Score",
+   "label_fr": "Net Promoter Score",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_ENQUETE",
+    "BU": "DR_BUDGET"
+   }
+  },
+  "KWH": {
+   "type": "Cube",
+   "label": "Energy (kWh)",
+   "label_fr": "Énergie (kWh)",
+   "structure": [
+    "Magasin",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_ENERGIE",
+    "BU": "DR_BUDGET"
+   }
+  },
+  "TAUX_CLO": {
+   "type": "Cube",
+   "label": "Closing exchange rate",
+   "label_fr": "Taux de change de clôture",
+   "structure": [
+    "Currency",
+    "Month",
+    "RateType"
+   ],
+   "feeds": {
+    "ACT": "DR_FX"
+   },
+   "grain": "Currency x Month x RateType (CLO)",
+   "unit": "devise / EUR"
+  },
+  "R_CONV_CLO": {
+   "type": "Rule",
+   "label": "Balance sheet in EUR (closing rate)",
+   "label_fr": "Bilan en EUR (taux de clôture)",
+   "formula": "STOCK_VAL_LC / TAUX_CHANGE[Currency, Month, CLO]",
+   "inputs": [
+    "STOCK_VAL_LC",
+    "TAUX_CLO"
+   ],
+   "op": "fx"
+  },
+  "FLUX_PRIM_U": {
+   "type": "Cube",
+   "label": "Primary flow (units)",
+   "label_fr": "Flux primaire (unités)",
+   "structure": [
+    "Fournisseur",
+    "Entrepot",
+    "Famille",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_ERP_ACHATS"
+   },
+   "grain": "Fournisseur x Entrepot x Famille x Month x Scenario",
+   "unit": "u"
+  },
+  "FLUX_PRIM_VAL_LC": {
+   "type": "Cube",
+   "label": "Purchase value (site currency)",
+   "label_fr": "Valeur d'achat (devise du site)",
+   "structure": [
+    "Fournisseur",
+    "Entrepot",
+    "Famille",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_ERP_ACHATS"
+   },
+   "unit": "LC"
+  },
+  "R_FLUX_PRIM_EUR": {
+   "type": "Rule",
+   "label": "Purchase value in EUR",
+   "label_fr": "Valeur d'achat en EUR",
+   "formula": "FLUX_PRIM_VAL_LC / TAUX_CHANGE[Fournisseur.Currency, Month, AVG]",
+   "inputs": [
+    "FLUX_PRIM_VAL_LC",
+    "TAUX_CHANGE"
+   ],
+   "op": "fx"
+  },
+  "FLUX_TRANSF_U": {
+   "type": "Cube",
+   "label": "Inter-warehouse transfer (units)",
+   "label_fr": "Transfert entre entrepôts (unités)",
+   "structure": [
+    "Entrepot",
+    "Entrepot (destination)",
+    "Famille",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_WMS"
+   },
+   "grain": "Origine x Destination x Famille x Month x Scenario",
+   "unit": "u"
+  },
+  "STOCK_ENTREPOT_U": {
+   "type": "Cube",
+   "label": "Warehouse stock (units)",
+   "label_fr": "Stock entrepôt (unités)",
+   "structure": [
+    "Entrepot",
+    "Famille",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_WMS"
+   },
+   "grain": "Entrepot x Famille x Month x Scenario",
+   "unit": "u"
+  },
+  "R_BILAN_ENTREPOT": {
+   "type": "Rule",
+   "label": "Warehouse stock balance",
+   "label_fr": "Équation de stock entrepôt",
+   "formula": "STOCK_FIN = STOCK_DEBUT + FLUX_PRIM + TRANSF_RECUS - TRANSF_ENVOYES - EXPE_UNITES",
+   "inputs": [
+    "STOCK_ENTREPOT_U",
+    "FLUX_PRIM_U",
+    "FLUX_TRANSF_U",
+    "EXPE_UNITES"
+   ],
+   "op": "bal"
+  },
+  "PROD_U": {
+   "type": "Cube",
+   "label": "Production (units)",
+   "label_fr": "Production (unités)",
+   "structure": [
+    "Ligne",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_MES"
+   },
+   "grain": "Ligne x Month x Scenario",
+   "unit": "u"
+  },
+  "CAPA_U": {
+   "type": "Cube",
+   "label": "Line capacity (units)",
+   "label_fr": "Capacité de ligne (unités)",
+   "structure": [
+    "Ligne",
+    "Month"
+   ],
+   "feeds": {
+    "*": "DR_CAPACITE"
+   },
+   "grain": "Ligne x Month",
+   "unit": "u"
+  },
+  "TAUX_JOUR_U": {
+   "type": "Cube",
+   "label": "Daily line rate (units/day)",
+   "label_fr": "Taux journalier de la ligne (u/j)",
+   "structure": [
+    "Ligne",
+    "Month"
+   ],
+   "feeds": {
+    "*": "DR_CAPACITE"
+   },
+   "unit": "u/j"
+  },
+  "JOURS_OUVRES": {
+   "type": "Cube",
+   "label": "Working days",
+   "label_fr": "Jours ouvrés",
+   "structure": [
+    "Ligne",
+    "Month"
+   ],
+   "feeds": {
+    "*": "DR_CAPACITE"
+   },
+   "unit": "j"
+  },
+  "R_UTILISATION": {
+   "type": "Rule",
+   "label": "Line utilisation",
+   "label_fr": "Taux d'utilisation de ligne",
+   "formula": "100 x PROD_U / CAPA_U",
+   "inputs": [
+    "PROD_U",
+    "CAPA_U"
+   ],
+   "op": "%"
+  },
+  "R_PART_EXTERNE": {
+   "type": "Rule",
+   "label": "External sourcing share",
+   "label_fr": "Part des façonniers externes",
+   "formula": "100 x FLUX_PRIM_U[TypeFournisseur=EXT] / FLUX_PRIM_U",
+   "inputs": [
+    "FLUX_PRIM_U"
+   ],
+   "op": "%"
+  },
+  "PARENT_ENTREPOT": {
+   "type": "Cube",
+   "label": "Replenishing warehouse",
+   "label_fr": "Entrepôt de réapprovisionnement",
+   "structure": [
+    "Entrepot",
+    "Month"
+   ],
+   "feeds": {
+    "*": "DR_RESEAU"
+   },
+   "note": "Cube de type entité (Entrepot) ; pourrait aussi être une relation datée : choix à tester."
+  },
+  "PLAN_SOURCING_PCT": {
+   "type": "Cube",
+   "label": "Planned sourcing mix (%)",
+   "label_fr": "Mix de sourcing planifié (%)",
+   "structure": [
+    "Entrepot",
+    "Famille",
+    "Fournisseur"
+   ],
+   "feeds": {
+    "*": "DE_SOP"
+   }
+  },
+  "R_DELAI_BOUT_EN_BOUT": {
+   "type": "Rule",
+   "label": "End-to-end lead time",
+   "label_fr": "Délai de bout en bout",
+   "formula": "délai primaire + délai de transfert + délai secondaire, pondérés par les unités",
+   "inputs": [
+    "FLUX_PRIM_U",
+    "FLUX_TRANSF_U",
+    "EXPE_DELAI_J"
+   ],
+   "op": "e2e"
+  },
+  "R_COUT_ETP_MOIS": {
+   "type": "Rule",
+   "label": "Cost per FTE (month)",
+   "label_fr": "Coût par ETP (mois)",
+   "formula": "MASSE_SAL / ETP / nombre de mois",
+   "inputs": [
+    "MASSE_SAL_LC",
+    "ETP"
+   ],
+   "op": "/"
+  },
+  "R_PONT_CA": {
+   "type": "Rule",
+   "label": "Revenue bridge (price, volume, mix, perimeter, currency)",
+   "label_fr": "Pont de CA (prix, volume, mix, périmètre, change)",
+   "formula": "N-1 + périmètre + volume + mix + prix + change = N ; magasin x famille, taux N-1 pour le change constant",
+   "inputs": [
+    "CA_LC",
+    "UNITES",
+    "TAUX_CHANGE"
+   ],
+   "op": "pvm"
+  },
+  "R_PROD_REQUISE": {
+   "type": "Rule",
+   "label": "Required production (S&OP cascade)",
+   "label_fr": "Production requise (cascade S&OP)",
+   "formula": "ventes du scénario -> expéditions par entrepôt (APPRO_ENTREPOT) -> besoins T2 et T1 (couverture cible) -> mix de sourcing -> usines",
+   "inputs": [
+    "UNITES",
+    "APPRO_ENTREPOT",
+    "PARENT_ENTREPOT",
+    "PLAN_SOURCING_PCT",
+    "STOCK_ENTREPOT_U",
+    "CAPA_U"
+   ],
+   "op": "sop"
+  },
+  "STOCK_ZONE_U": {
+   "type": "Cube",
+   "label": "Stock by storage zone (units)",
+   "label_fr": "Stock par zone de stockage (unités)",
+   "structure": [
+    "Entrepot",
+    "ZoneStock",
+    "Famille",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_WMS_EMPL"
+   },
+   "grain": "Entrepot x ZoneStock x Famille x Month (13 derniers mois clos)",
+   "unit": "u"
+  },
+  "CAPA_ZONE_U": {
+   "type": "Cube",
+   "label": "Zone capacity (units)",
+   "label_fr": "Capacité de zone (unités)",
+   "structure": [
+    "Entrepot",
+    "ZoneStock"
+   ],
+   "feeds": {
+    "*": "DR_WMS_EMPL"
+   },
+   "unit": "u"
+  },
+  "R_TAUX_REMPLISSAGE": {
+   "type": "Rule",
+   "label": "Zone fill rate",
+   "label_fr": "Taux de remplissage de zone",
+   "formula": "100 x STOCK_ZONE_U / CAPA_ZONE_U",
+   "inputs": [
+    "STOCK_ZONE_U",
+    "CAPA_ZONE_U"
+   ],
+   "op": "%"
+  },
+  "STOCK_DEST_U": {
+   "type": "Cube",
+   "label": "Stock earmarked by destination (units)",
+   "label_fr": "Stock affecté par destination (unités)",
+   "structure": [
+    "Entrepot",
+    "Destination",
+    "Famille",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "PRC_AFFECTATION"
+   },
+   "grain": "Entrepot x Destination x Famille x Month (13 derniers mois clos)",
+   "unit": "u",
+   "note": "Destination = magasin, entrepôt aval ou NON_AFFECTE."
+  },
+  "ESG_KWH": {
+   "type": "Cube",
+   "label": "Energy (kWh)",
+   "label_fr": "Énergie (kWh)",
+   "structure": [
+    "Site",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_ENERGIE",
+    "BU": "DR_BUDGET"
+   },
+   "unit": "kWh"
+  },
+  "ESG_KWH_ENR": {
+   "type": "Cube",
+   "label": "Contracted renewable energy (kWh)",
+   "label_fr": "Énergie renouvelable contractuelle (kWh)",
+   "structure": [
+    "Site",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_ENERGIE",
+    "BU": "DR_BUDGET"
+   },
+   "unit": "kWh"
+  },
+  "INTENSITE_RESEAU": {
+   "type": "Cube",
+   "label": "Grid carbon intensity (gCO2e/kWh)",
+   "label_fr": "Intensité carbone du réseau (gCO2e/kWh)",
+   "structure": [
+    "Pays"
+   ],
+   "feeds": {
+    "*": "DR_FACTEURS"
+   },
+   "unit": "g/kWh"
+  },
+  "R_CO2_S2_LOC": {
+   "type": "Rule",
+   "label": "Scope 2 CO2e (location-based)",
+   "label_fr": "CO2e scope 2 (méthode localisation)",
+   "formula": "ESG_KWH x INTENSITE_RESEAU[Site.Pays] / 1000",
+   "inputs": [
+    "ESG_KWH",
+    "INTENSITE_RESEAU"
+   ],
+   "op": "x"
+  },
+  "R_CO2_S2_MKT": {
+   "type": "Rule",
+   "label": "Scope 2 CO2e (market-based, simplified)",
+   "label_fr": "CO2e scope 2 (méthode marché, simplifiée)",
+   "formula": "(ESG_KWH - ESG_KWH_ENR) x INTENSITE_RESEAU[Site.Pays] / 1000",
+   "inputs": [
+    "ESG_KWH",
+    "ESG_KWH_ENR",
+    "INTENSITE_RESEAU"
+   ],
+   "op": "x"
+  },
+  "R_CO2_TRANSPORT": {
+   "type": "Rule",
+   "label": "Transport CO2e (scope 3)",
+   "label_fr": "CO2e transport (scope 3)",
+   "formula": "unités x 0,55 kg / 1000 x distance x facteur[mode]",
+   "inputs": [
+    "FLUX_PRIM_U",
+    "FLUX_TRANSF_U",
+    "EXPE_UNITES"
+   ],
+   "op": "x"
+  },
+  "ESG_DECHETS": {
+   "type": "Cube",
+   "label": "Waste and recovered waste (kg)",
+   "label_fr": "Déchets et déchets valorisés (kg)",
+   "structure": [
+    "Site",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_ESG"
+   },
+   "unit": "kg"
+  },
+  "ESG_SOCIAL": {
+   "type": "Cube",
+   "label": "Headcount, training hours, accidents",
+   "label_fr": "Effectif, heures de formation, accidents",
+   "structure": [
+    "Site",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_ESG"
+   }
+  },
+  "WF_STATUT": {
+   "type": "Cube",
+   "label": "Workflow status",
+   "label_fr": "Statut de validation",
+   "structure": [
+    "Noeud",
+    "Cycle"
+   ],
+   "feeds": {
+    "*": "DE_WORKFLOW"
+   },
+   "grain": "Noeud x Cycle",
+   "unit": "texte"
+  },
+  "PRODUIT_CA_LC": {
+   "type": "Cube",
+   "label": "Sales by product",
+   "label_fr": "CA par produit",
+   "structure": [
+    "Magasin",
+    "Produit",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_VENTES"
+   }
+  },
+  "PRODUIT_UNITES": {
+   "type": "Cube",
+   "label": "Units by product",
+   "label_fr": "Unités par produit",
+   "structure": [
+    "Magasin",
+    "Produit",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_VENTES"
+   }
+  },
+  "ASSORTIMENT": {
+   "type": "Cube",
+   "label": "Product listing",
+   "label_fr": "Référencement produit",
+   "structure": [
+    "Magasin",
+    "Produit",
+    "Month"
+   ],
+   "feeds": {
+    "*": "DR_ASSORTIMENT"
+   }
+  },
+  "COLIS_WEB": {
+   "type": "Cube",
+   "label": "Online parcel fulfilment",
+   "label_fr": "Logistique colis Internet",
+   "structure": [
+    "Entrepot",
+    "Pays",
+    "Month"
+   ],
+   "feeds": {
+    "ACT": "DR_VENTES"
+   },
+   "note": "Ventes Internet et unités expédiées depuis un hub dédié ; colis modélisés à 4,2 unités puis arrondis par marché et mois."
+  },
+  "FRET_LUXE_U": {
+   "type": "Cube",
+   "label": "Luxury air cargo units",
+   "label_fr": "Unités de luxe expédiées par avion",
+   "structure": [
+    "Entrepot",
+    "Magasin",
+    "Produit",
+    "Month"
+   ],
+   "feeds": {
+    "ACT": "DE_PARAM_LOG"
+   },
+   "note": "Sous-ensemble des expéditions secondaires, produits de luxe référencés uniquement."
+  },
+  "CANAL_CA_LC": {
+   "type": "Cube",
+   "label": "Sales by channel",
+   "label_fr": "CA par canal",
+   "structure": [
+    "Magasin",
+    "Canal",
+    "Month",
+    "Scenario"
+   ],
+   "feeds": {
+    "ACT": "DR_VENTES"
+   },
+   "grain": "Magasin x Canal x Month x Scenario",
+   "unit": "LC"
+  },
+  "R_PART_PRODUIT": {
+   "type": "FrameRule",
+   "label": "Product or sub-family share (frame)",
+   "label_fr": "Part produit ou sous-famille (frame)",
+   "formula": "somme PRODUIT_CA_LC des produits choisis / somme PRODUIT_CA_LC de la famille, par magasin, sur les mois de détail produit",
+   "inputs": [
+    "PRODUIT_CA_LC"
+   ],
+   "op": "/",
+   "note": "Règle de ventilation CoE appliquée par la frame à l'affichage ; non stockée dans Board. A valider : la maille Magasin x Famille x Mois ne porte pas le produit."
+  },
+  "R_PART_MARQUE": {
+   "type": "FrameRule",
+   "label": "Brand or brand-origin share (frame)",
+   "label_fr": "Part marque ou origine de marque (frame)",
+   "formula": "somme PRODUIT_CA_LC des produits de la marque (ou de l'origine BOARD / TPB) / somme PRODUIT_CA_LC de la famille, par magasin et par famille",
+   "inputs": [
+    "PRODUIT_CA_LC"
+   ],
+   "op": "/",
+   "note": "v0.21 : ventilation CoE appliquée par la frame famille par famille ; finance et stock magasin non ventilés."
+  },
+  "MODE_CAPA_U": {
+   "type": "Cube",
+   "label": "Loading unit capacity (units)",
+   "label_fr": "Capacité de l'unité de chargement (unités)",
+   "structure": [
+    "Mode"
+   ],
+   "feeds": {
+    "*": "DE_PARAM_LOG"
+   },
+   "unit": "u",
+   "note": "v0.21 : conteneur ISO 40' (24 palettes x 100 unités) ou LD3 aérien ; hypothèse CoE"
+  },
+  "R_CHARGEMENT_MOYEN": {
+   "type": "FrameRule",
+   "label": "Average load per shipment (frame)",
+   "label_fr": "Chargement moyen par expédition (frame)",
+   "formula": "EXPE_UNITES / nombre d'expéditions ; unités de chargement = arrondi supérieur (chargement / MODE_CAPA_U) ; remplissage = chargement / (unités x MODE_CAPA_U)",
+   "inputs": [
+    "EXPE_UNITES",
+    "EXPE_NB",
+    "MODE_CAPA_U"
+   ],
+   "op": "/",
+   "note": "v0.21 : composition par famille = unités vendues des magasins servis (les expéditions ne sont pas exportées par famille)."
+  },
+  "R_STOCK_USINE": {
+   "type": "FrameRule",
+   "label": "Plant raw-material and ready-to-ship stock (frame)",
+   "label_fr": "Stock matières premières et prêt à expédier de l'usine (frame)",
+   "formula": "PROD_U / 22 jours x 7 jours (matières) ou x 5 jours (prêt à expédier) / 100 unités par palette",
+   "inputs": [
+    "PROD_U"
+   ],
+   "op": "x",
+   "note": "v0.21 : hypothèses CoE ; ni stock matières ni stock de produits finis usine dans l'export Board."
+  },
+  "R_PART_CANAL": {
+   "type": "FrameRule",
+   "label": "Channel share (frame)",
+   "label_fr": "Part canal (frame)",
+   "formula": "CANAL_CA_LC du canal / somme CANAL_CA_LC du magasin et du mois ; à défaut même mois N-1, puis dernier mois clos",
+   "inputs": [
+    "CANAL_CA_LC"
+   ],
+   "op": "/",
+   "note": "Règle de ventilation CoE appliquée par la frame ; marge et unités ventilées avec la part du CA (hypothèse)."
+  },
+  "PART": {
+   "type": "Inconnu",
+   "label": "Share",
+   "label_fr": "Part",
+   "note": "Cube ou Rule : je ne sais pas. Test : ouvrir PART dans le Data Model et relever sa définition."
+  },
+  "VARIATION": {
+   "type": "Inconnu",
+   "label": "Variation",
+   "label_fr": "Variation",
+   "note": "Référence de comparaison inconnue. Test : ouvrir VARIATION dans le Data Model et relever sa formule."
+  },
+  "COLIS_PREPARATION": {
+   "type": "Cube",
+   "label": "Parcel fulfilment snapshot",
+   "label_fr": "Instantané de préparation colis",
+   "structure": [
+    "Entrepot",
+    "Pays",
+    "Produit",
+    "Month",
+    "StatutColis"
+   ],
+   "feeds": {
+    "ACT": "DR_VENTES"
+   },
+   "note": "v0.23 : instantanés simulés de colis à préparer, en préparation et prêts à expédier, au dernier jour du mois, à 16 h 40 heure locale. Départ à 17 h. Le risque est simulé à partir de la capacité de chargement."
+  }
+ },
+ "sources": {
+  "DR_VENTES": {
+   "type": "Data Reader",
+   "label": "Ventes réelles",
+   "origin": "SQL : vue V_VENTES_CAISSE (simulée)",
+   "schedule": "procédure PRC_LOAD_ACT, quotidienne"
+  },
+  "DR_BUDGET": {
+   "type": "Data Reader",
+   "label": "Budget annuel",
+   "origin": "fichier budget_2024_2027.csv (simulé)",
+   "schedule": "chargement annuel"
+  },
+  "PRC_FC_SCENARIOS": {
+   "type": "Procedure",
+   "label": "Calcul des versions Best et Worst",
+   "origin": "dataflow depuis le Forecast central avec coefficients par famille (simulé)",
+   "schedule": "mensuel, après clôture"
+  },
+  "DE_FORECAST": {
+   "type": "Data Entry",
+   "label": "Version personnalisée saisie par les planners",
+   "origin": "écran Board de saisie avec répartition proportionnelle (simulé)",
+   "schedule": "à la demande"
+  },
+  "DR_FX": {
+   "type": "Data Reader",
+   "label": "Taux de change",
+   "origin": "fichier de la trésorerie : taux moyens mensuels et taux budget de 21 devises (simulé, non officiel)",
+   "schedule": "mensuel"
+  },
+  "DR_PLANOGRAMME": {
+   "type": "Data Reader",
+   "label": "Implantation magasin",
+   "origin": "export du logiciel de planogramme (simulé)",
+   "schedule": "à chaque réimplantation"
+  },
+  "DR_STOCK": {
+   "type": "Data Reader",
+   "label": "Stocks",
+   "origin": "SQL : entrepôt logistique (simulé)",
+   "schedule": "quotidien"
+  },
+  "DR_TRAFIC": {
+   "type": "Data Reader",
+   "label": "Comptage des entrées",
+   "origin": "fichier des compteurs de porte (simulé)",
+   "schedule": "quotidien"
+  },
+  "DR_RH": {
+   "type": "Data Reader",
+   "label": "Effectifs et heures",
+   "origin": "extraction du SIRH (simulée)",
+   "schedule": "mensuel"
+  },
+  "DR_ASSORTIMENT": {
+   "type": "Data Reader",
+   "label": "Référencement",
+   "origin": "export du PIM / référentiel assortiment (simulé)",
+   "schedule": "hebdomadaire"
+  },
+  "DR_GL": {
+   "type": "Data Reader",
+   "label": "Comptabilité générale par magasin",
+   "origin": "extraction de la balance analytique (simulée)",
+   "schedule": "mensuel, après clôture"
+  },
+  "DR_PANEL": {
+   "type": "Data Reader",
+   "label": "Panel de marché",
+   "origin": "fichier d'un panéliste FICTIF",
+   "schedule": "mensuel"
+  },
+  "DR_WMS": {
+   "type": "Data Reader",
+   "label": "Expéditions entrepôts",
+   "origin": "SQL : système de gestion d'entrepôt (simulé)",
+   "schedule": "quotidien"
+  },
+  "DR_APPRO": {
+   "type": "Data Reader",
+   "label": "Plan d'approvisionnement",
+   "origin": "export du référentiel supply chain (simulé)",
+   "schedule": "hebdomadaire"
+  },
+  "DR_ENQUETE": {
+   "type": "Data Reader",
+   "label": "Satisfaction client",
+   "origin": "fichier de l'institut d'enquête (simulé)",
+   "schedule": "mensuel"
+  },
+  "DR_ERP_ACHATS": {
+   "type": "Data Reader",
+   "label": "Réceptions d'achats",
+   "origin": "ERP : réceptions par site d'approvisionnement, entrepôt et famille (simulé)",
+   "schedule": "quotidien"
+  },
+  "DR_MES": {
+   "type": "Data Reader",
+   "label": "Production réalisée",
+   "origin": "MES des usines : production par ligne (simulé)",
+   "schedule": "quotidien"
+  },
+  "DR_CAPACITE": {
+   "type": "Data Reader",
+   "label": "Capacités",
+   "origin": "référentiel industriel : taux journalier, jours ouvrés, arrêts (simulé)",
+   "schedule": "mensuel"
+  },
+  "DR_RESEAU": {
+   "type": "Data Reader",
+   "label": "Réseau logistique",
+   "origin": "référentiel supply chain : entrepôt de réapprovisionnement par mois (simulé)",
+   "schedule": "mensuel"
+  },
+  "DE_SOP": {
+   "type": "Data Entry",
+   "label": "Mix de sourcing",
+   "origin": "écran S&OP de saisie du mix interne / externe (simulé)",
+   "schedule": "mensuel, revue S&OP"
+  },
+  "DR_WMS_EMPL": {
+   "type": "Data Reader",
+   "label": "Stock par emplacement",
+   "origin": "WMS : stock par zone de stockage et capacités (simulé)",
+   "schedule": "quotidien"
+  },
+  "PRC_AFFECTATION": {
+   "type": "Procedure",
+   "label": "Affectation du stock aux destinations",
+   "origin": "dataflow : stock fin x part des sorties du mois suivant par destination (simulé)",
+   "schedule": "mensuel, après clôture"
+  },
+  "DR_ESG": {
+   "type": "Data Reader",
+   "label": "Reporting ESG des sites",
+   "origin": "fichier de collecte ESG (déchets, eau, social) (simulé)",
+   "schedule": "mensuel"
+  },
+  "DR_FACTEURS": {
+   "type": "Data Reader",
+   "label": "Facteurs d'émission",
+   "origin": "Our World in Data / Ember (électricité) et DESNZ 2025 (transport)",
+   "schedule": "annuel"
+  },
+  "DR_ENERGIE": {
+   "type": "Data Reader",
+   "label": "Compteurs d'énergie",
+   "origin": "export du fournisseur d'énergie (simulé)",
+   "schedule": "mensuel"
+  },
+  "DE_WORKFLOW": {
+   "type": "Data Entry",
+   "label": "Statuts de validation",
+   "origin": "boutons Soumettre, Valider, Rejeter de l'écran (simulé)",
+   "schedule": "à la demande"
+  },
+  "DE_PARAM_LOG": {
+   "type": "Data Entry",
+   "label": "Paramètres logistiques",
+   "origin": "capacité des unités de chargement par mode (hypothèse CoE, v0.21)",
+   "schedule": "à la demande"
+  }
+ },
+ "frameCalcs": {
+  "ECART": {
+   "label": "Variance",
+   "label_fr": "Écart",
+   "where": "calculé par la frame à l'affichage, non stocké dans Board"
+  },
+  "N1": {
+   "label": "Prior year",
+   "label_fr": "N-1",
+   "where": "lu par la frame dans les lignes ACT du même mois de l'année précédente (même export)"
+  },
+  "SIM": {
+   "label": "Local simulation",
+   "label_fr": "Simulation locale",
+   "where": "saisie dans la frame, conservée dans le navigateur, non écrite dans Board"
+  }
+ }
+}

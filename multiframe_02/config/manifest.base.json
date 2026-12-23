@@ -1,0 +1,522 @@
+{
+ "bundleVersion": "0.26",
+ "synthetic": true,
+ "company": "Board International (démonstration fictive)",
+ "source": {
+  "dataModel": "BI_Retail_Demo",
+  "dataset": "DS_RETAIL_WORLD",
+  "exportMethod": "Export dataset (Procedure step), un fichier par Layout, entités by row",
+  "exportedAt": "2026-12-15T12:00:00Z",
+  "exportedBy": "procédure PRC_EXPORT_FRAMES (simulée)"
+ },
+ "context": {
+  "month": "202611",
+  "scenario": "ACT",
+  "compare": "BU",
+  "currency": "EUR",
+  "closedThrough": "202611",
+  "months": [
+   "202401",
+   "202402",
+   "202403",
+   "202404",
+   "202405",
+   "202406",
+   "202407",
+   "202408",
+   "202409",
+   "202410",
+   "202411",
+   "202412",
+   "202501",
+   "202502",
+   "202503",
+   "202504",
+   "202505",
+   "202506",
+   "202507",
+   "202508",
+   "202509",
+   "202510",
+   "202511",
+   "202512",
+   "202601",
+   "202602",
+   "202603",
+   "202604",
+   "202605",
+   "202606",
+   "202607",
+   "202608",
+   "202609",
+   "202610",
+   "202611",
+   "202612",
+   "202701",
+   "202702",
+   "202703",
+   "202704",
+   "202705",
+   "202706",
+   "202707",
+   "202708",
+   "202709",
+   "202710",
+   "202711",
+   "202712"
+  ],
+  "forecastMonths": [
+   "202612",
+   "202701",
+   "202702",
+   "202703",
+   "202704",
+   "202705",
+   "202706",
+   "202707",
+   "202708",
+   "202709",
+   "202710",
+   "202711",
+   "202712"
+  ],
+  "productMonths": [
+   "202512",
+   "202601",
+   "202602",
+   "202603",
+   "202604",
+   "202605",
+   "202606",
+   "202607",
+   "202608",
+   "202609",
+   "202610",
+   "202611"
+  ],
+  "forecastVersions": [
+   "FC_BEST",
+   "FC_WORST",
+   "FC_CUSTOM"
+  ],
+  "editableVersion": "FC_CUSTOM"
+ },
+ "culture": {
+  "delimiter": ";",
+  "decimal": ","
+ },
+ "files": {
+  "entities": "entities.json",
+  "facts": "facts.csv",
+  "storeMonth": "magasin-mois.csv",
+  "channels": "canaux.csv",
+  "products": "produits.csv",
+  "assortment": "assortiment.csv",
+  "totals": {
+   "Magasin": "totals-magasin.csv",
+   "Secteur": "totals-secteur.csv",
+   "Pays": "totals-pays.csv",
+   "Continent": "totals-continent.csv",
+   "Groupe": "totals-groupe.csv",
+   "Format": "totals-format.csv"
+  },
+  "fx": "taux-change.csv",
+  "magasins": "magasins.csv",
+  "contours": "contours.csv",
+  "zones": "zones.csv",
+  "visuals": "visuals.json",
+  "lineage": "lineage.json",
+  "company": "company.json",
+  "pnl": "compte-resultat.csv",
+  "balance": "bilan.csv",
+  "market": "marche.csv",
+  "workflow": "workflow.json",
+  "sourcing": "approvisionnement.csv",
+  "warehouseAssortment": "assortiment-entrepot.csv",
+  "shipments": "expeditions.csv",
+  "parcels": "colis-internet.csv",
+  "airLuxury": "fret-luxe.csv",
+  "operations": "exploitation.csv",
+  "primaryFlows": "flux-primaires.csv",
+  "transfers": "flux-transferts.csv",
+  "warehouseStock": "stock-entrepot.csv",
+  "production": "production.csv",
+  "capacity": "capacite.csv",
+  "network": "reseau-entrepot.csv",
+  "sourcingPlan": "plan-sourcing.csv",
+  "zoneStock": "stock-zone.csv",
+  "zoneCapacity": "capacite-zone.csv",
+  "destinationStock": "stock-destination.csv",
+  "esg": "esg.csv",
+  "parcelDispatch": "colis-internet-statut.csv"
+ },
+ "esgParameters": {
+  "gridIntensity": {
+   "AE": {
+    "g": 467.5,
+    "y": 2024,
+    "ren": 8.8
+   },
+   "AO": {
+    "g": 185.4,
+    "y": 2024,
+    "ren": 73.7
+   },
+   "AR": {
+    "g": 346.0,
+    "y": 2025,
+    "ren": 34.6
+   },
+   "AT": {
+    "g": 116.9,
+    "y": 2025,
+    "ren": 83.6
+   },
+   "AU": {
+    "g": 525.2,
+    "y": 2025,
+    "ren": 38.6
+   },
+   "BE": {
+    "g": 149.8,
+    "y": 2025,
+    "ren": 38.9
+   },
+   "BH": {
+    "g": 902.2,
+    "y": 2024,
+    "ren": 0.3
+   },
+   "BR": {
+    "g": 110.0,
+    "y": 2025,
+    "ren": 86.6
+   },
+   "CA": {
+    "g": 190.7,
+    "y": 2025,
+    "ren": 63.9
+   },
+   "CH": {
+    "g": 39.2,
+    "y": 2025,
+    "ren": 67.8
+   },
+   "CI": {
+    "g": 405.0,
+    "y": 2024,
+    "ren": 28.9
+   },
+   "CL": {
+    "g": 289.5,
+    "y": 2025,
+    "ren": 66.4
+   },
+   "CN": {
+    "g": 525.3,
+    "y": 2025,
+    "ren": 37.0
+   },
+   "CY": {
+    "g": 489.0,
+    "y": 2025,
+    "ren": 27.8
+   },
+   "CZ": {
+    "g": 401.5,
+    "y": 2025,
+    "ren": 16.8
+   },
+   "DE": {
+    "g": 329.6,
+    "y": 2025,
+    "ren": 59.1
+   },
+   "DK": {
+    "g": 114.4,
+    "y": 2025,
+    "ren": 91.2
+   },
+   "DZ": {
+    "g": 632.9,
+    "y": 2024,
+    "ren": 1.1
+   },
+   "EC": {
+    "g": 159.0,
+    "y": 2025,
+    "ren": 79.4
+   },
+   "EG": {
+    "g": 563.2,
+    "y": 2025,
+    "ren": 13.0
+   },
+   "ES": {
+    "g": 153.6,
+    "y": 2025,
+    "ren": 55.9
+   },
+   "FI": {
+    "g": 57.5,
+    "y": 2025,
+    "ren": 56.5
+   },
+   "FR": {
+    "g": 41.4,
+    "y": 2025,
+    "ren": 26.1
+   },
+   "GB": {
+    "g": 217.4,
+    "y": 2025,
+    "ren": 52.0
+   },
+   "GF": {
+    "g": 41.4,
+    "y": 2025,
+    "ren": 26.1
+   },
+   "GR": {
+    "g": 315.1,
+    "y": 2025,
+    "ren": 49.7
+   },
+   "HU": {
+    "g": 163.0,
+    "y": 2025,
+    "ren": 35.3
+   },
+   "ID": {
+    "g": 680.2,
+    "y": 2024,
+    "ren": 18.1
+   },
+   "IE": {
+    "g": 256.5,
+    "y": 2025,
+    "ren": 48.1
+   },
+   "IL": {
+    "g": 492.7,
+    "y": 2025,
+    "ren": 16.9
+   },
+   "IN": {
+    "g": 670.1,
+    "y": 2025,
+    "ren": 24.1
+   },
+   "IT": {
+    "g": 284.8,
+    "y": 2025,
+    "ren": 48.8
+   },
+   "JP": {
+    "g": 477.3,
+    "y": 2025,
+    "ren": 23.6
+   },
+   "KE": {
+    "g": 95.4,
+    "y": 2025,
+    "ren": 90.0
+   },
+   "KH": {
+    "g": 498.9,
+    "y": 2025,
+    "ren": 40.9
+   },
+   "KR": {
+    "g": 417.1,
+    "y": 2025,
+    "ren": 10.4
+   },
+   "LU": {
+    "g": 123.4,
+    "y": 2025,
+    "ren": 91.6
+   },
+   "MA": {
+    "g": 596.4,
+    "y": 2025,
+    "ren": 24.0
+   },
+   "MX": {
+    "g": 474.0,
+    "y": 2025,
+    "ren": 23.1
+   },
+   "MY": {
+    "g": 602.0,
+    "y": 2025,
+    "ren": 20.7
+   },
+   "NG": {
+    "g": 455.7,
+    "y": 2025,
+    "ren": 31.3
+   },
+   "NL": {
+    "g": 253.6,
+    "y": 2025,
+    "ren": 51.2
+   },
+   "NO": {
+    "g": 28.1,
+    "y": 2025,
+    "ren": 99.0
+   },
+   "NZ": {
+    "g": 92.8,
+    "y": 2025,
+    "ren": 88.5
+   },
+   "OM": {
+    "g": 544.5,
+    "y": 2025,
+    "ren": 4.5
+   },
+   "PA": {
+    "g": 221.2,
+    "y": 2024,
+    "ren": 68.0
+   },
+   "PL": {
+    "g": 588.6,
+    "y": 2025,
+    "ren": 31.5
+   },
+   "PT": {
+    "g": 127.9,
+    "y": 2025,
+    "ren": 81.0
+   },
+   "QA": {
+    "g": 581.5,
+    "y": 2025,
+    "ren": 4.1
+   },
+   "SA": {
+    "g": 692.0,
+    "y": 2024,
+    "ren": 2.2
+   },
+   "SE": {
+    "g": 35.3,
+    "y": 2025,
+    "ren": 71.2
+   },
+   "SG": {
+    "g": 497.1,
+    "y": 2025,
+    "ren": 5.5
+   },
+   "SN": {
+    "g": 540.0,
+    "y": 2024,
+    "ren": 19.8
+   },
+   "TH": {
+    "g": 545.7,
+    "y": 2025,
+    "ren": 16.6
+   },
+   "TN": {
+    "g": 560.3,
+    "y": 2025,
+    "ren": 4.0
+   },
+   "TR": {
+    "g": 474.7,
+    "y": 2025,
+    "ren": 43.3
+   },
+   "US": {
+    "g": 384.4,
+    "y": 2025,
+    "ren": 25.6
+   },
+   "UY": {
+    "g": 80.4,
+    "y": 2025,
+    "ren": 97.8
+   },
+   "VN": {
+    "g": 460.7,
+    "y": 2025,
+    "ren": 45.4
+   },
+   "ZA": {
+    "g": 699.3,
+    "y": 2025,
+    "ren": 13.6
+   }
+  },
+  "gridSource": "Our World in Data, owid-energy-data.csv (données Ember), github.com/owid/energy-data, consulté le 2026-12-12",
+  "transportFactors": {
+   "TRUCK": 0.105,
+   "SHIP": 0.01612,
+   "AIR": 0.5313
+  },
+  "transportSource": "kg CO2e par tonne-km : SHIP et AIR UK DESNZ conversion factors 2025 (repris par Ministry for the Environment NZ, Measuring Emissions Catalogue 2026, tables 8.20 et 8.17) ; TRUCK même catalogue, table 8.11 (source NZ). Consulté le 2026-12-12.",
+  "unitWeightKg": 0.55,
+  "_comment": "Facteurs de démonstration ; en pilote, la base d'émissions retenue par le client (ADEME, DESNZ, GLEC) remplace ces valeurs."
+ },
+ "sopParameters": {
+  "coverDays": {
+   "T1": 25,
+   "T2": 12
+  },
+  "frozenMonths": 1,
+  "subFamilyWeights": [
+   0.45,
+   0.35,
+   0.2
+  ],
+  "directFamilies": [
+   "PAP"
+  ],
+  "thresholds": {
+   "saturation": 100,
+   "vigilance": 90,
+   "underload": 60,
+   "overstockDays": 45,
+   "overstockCriticalDays": 60
+  },
+  "_comment": "Paramètres de plan (choix CoE) : en pilote, Cubes de paramètres saisis en revue S&OP."
+ },
+ "reportingCurrency": "EUR",
+ "amounts": "Montants exportés en devise locale (colonnes _LC) ; EUR = devise locale / taux (AVG pour ACT, BUD pour BU et Forecast ; CLO pour les positions de bilan en ACT depuis v0.17). Totaux exportés en EUR. Flux primaires : devise du site (Fournisseur.Currency) et EUR calculé à l'export.",
+ "assumptions": [
+  "Enseigne de démonstration nommée Board International à la demande du CoE (v0.18) : chiffres, magasins, usines et histoire fictifs et aléatoires (graine fixe), sans lien avec les résultats ni l'organisation de Board International.",
+  "Saisonnalités par hémisphère (été austral en décembre-février) et par climat (tempéré, méditerranéen, tropical, mousson, désertique) : hypothèses de démonstration.",
+  "Dates de Ramadan, Diwali, Nouvel An lunaire et Chuseok : approximations au mois près, non vérifiées.",
+  "Forecast : horizon glissant 2026-12 à 2027-12 ; mois clos lus dans le Réel. Best = central x 1,05 à 1,08, Worst = central x 0,89 à 0,92, Custom initialisé au central.",
+  "Taux de change de 21 devises : points de départ approximatifs puis marches aléatoires ; AED et QAR ancrés au dollar ; ARS en dépréciation continue. Non officiels.",
+  "Assortiment : règles fictives par pays, format, magasin, lancement et déréférencement ; 20 produits ajoutés en v0.14.",
+  "Adresses : rues génériques, numéros et codes postaux aléatoires. Aucun magasin réel à ces adresses.",
+  "v0.21 : géographie épurée (Groupe > Continent > Pays > Ville > Magasin) ; Zone, Région et zone euro retirées ; Secteurs conservés pour les États-Unis seulement (régions du Census Bureau) ; Länder conservés en attribut de Ville pour la seule vue Allemagne.",
+  "Détail produit exporté sur les 12 derniers mois clos uniquement.",
+  "Données d'origine (Lille, Lyon, Nantes, 2026-01, ACT) : reprises à l'identique de la frame de Bilal Kacel.",
+  "v0.15 : 21 pays ajoutés, États-Unis passés de 13 à 52 magasins, format Express (60 à 250 m²), marché Internet Europe (un membre par pays, zone euro / hors zone euro).",
+  "v0.15 : compte de résultat magasin x mois (transport, loyer, marketing, autres charges, amortissements, masse salariale) pour ACT, BU et FC_CUSTOM ; Best et Worst reprennent les charges du Forecast central (simplification CoE).",
+  "v0.15 : bilan magasin x mois (stock, dettes fournisseurs, immobilisations nettes) ACT et BU ; flux de stock (entrées, sorties) ACT avec démarque de 0,4 à 1,2 %.",
+  "v0.15 : taille de marché par pays et famille issue d'un panel FICTIF, calculée pour obtenir des parts de marché plausibles ; prévision du panel après le dernier mois clos.",
+  "v0.15 : workflow de validation : personnes, statuts et commentaires fictifs.",
+  "Taux de change : XOF à parité fixe avec l'euro ; SAR, BHD, OMR, AED, QAR ancrés au dollar ; ARS, NGN, EGP, AOA en dépréciation simulée.",
+  "v0.16 : 30 entrepôts fictifs (24 ouverts, 6 fermés), dont 6 dans des pays sans magasin (Hongrie, Turquie, Panama, Chine, Kenya, Chili) ; disponibilité par sous-famille selon des règles CoE.",
+  "v0.16 : approvisionnement = entrepôt ouvert le plus rapide qui stocke la sous-famille ; mode route si même masse continentale et moins de 3 500 km, mer sinon, air pour le soin premium au-delà de 20 jours de mer ; délais nominaux calculés depuis la distance (hypothèses CoE).",
+  "v0.16 : expéditions réelles = entrées en stock du bilan réparties par entrepôt au prorata des unités vendues par sous-famille ; OTIF, délais réels et CO2 simulés (facteurs CO2 : ordres de grandeur).",
+  "v0.17 : 15 sites d'approvisionnement fictifs : 9 usines internes (Chine, France, Mexique) et 6 façonniers externes ; lignes de production avec taux journalier, jours ouvrés approximés (jours fériés non vérifiés) et un arrêt de maintenance par usine et par an.",
+  "v0.17 : réseau en deux niveaux (choix CoE) : entrepôts centraux et hubs (T1) approvisionnés par les usines ; régionaux et e-commerce (T2) réapprovisionnés par le T1 ouvert le plus proche du même continent ; papier livré en direct aux régionaux ; produits non fabriqués dans la région importés de Chine via le hub de Shanghai.",
+  "v0.17 : besoins = expéditions magasins + reconstitution d'une couverture cible (25 jours T1, 12 jours T2) ; part externe planifiée par famille ; si une usine sature, l'excédent bascule vers le façonnier externe. Délais et transit dans le mois de réception (simplification).",
+  "v0.18 : 8 magasins fictifs ajoutés au Canada (Ottawa, Québec, Edmonton, Winnipeg, Halifax, Victoria, Saskatoon, Mississauga).",
+  "v0.18 : stock entrepôt ventilé par zone de stockage (racks, préparation, mezzanine, transbordement) et affecté par destination (magasin ou entrepôt aval) sur un horizon d'environ 15 jours (moitié des sorties du mois suivant), au prorata de ces sorties, le solde restant non affecté ; 13 derniers mois clos (choix CoE).",
+  "v0.18 : ESG fictif par site et mois (énergie, part renouvelable contractuelle, déchets et valorisation, eau, effectif, heures de formation, accidents). Intensité carbone du réseau électrique par pays : Our World in Data (Ember), valeurs 2024 ou 2025.",
+  "v0.18 : facteurs CO2 transport remplacés par des valeurs publiées (DESNZ 2025 pour mer et air, Ministry for the Environment NZ pour la route) ; poids unitaire 0,55 kg inchangé (hypothèse).",
+  "v0.17 : yuan (CNY) ajouté ; taux de clôture CLO = point milieu entre deux taux moyens mensuels (hypothèse CoE, non officiels). Coûts unitaires départ usine et fret à la tonne-km : ordres de grandeur.",
+  "v0.16 : exploitation magasin x mois (absences, départs, NPS, énergie) en réel et budget, fictive ; fuseaux IANA et horaires d'ouverture par format et pays (hypothèses CoE, jours fériés ignorés).",
+  "v0.23 : instantanés simulés de colis à préparer, en préparation et prêts à expédier, au dernier jour du mois, à 16 h 40 heure locale. Départ à 17 h. Le risque est simulé à partir de la capacité de chargement."
+ ]
+}

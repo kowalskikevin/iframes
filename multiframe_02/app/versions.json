@@ -1,0 +1,12 @@
+{
+ "schema": "board-framy/app-versions@1",
+ "frame": "board-international",
+ "versions": [
+  {
+   "version": "0.27.0",
+   "builtAt": "2026-12-23T12:38:35.009Z",
+   "publishedAt": "2026-12-23T12:38:35.009Z",
+   "sha256": "734abc71c252951b9eb8194a891360dc28ebfcdbe60cfb94c389beeb726075c0"
+  }
+ ]
+}

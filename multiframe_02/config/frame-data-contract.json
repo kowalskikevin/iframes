@@ -1,0 +1,4015 @@
+{
+ "schema": "board-framy/data-contract@1",
+ "frame": "board-international",
+ "frameVersion": "0.27.0",
+ "generatedFrom": {
+  "bundleVersion": "0.26",
+  "inputsSha256": "ce23f429e4d2a4fdca4fb229d05296a963b8f316e3b972d00e6e9e4df1f6b099"
+ },
+ "culture": {
+  "delimiter": ";",
+  "decimal": ",",
+  "encoding": "UTF-8"
+ },
+ "sourceDecimal": null,
+ "aliases": {
+  "Mois": "Month",
+  "Période": "Month",
+  "Period": "Month"
+ },
+ "monthFormat": "YYYYMM",
+ "entityOrder": [
+  "Groupe",
+  "Continent",
+  "Pays",
+  "Secteur",
+  "Ville",
+  "Format",
+  "Magasin",
+  "Univers",
+  "Entrepot",
+  "Mode",
+  "Famille",
+  "SousFamille",
+  "Marque",
+  "TypeFournisseur",
+  "Fournisseur",
+  "Ligne",
+  "ZoneStock",
+  "TypeSite",
+  "Produit",
+  "Canal",
+  "Role",
+  "Promotion",
+  "Scenario",
+  "RateType",
+  "Currency",
+  "Year",
+  "Semester",
+  "Quadrimester",
+  "Quarter",
+  "Season",
+  "Month"
+ ],
+ "procedure": "PRC_FRM_EXPORT",
+ "files": {
+  "facts.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "facts",
+   "layout": "LAY_FRM_FACTS",
+   "required": true,
+   "referenceRows": 238156,
+   "columns": [
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Famille",
+     "role": "entity",
+     "entity": "Famille"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "CA_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "CA_LC",
+     "label": "Sales in local currency",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "UNITES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "UNITES",
+     "label": "Units sold",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "COUT_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "COUT_LC",
+     "label": "Cost of sales in local currency",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "REMISES_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "REMISES_LC",
+     "label": "Discounts",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "CA_PROMO_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "CA_PROMO_LC",
+     "label": "Sales on promotion",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "STOCK_QTE",
+     "role": "measure",
+     "numeric": true,
+     "cube": "STOCK_QTE",
+     "label": "Month-end stock (qty)",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "STOCK_VAL_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "STOCK_VAL_LC",
+     "label": "Month-end stock (value)",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "RUPTURE_PCT",
+     "role": "measure",
+     "numeric": true,
+     "cube": "RUPTURE_PCT",
+     "label": "Out-of-stock rate",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "PART",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": "Share",
+     "structure": null
+    },
+    {
+     "name": "VARIATION",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": "Variation",
+     "structure": null
+    }
+   ]
+  },
+  "magasin-mois.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "storeMonth",
+   "layout": "LAY_FRM_MAGASIN_MOIS",
+   "required": true,
+   "referenceRows": 21366,
+   "columns": [
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "TICKETS",
+     "role": "measure",
+     "numeric": true,
+     "cube": "TICKETS",
+     "label": "Receipts",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "VISITEURS",
+     "role": "measure",
+     "numeric": true,
+     "cube": "VISITEURS",
+     "label": "Visitors (door count)",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "ETP",
+     "role": "measure",
+     "numeric": true,
+     "cube": "ETP",
+     "label": "Headcount (FTE)",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "HEURES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "HEURES",
+     "label": "Hours worked",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "MASSE_SAL_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "MASSE_SAL_LC",
+     "label": "Payroll",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "OBJECTIF_CA_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "OBJECTIF_CA_LC",
+     "label": "Sales target",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    }
+   ]
+  },
+  "canaux.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "channels",
+   "layout": "LAY_FRM_CANAUX",
+   "required": true,
+   "referenceRows": 25439,
+   "columns": [
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Canal",
+     "role": "entity",
+     "entity": "Canal"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "CA_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "CA_LC",
+     "label": "Sales in local currency",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    }
+   ]
+  },
+  "produits.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "products",
+   "layout": "LAY_FRM_PRODUITS",
+   "required": true,
+   "referenceRows": 102653,
+   "columns": [
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Produit",
+     "role": "entity",
+     "entity": "Produit"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "CA_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "CA_LC",
+     "label": "Sales in local currency",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "UNITES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "UNITES",
+     "label": "Units sold",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    }
+   ]
+  },
+  "assortiment.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "assortment",
+   "layout": "LAY_FRM_ASSORTIMENT",
+   "required": true,
+   "referenceRows": 11960,
+   "columns": [
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Produit",
+     "role": "entity",
+     "entity": "Produit"
+    },
+    {
+     "name": "LISTE",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "DEBUT",
+     "role": "attribute",
+     "month": true,
+     "format": "YYYYMM"
+    },
+    {
+     "name": "FIN",
+     "role": "attribute",
+     "month": true,
+     "format": "YYYYMM"
+    },
+    {
+     "name": "MOTIF",
+     "role": "attribute"
+    }
+   ]
+  },
+  "totals-magasin.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "totals.Magasin",
+   "layout": "LAY_FRM_TOTALS_MAGASIN",
+   "required": true,
+   "referenceRows": 31506,
+   "columns": [
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "CA",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "UNITES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "UNITES",
+     "label": "Units sold",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "MARGE",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "CA_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "CA_LC",
+     "label": "Sales in local currency",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "MARGE_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "totals-secteur.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "totals.Secteur",
+   "layout": "LAY_FRM_TOTALS_SECTEUR",
+   "required": true,
+   "referenceRows": 488,
+   "columns": [
+    {
+     "name": "Secteur",
+     "role": "entity",
+     "entity": "Secteur"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "CA",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "UNITES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "UNITES",
+     "label": "Units sold",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "MARGE",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "CA_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "CA_LC",
+     "label": "Sales in local currency",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "MARGE_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "totals-pays.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "totals.Pays",
+   "layout": "LAY_FRM_TOTALS_PAYS",
+   "required": true,
+   "referenceRows": 9272,
+   "columns": [
+    {
+     "name": "Pays",
+     "role": "entity",
+     "entity": "Pays"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "CA",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "UNITES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "UNITES",
+     "label": "Units sold",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "MARGE",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "CA_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "CA_LC",
+     "label": "Sales in local currency",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "MARGE_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "totals-continent.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "totals.Continent",
+   "layout": "LAY_FRM_TOTALS_CONTINENT",
+   "required": true,
+   "referenceRows": 854,
+   "columns": [
+    {
+     "name": "Continent",
+     "role": "entity",
+     "entity": "Continent"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "CA",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "UNITES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "UNITES",
+     "label": "Units sold",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "MARGE",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "totals-groupe.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "totals.Groupe",
+   "layout": "LAY_FRM_TOTALS_GROUPE",
+   "required": true,
+   "referenceRows": 122,
+   "columns": [
+    {
+     "name": "Groupe",
+     "role": "entity",
+     "entity": "Groupe"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "CA",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "UNITES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "UNITES",
+     "label": "Units sold",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "MARGE",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "totals-format.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "totals.Format",
+   "layout": "LAY_FRM_TOTALS_FORMAT",
+   "required": true,
+   "referenceRows": 610,
+   "columns": [
+    {
+     "name": "Format",
+     "role": "entity",
+     "entity": "Format"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "CA",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "UNITES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "UNITES",
+     "label": "Units sold",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "MARGE",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "taux-change.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "fx",
+   "layout": "LAY_FRM_TAUX_CHANGE",
+   "required": true,
+   "referenceRows": 4602,
+   "columns": [
+    {
+     "name": "Currency",
+     "role": "entity",
+     "entity": "Currency"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "RateType",
+     "role": "entity",
+     "entity": "RateType"
+    },
+    {
+     "name": "TAUX",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "magasins.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "magasins",
+   "layout": "LAY_FRM_MAGASINS",
+   "required": true,
+   "referenceRows": 260,
+   "columns": [
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "LATITUDE",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "LONGITUDE",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "SURFACE_M2",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "contours.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "contours",
+   "layout": "LAY_FRM_CONTOURS",
+   "required": true,
+   "referenceRows": 1042,
+   "columns": [
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Sommet",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "CONTOUR_X",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "CONTOUR_Z",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "zones.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "zones",
+   "layout": "LAY_FRM_ZONES",
+   "required": true,
+   "referenceRows": 1964,
+   "columns": [
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Famille",
+     "role": "entity",
+     "entity": "Famille"
+    },
+    {
+     "name": "ZONE_X",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "ZONE_Z",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "ZONE_SURFACE",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "ZONE_RATIO",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "ZONE_NIVEAUX",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "LINEAIRE_M",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "ALLEE",
+     "role": "attribute"
+    }
+   ]
+  },
+  "compte-resultat.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "pnl",
+   "layout": "LAY_FRM_COMPTE_RESULTAT",
+   "required": true,
+   "referenceRows": 24746,
+   "columns": [
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "TRANSPORT_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "TRANSPORT_LC",
+     "label": "Transport costs",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "LOYER_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "LOYER_LC",
+     "label": "Rent",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "MARKETING_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "MARKETING_LC",
+     "label": "Marketing",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "AUTRES_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "AUTRES_LC",
+     "label": "Other operating costs",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "AMORT_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "AMORT_LC",
+     "label": "Depreciation",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "MASSE_SAL_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "MASSE_SAL_LC",
+     "label": "Payroll",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "ETP",
+     "role": "measure",
+     "numeric": true,
+     "cube": "ETP",
+     "label": "Headcount (FTE)",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "EFFECTIF",
+     "role": "measure",
+     "numeric": true,
+     "cube": "EFFECTIF",
+     "label": "Headcount (persons)",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    }
+   ]
+  },
+  "bilan.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "balance",
+   "layout": "LAY_FRM_BILAN",
+   "required": true,
+   "referenceRows": 21366,
+   "columns": [
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "STOCK_VAL_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "STOCK_VAL_LC",
+     "label": "Month-end stock (value)",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "DETTES_FOURN_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "DETTES_FOURN_LC",
+     "label": "Supplier payables",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "IMMO_NETTES_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "IMMO_NETTES_LC",
+     "label": "Net fixed assets",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "STOCK_QTE",
+     "role": "measure",
+     "numeric": true,
+     "cube": "STOCK_QTE",
+     "label": "Month-end stock (qty)",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "ENTREES_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": "ENTREES_U",
+     "label": "Stock inflows (units)",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "SORTIES_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": "SORTIES_U",
+     "label": "Stock outflows (units)",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    }
+   ]
+  },
+  "marche.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "market",
+   "layout": "LAY_FRM_MARCHE",
+   "required": true,
+   "referenceRows": 20736,
+   "columns": [
+    {
+     "name": "Pays",
+     "role": "entity",
+     "entity": "Pays"
+    },
+    {
+     "name": "Famille",
+     "role": "entity",
+     "entity": "Famille"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "MARCHE_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "MARCHE_LC",
+     "label": "Market size (panel)",
+     "structure": [
+      "Pays",
+      "Famille",
+      "Month"
+     ]
+    }
+   ]
+  },
+  "approvisionnement.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "sourcing",
+   "layout": "LAY_FRM_APPROVISIONNEMENT",
+   "required": true,
+   "referenceRows": 7188,
+   "columns": [
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "SousFamille",
+     "role": "entity",
+     "entity": "SousFamille"
+    },
+    {
+     "name": "Entrepot",
+     "role": "entity",
+     "entity": "Entrepot"
+    },
+    {
+     "name": "MODE",
+     "role": "attribute"
+    },
+    {
+     "name": "DISTANCE_KM",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "DELAI_J",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "DEBUT",
+     "role": "attribute",
+     "month": true,
+     "format": "YYYYMM"
+    },
+    {
+     "name": "FIN",
+     "role": "attribute",
+     "month": true,
+     "format": "YYYYMM"
+    }
+   ]
+  },
+  "assortiment-entrepot.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "warehouseAssortment",
+   "layout": "LAY_FRM_ASSORTIMENT_ENTREPOT",
+   "required": true,
+   "referenceRows": 720,
+   "columns": [
+    {
+     "name": "Entrepot",
+     "role": "entity",
+     "entity": "Entrepot"
+    },
+    {
+     "name": "SousFamille",
+     "role": "entity",
+     "entity": "SousFamille"
+    },
+    {
+     "name": "DISPONIBLE",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "expeditions.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "shipments",
+   "layout": "LAY_FRM_EXPEDITIONS",
+   "required": true,
+   "referenceRows": 23301,
+   "columns": [
+    {
+     "name": "Entrepot",
+     "role": "entity",
+     "entity": "Entrepot"
+    },
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "MODE",
+     "role": "attribute"
+    },
+    {
+     "name": "UNITES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "UNITES",
+     "label": "Units sold",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "EXPEDITIONS",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "DELAI_REEL_J",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "OTIF_PCT",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "CO2_KG",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "colis-internet.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "parcels",
+   "layout": "LAY_FRM_COLIS_INTERNET",
+   "required": true,
+   "referenceRows": 770,
+   "columns": [
+    {
+     "name": "Entrepot",
+     "role": "entity",
+     "entity": "Entrepot"
+    },
+    {
+     "name": "Pays",
+     "role": "entity",
+     "entity": "Pays"
+    },
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "UNITES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "UNITES",
+     "label": "Units sold",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "COLIS",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "CA_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": "CA_LC",
+     "label": "Sales in local currency",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "DELAI_J",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "A_L_HEURE_PCT",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "fret-luxe.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "airLuxury",
+   "layout": "LAY_FRM_FRET_LUXE",
+   "required": true,
+   "referenceRows": 44,
+   "columns": [
+    {
+     "name": "Entrepot",
+     "role": "entity",
+     "entity": "Entrepot"
+    },
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Produit",
+     "role": "entity",
+     "entity": "Produit"
+    },
+    {
+     "name": "Famille",
+     "role": "entity",
+     "entity": "Famille"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "UNITES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "UNITES",
+     "label": "Units sold",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    }
+   ]
+  },
+  "exploitation.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "operations",
+   "layout": "LAY_FRM_EXPLOITATION",
+   "required": true,
+   "referenceRows": 21366,
+   "columns": [
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "ABSENCE_H",
+     "role": "measure",
+     "numeric": true,
+     "cube": "ABSENCE_H",
+     "label": "Absence hours",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "DEPARTS",
+     "role": "measure",
+     "numeric": true,
+     "cube": "DEPARTS",
+     "label": "Leavers",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "NPS",
+     "role": "measure",
+     "numeric": true,
+     "cube": "NPS",
+     "label": "Net Promoter Score",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "KWH",
+     "role": "measure",
+     "numeric": true,
+     "cube": "KWH",
+     "label": "Energy (kWh)",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    }
+   ]
+  },
+  "flux-primaires.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "primaryFlows",
+   "layout": "LAY_FRM_FLUX_PRIMAIRES",
+   "required": true,
+   "referenceRows": 10744,
+   "columns": [
+    {
+     "name": "Fournisseur",
+     "role": "entity",
+     "entity": "Fournisseur"
+    },
+    {
+     "name": "Entrepot",
+     "role": "entity",
+     "entity": "Entrepot"
+    },
+    {
+     "name": "Famille",
+     "role": "entity",
+     "entity": "Famille"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "UNITES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "UNITES",
+     "label": "Units sold",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "MODE",
+     "role": "attribute"
+    },
+    {
+     "name": "DISTANCE_KM",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "DELAI_J",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "DELAI_REEL_J",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "VALEUR_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "FRET_LC",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "VALEUR_EUR",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "FRET_EUR",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "CO2_KG",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "flux-transferts.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "transfers",
+   "layout": "LAY_FRM_FLUX_TRANSFERTS",
+   "required": true,
+   "referenceRows": 4372,
+   "columns": [
+    {
+     "name": "Origine",
+     "role": "attribute"
+    },
+    {
+     "name": "Destination",
+     "role": "attribute"
+    },
+    {
+     "name": "Famille",
+     "role": "entity",
+     "entity": "Famille"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "UNITES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "UNITES",
+     "label": "Units sold",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "MODE",
+     "role": "attribute"
+    },
+    {
+     "name": "DISTANCE_KM",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "DELAI_J",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "DELAI_REEL_J",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "CO2_KG",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "TRANSIT",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "stock-entrepot.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "warehouseStock",
+   "layout": "LAY_FRM_STOCK_ENTREPOT",
+   "required": true,
+   "referenceRows": 7228,
+   "columns": [
+    {
+     "name": "Entrepot",
+     "role": "entity",
+     "entity": "Entrepot"
+    },
+    {
+     "name": "Famille",
+     "role": "entity",
+     "entity": "Famille"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "STOCK_DEBUT_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "ENTREES_PRIM_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "ENTREES_TRANSF_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "SORTIES_TRANSF_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "SORTIES_SEC_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "STOCK_FIN_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "STOCK_CIBLE_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "production.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "production",
+   "layout": "LAY_FRM_PRODUCTION",
+   "required": true,
+   "referenceRows": 1540,
+   "columns": [
+    {
+     "name": "Ligne",
+     "role": "entity",
+     "entity": "Ligne"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "PROD_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": "PROD_U",
+     "label": "Production (units)",
+     "structure": [
+      "Ligne",
+      "Month",
+      "Scenario"
+     ]
+    }
+   ]
+  },
+  "capacite.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "capacity",
+   "layout": "LAY_FRM_CAPACITE",
+   "required": true,
+   "referenceRows": 2112,
+   "columns": [
+    {
+     "name": "Ligne",
+     "role": "entity",
+     "entity": "Ligne"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "JOURS_OUVRES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "JOURS_OUVRES",
+     "label": "Working days",
+     "structure": [
+      "Ligne",
+      "Month"
+     ]
+    },
+    {
+     "name": "TAUX_JOUR_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": "TAUX_JOUR_U",
+     "label": "Daily line rate (units/day)",
+     "structure": [
+      "Ligne",
+      "Month"
+     ]
+    },
+    {
+     "name": "DISPO_PCT",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "CAPA_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": "CAPA_U",
+     "label": "Line capacity (units)",
+     "structure": [
+      "Ligne",
+      "Month"
+     ]
+    }
+   ]
+  },
+  "reseau-entrepot.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "network",
+   "layout": "LAY_FRM_RESEAU_ENTREPOT",
+   "required": true,
+   "referenceRows": 1226,
+   "columns": [
+    {
+     "name": "Entrepot",
+     "role": "entity",
+     "entity": "Entrepot"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "NIVEAU",
+     "role": "attribute"
+    },
+    {
+     "name": "PARENT",
+     "role": "attribute"
+    }
+   ]
+  },
+  "plan-sourcing.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "sourcingPlan",
+   "layout": "LAY_FRM_PLAN_SOURCING",
+   "required": true,
+   "referenceRows": 312,
+   "columns": [
+    {
+     "name": "Entrepot",
+     "role": "entity",
+     "entity": "Entrepot"
+    },
+    {
+     "name": "Famille",
+     "role": "entity",
+     "entity": "Famille"
+    },
+    {
+     "name": "Fournisseur",
+     "role": "entity",
+     "entity": "Fournisseur"
+    },
+    {
+     "name": "VIA",
+     "role": "attribute"
+    },
+    {
+     "name": "PART_PCT",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "stock-zone.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "zoneStock",
+   "layout": "LAY_FRM_STOCK_ZONE",
+   "required": true,
+   "referenceRows": 6927,
+   "columns": [
+    {
+     "name": "Entrepot",
+     "role": "entity",
+     "entity": "Entrepot"
+    },
+    {
+     "name": "ZoneStock",
+     "role": "entity",
+     "entity": "ZoneStock"
+    },
+    {
+     "name": "Famille",
+     "role": "entity",
+     "entity": "Famille"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "STOCK_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "capacite-zone.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "zoneCapacity",
+   "layout": "LAY_FRM_CAPACITE_ZONE",
+   "required": true,
+   "referenceRows": 79,
+   "columns": [
+    {
+     "name": "Entrepot",
+     "role": "entity",
+     "entity": "Entrepot"
+    },
+    {
+     "name": "ZoneStock",
+     "role": "entity",
+     "entity": "ZoneStock"
+    },
+    {
+     "name": "CAPA_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": "CAPA_U",
+     "label": "Line capacity (units)",
+     "structure": [
+      "Ligne",
+      "Month"
+     ]
+    }
+   ]
+  },
+  "stock-destination.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "destinationStock",
+   "layout": "LAY_FRM_STOCK_DESTINATION",
+   "required": true,
+   "referenceRows": 38660,
+   "columns": [
+    {
+     "name": "Entrepot",
+     "role": "entity",
+     "entity": "Entrepot"
+    },
+    {
+     "name": "Destination",
+     "role": "attribute"
+    },
+    {
+     "name": "Famille",
+     "role": "entity",
+     "entity": "Famille"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "STOCK_U",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "esg.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "esg",
+   "layout": "LAY_FRM_ESG",
+   "required": true,
+   "referenceRows": 17255,
+   "columns": [
+    {
+     "name": "Site",
+     "role": "attribute"
+    },
+    {
+     "name": "TYPE_SITE",
+     "role": "attribute"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Scenario",
+     "role": "entity",
+     "entity": "Scenario"
+    },
+    {
+     "name": "KWH",
+     "role": "measure",
+     "numeric": true,
+     "cube": "KWH",
+     "label": "Energy (kWh)",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "KWH_ENR",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "DECHETS_KG",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "DECHETS_VALO_KG",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "EAU_M3",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "EFFECTIF",
+     "role": "measure",
+     "numeric": true,
+     "cube": "EFFECTIF",
+     "label": "Headcount (persons)",
+     "structure": [
+      "Magasin",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "HEURES_FORMATION",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "ACCIDENTS",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "colis-internet-statut.csv": {
+   "origin": "BOARD_DATASET",
+   "key": "parcelDispatch",
+   "layout": "LAY_FRM_COLIS_INTERNET_STATUT",
+   "required": true,
+   "referenceRows": 27720,
+   "columns": [
+    {
+     "name": "Entrepot",
+     "role": "entity",
+     "entity": "Entrepot"
+    },
+    {
+     "name": "Pays",
+     "role": "entity",
+     "entity": "Pays"
+    },
+    {
+     "name": "Magasin",
+     "role": "entity",
+     "entity": "Magasin"
+    },
+    {
+     "name": "Produit",
+     "role": "entity",
+     "entity": "Produit"
+    },
+    {
+     "name": "Month",
+     "role": "entity",
+     "entity": "Month",
+     "format": "YYYYMM"
+    },
+    {
+     "name": "DateSnapshot",
+     "role": "attribute"
+    },
+    {
+     "name": "HeureSnapshotLocale",
+     "role": "attribute"
+    },
+    {
+     "name": "HeureDepartLocale",
+     "role": "attribute"
+    },
+    {
+     "name": "StatutColis",
+     "role": "attribute"
+    },
+    {
+     "name": "COLIS",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    },
+    {
+     "name": "UNITES",
+     "role": "measure",
+     "numeric": true,
+     "cube": "UNITES",
+     "label": "Units sold",
+     "structure": [
+      "Magasin",
+      "Famille",
+      "Month",
+      "Scenario"
+     ]
+    },
+    {
+     "name": "COLIS_A_RISQUE",
+     "role": "measure",
+     "numeric": true,
+     "cube": null,
+     "label": null,
+     "structure": null
+    }
+   ]
+  },
+  "ref-Groupe.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Groupe",
+   "layout": "LAY_FRM_REF_GROUPE",
+   "required": true,
+   "members": 1,
+   "parents": [],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Groupe",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Continent.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Continent",
+   "layout": "LAY_FRM_REF_CONTINENT",
+   "required": true,
+   "members": 7,
+   "parents": [
+    "Groupe"
+   ],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Continent",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Groupe",
+     "role": "parent",
+     "entity": "Groupe",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Pays.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Pays",
+   "layout": "LAY_FRM_REF_PAYS",
+   "required": true,
+   "members": 76,
+   "parents": [
+    "Continent",
+    "Currency"
+   ],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Pays",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Continent",
+     "role": "parent",
+     "entity": "Continent",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Currency",
+     "role": "parent",
+     "entity": "Currency",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Hemisphere",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Climat",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Iso",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Secteur.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Secteur",
+   "layout": "LAY_FRM_REF_SECTEUR",
+   "required": true,
+   "members": 4,
+   "parents": [
+    "Pays"
+   ],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Secteur",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Pays",
+     "role": "parent",
+     "entity": "Pays",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Ville.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Ville",
+   "layout": "LAY_FRM_REF_VILLE",
+   "required": true,
+   "members": 260,
+   "parents": [
+    "Pays"
+   ],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Ville",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Pays",
+     "role": "parent",
+     "entity": "Pays",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Land",
+     "role": "attribute",
+     "type": "text",
+     "always": false
+    },
+    {
+     "name": "LandNom",
+     "role": "attribute",
+     "type": "text",
+     "always": false
+    },
+    {
+     "name": "Secteur",
+     "role": "attribute",
+     "type": "text",
+     "always": false
+    }
+   ]
+  },
+  "ref-Format.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Format",
+   "layout": "LAY_FRM_REF_FORMAT",
+   "required": true,
+   "members": 5,
+   "parents": [],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Format",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Magasin.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Magasin",
+   "layout": "LAY_FRM_REF_MAGASIN",
+   "required": true,
+   "members": 260,
+   "parents": [
+    "Ville",
+    "Format"
+   ],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Magasin",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Ville",
+     "role": "parent",
+     "entity": "Ville",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Format",
+     "role": "parent",
+     "entity": "Format",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Ouverture",
+     "role": "attribute",
+     "type": "text",
+     "always": true,
+     "month": true,
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Statut",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Adresse",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "CodePostal",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Fuseau",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Horaires",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Directeur",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "ContactEmail",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "ContactTelephone",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Resume_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Resume_en",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Univers.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Univers",
+   "layout": "LAY_FRM_REF_UNIVERS",
+   "required": true,
+   "members": 3,
+   "parents": [],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Univers",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Entrepot.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Entrepot",
+   "layout": "LAY_FRM_REF_ENTREPOT",
+   "required": true,
+   "members": 30,
+   "parents": [],
+   "json": [
+    "Latitude",
+    "Longitude",
+    "SurfaceM2",
+    "ColisInternet",
+    "LivraisonMagasins",
+    "TransfertsEntrants",
+    "TransfertsSortants"
+   ],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Entrepot",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Iso",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "PaysNom",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "PaysNom_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Ville",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Latitude",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    },
+    {
+     "name": "Longitude",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    },
+    {
+     "name": "Type",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Ouverture",
+     "role": "attribute",
+     "type": "text",
+     "always": true,
+     "month": true,
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Fermeture",
+     "role": "attribute",
+     "type": "text",
+     "always": true,
+     "month": true,
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Statut",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "SurfaceM2",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    },
+    {
+     "name": "Fuseau",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Niveau",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Continent",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "ColisInternet",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    },
+    {
+     "name": "Directeur",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "ContactEmail",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "ContactTelephone",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Resume_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Resume_en",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Taille",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "LivraisonMagasins",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    },
+    {
+     "name": "TransfertsEntrants",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    },
+    {
+     "name": "TransfertsSortants",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    }
+   ]
+  },
+  "ref-Mode.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Mode",
+   "layout": "LAY_FRM_REF_MODE",
+   "required": true,
+   "members": 3,
+   "parents": [],
+   "json": [
+    "CAPA_U",
+    "PALETTES"
+   ],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Mode",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Conteneur",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Conteneur_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "CAPA_U",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    },
+    {
+     "name": "PALETTES",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    }
+   ]
+  },
+  "ref-Famille.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Famille",
+   "layout": "LAY_FRM_REF_FAMILLE",
+   "required": true,
+   "members": 8,
+   "parents": [
+    "Univers"
+   ],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Famille",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Univers",
+     "role": "parent",
+     "entity": "Univers",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-SousFamille.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "SousFamille",
+   "layout": "LAY_FRM_REF_SOUSFAMILLE",
+   "required": true,
+   "members": 24,
+   "parents": [
+    "Famille"
+   ],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "SousFamille",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Famille",
+     "role": "parent",
+     "entity": "Famille",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Marque.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Marque",
+   "layout": "LAY_FRM_REF_MARQUE",
+   "required": true,
+   "members": 7,
+   "parents": [],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Marque",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Type",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Type_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Origine",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Proprietaire",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-TypeFournisseur.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "TypeFournisseur",
+   "layout": "LAY_FRM_REF_TYPEFOURNISSEUR",
+   "required": true,
+   "members": 3,
+   "parents": [],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "TypeFournisseur",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Fournisseur.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Fournisseur",
+   "layout": "LAY_FRM_REF_FOURNISSEUR",
+   "required": true,
+   "members": 22,
+   "parents": [
+    "TypeFournisseur",
+    "Currency"
+   ],
+   "json": [
+    "Latitude",
+    "Longitude",
+    "CapaciteNominaleJour"
+   ],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Fournisseur",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "TypeFournisseur",
+     "role": "parent",
+     "entity": "TypeFournisseur",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Iso",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "PaysNom",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "PaysNom_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Ville",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Latitude",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    },
+    {
+     "name": "Longitude",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    },
+    {
+     "name": "Currency",
+     "role": "parent",
+     "entity": "Currency",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Ouverture",
+     "role": "attribute",
+     "type": "text",
+     "always": true,
+     "month": true,
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Familles",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Fuseau",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Directeur",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "ContactEmail",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "ContactTelephone",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Resume_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Resume_en",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "CapaciteNominaleJour",
+     "role": "attribute",
+     "type": "json",
+     "always": false
+    },
+    {
+     "name": "Taille",
+     "role": "attribute",
+     "type": "text",
+     "always": false
+    },
+    {
+     "name": "Marque",
+     "role": "attribute",
+     "type": "text",
+     "always": false
+    }
+   ]
+  },
+  "ref-Ligne.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Ligne",
+   "layout": "LAY_FRM_REF_LIGNE",
+   "required": true,
+   "members": 44,
+   "parents": [
+    "Fournisseur",
+    "Famille"
+   ],
+   "json": [
+    "TauxJourU"
+   ],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Ligne",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Fournisseur",
+     "role": "parent",
+     "entity": "Fournisseur",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Famille",
+     "role": "parent",
+     "entity": "Famille",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "TauxJourU",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    }
+   ]
+  },
+  "ref-ZoneStock.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "ZoneStock",
+   "layout": "LAY_FRM_REF_ZONESTOCK",
+   "required": true,
+   "members": 4,
+   "parents": [],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "ZoneStock",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-TypeSite.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "TypeSite",
+   "layout": "LAY_FRM_REF_TYPESITE",
+   "required": true,
+   "members": 3,
+   "parents": [],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "TypeSite",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Produit.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Produit",
+   "layout": "LAY_FRM_REF_PRODUIT",
+   "required": true,
+   "members": 46,
+   "parents": [
+    "SousFamille",
+    "Marque"
+   ],
+   "json": [
+    "Nouveau",
+    "Luxe"
+   ],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Produit",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "SousFamille",
+     "role": "parent",
+     "entity": "SousFamille",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Marque",
+     "role": "parent",
+     "entity": "Marque",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Conditionnement",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Nouveau",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    },
+    {
+     "name": "Luxe",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    }
+   ]
+  },
+  "ref-Canal.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Canal",
+   "layout": "LAY_FRM_REF_CANAL",
+   "required": true,
+   "members": 4,
+   "parents": [],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Canal",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Role.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Role",
+   "layout": "LAY_FRM_REF_ROLE",
+   "required": true,
+   "members": 6,
+   "parents": [],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Role",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Promotion.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Promotion",
+   "layout": "LAY_FRM_REF_PROMOTION",
+   "required": true,
+   "members": 36,
+   "parents": [],
+   "json": [
+    "Familles",
+    "Pays"
+   ],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Promotion",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Mecanique",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Mecanique_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Debut",
+     "role": "attribute",
+     "type": "text",
+     "always": true,
+     "month": true,
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Fin",
+     "role": "attribute",
+     "type": "text",
+     "always": true,
+     "month": true,
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Familles",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    },
+    {
+     "name": "Pays",
+     "role": "attribute",
+     "type": "json",
+     "always": true
+    }
+   ]
+  },
+  "ref-Scenario.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Scenario",
+   "layout": "LAY_FRM_REF_SCENARIO",
+   "required": true,
+   "members": 5,
+   "parents": [],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Scenario",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-RateType.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "RateType",
+   "layout": "LAY_FRM_REF_RATETYPE",
+   "required": true,
+   "members": 3,
+   "parents": [],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "RateType",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Currency.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Currency",
+   "layout": "LAY_FRM_REF_CURRENCY",
+   "required": true,
+   "members": 40,
+   "parents": [],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Currency",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Year.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Year",
+   "layout": "LAY_FRM_REF_YEAR",
+   "required": true,
+   "members": 4,
+   "parents": [],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Year",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Semester.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Semester",
+   "layout": "LAY_FRM_REF_SEMESTER",
+   "required": true,
+   "members": 8,
+   "parents": [
+    "Year"
+   ],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Semester",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Year",
+     "role": "parent",
+     "entity": "Year",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Quadrimester.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Quadrimester",
+   "layout": "LAY_FRM_REF_QUADRIMESTER",
+   "required": true,
+   "members": 12,
+   "parents": [
+    "Year"
+   ],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Quadrimester",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Year",
+     "role": "parent",
+     "entity": "Year",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Quarter.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Quarter",
+   "layout": "LAY_FRM_REF_QUARTER",
+   "required": true,
+   "members": 16,
+   "parents": [
+    "Year"
+   ],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Quarter",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Year",
+     "role": "parent",
+     "entity": "Year",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Season.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Season",
+   "layout": "LAY_FRM_REF_SEASON",
+   "required": true,
+   "members": 17,
+   "parents": [],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Season",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "description_fr",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Kind",
+     "role": "attribute",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "ref-Month.csv": {
+   "origin": "BOARD_ENTITY",
+   "entity": "Month",
+   "layout": "LAY_FRM_REF_MONTH",
+   "required": true,
+   "members": 48,
+   "parents": [
+    "Quarter",
+    "Semester",
+    "Quadrimester",
+    "Season"
+   ],
+   "json": [],
+   "columns": [
+    {
+     "name": "code",
+     "role": "code",
+     "entity": "Month",
+     "type": "text",
+     "always": true,
+     "month": true,
+     "format": "YYYYMM"
+    },
+    {
+     "name": "Quarter",
+     "role": "parent",
+     "entity": "Quarter",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Semester",
+     "role": "parent",
+     "entity": "Semester",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Quadrimester",
+     "role": "parent",
+     "entity": "Quadrimester",
+     "type": "text",
+     "always": true
+    },
+    {
+     "name": "Season",
+     "role": "parent",
+     "entity": "Season",
+     "type": "text",
+     "always": true
+    }
+   ]
+  },
+  "frame-context.csv": {
+   "origin": "BOARD_CONTEXT",
+   "layout": "LAY_FRM_CONTEXT",
+   "required": true,
+   "columns": [
+    {
+     "name": "Parametre",
+     "role": "attribute"
+    },
+    {
+     "name": "Valeur",
+     "role": "attribute"
+    }
+   ],
+   "parameters": {
+    "closedThrough": "dernier mois clos (AAAAMM)",
+    "month": "mois ouvert par défaut (AAAAMM)",
+    "scenario": "version par défaut (ACT)",
+    "compare": "version de comparaison par défaut (BU)",
+    "currency": "devise de reporting (EUR)",
+    "editableVersion": "version saisissable (FC_CUSTOM)",
+    "exportedAt": "horodatage ISO 8601 de l'extraction",
+    "exportedBy": "procédure ou utilisateur",
+    "dataModel": "nom du Data Model"
+   }
+  },
+  "visuals.json": {
+   "origin": "CONFIG",
+   "required": true,
+   "note": "versionné avec la frame (dossier config), hors extraction Board en v0.24"
+  },
+  "lineage.json": {
+   "origin": "CONFIG",
+   "required": true,
+   "note": "versionné avec la frame (dossier config), hors extraction Board en v0.24"
+  },
+  "company.json": {
+   "origin": "CONFIG",
+   "required": true,
+   "note": "versionné avec la frame (dossier config), hors extraction Board en v0.24"
+  },
+  "workflow.json": {
+   "origin": "CONFIG",
+   "required": true,
+   "note": "versionné avec la frame (dossier config), hors extraction Board en v0.24"
+  },
+  "manifest.json": {
+   "origin": "BUILT",
+   "note": "assemblé par la publication : config/manifest.base.json + frame-context.csv + référentiels"
+  }
+ }
+}

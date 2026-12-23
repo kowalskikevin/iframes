@@ -1,0 +1,3239 @@
+{
+ "_comment": "Amorce FICTIVE d'un cycle de validation du Forecast (choix CoE). Personnes, statuts et commentaires inventés. En pilote : statuts portés par des Cubes Board.",
+ "cycle": {
+  "code": "FC27-C1",
+  "en": "Forecast cycle 1 - 2027",
+  "fr": "Cycle de Forecast 1 - 2027",
+  "version": "FC_CUSTOM",
+  "opened": "2026-12-01",
+  "deadlines": {
+   "Magasin": "2026-12-11",
+   "SousFamille": "2026-12-14",
+   "Famille": "2026-12-16",
+   "Pays": "2026-12-17",
+   "Continent": "2026-12-19",
+   "Groupe": "2026-12-22"
+  }
+ },
+ "tracks": {
+  "geo": [
+   "Magasin",
+   "Pays",
+   "Continent",
+   "Groupe"
+  ],
+  "product": [
+   "SousFamille",
+   "Famille",
+   "Groupe"
+  ]
+ },
+ "roles": {
+  "Magasin": [
+   "Store manager",
+   "Responsable magasin"
+  ],
+  "Pays": [
+   "Country manager",
+   "Responsable pays"
+  ],
+  "Continent": [
+   "Continent manager",
+   "Responsable continent"
+  ],
+  "Groupe": [
+   "Group controller",
+   "Contrôleur de gestion groupe"
+  ],
+  "SousFamille": [
+   "Sub-family manager",
+   "Responsable sous-famille"
+  ],
+  "Famille": [
+   "Family manager",
+   "Responsable famille"
+  ]
+ },
+ "nodes": {
+  "Magasin|LIL": "Pays|FR",
+  "Pays|FR": "Continent|EU",
+  "Continent|EU": "Groupe|TOTAL",
+  "Magasin|PAR": "Pays|FR",
+  "Magasin|NAN": "Pays|FR",
+  "Magasin|SXB": "Pays|FR",
+  "Magasin|RNS": "Pays|FR",
+  "Magasin|LYO": "Pays|FR",
+  "Magasin|MRS": "Pays|FR",
+  "Magasin|BOD": "Pays|FR",
+  "Magasin|TLS": "Pays|FR",
+  "Magasin|NCE": "Pays|FR",
+  "Magasin|MPL": "Pays|FR",
+  "Magasin|MIL": "Pays|IT",
+  "Pays|IT": "Continent|EU",
+  "Magasin|ROM": "Pays|IT",
+  "Magasin|TOR": "Pays|IT",
+  "Magasin|NAP": "Pays|IT",
+  "Magasin|BLQ": "Pays|IT",
+  "Magasin|FLR": "Pays|IT",
+  "Magasin|VCE": "Pays|IT",
+  "Magasin|LON": "Pays|GB",
+  "Pays|GB": "Continent|EU",
+  "Magasin|MAN": "Pays|GB",
+  "Magasin|BHM": "Pays|GB",
+  "Magasin|LDS": "Pays|GB",
+  "Magasin|BRS": "Pays|GB",
+  "Magasin|LPL": "Pays|GB",
+  "Magasin|NCL": "Pays|GB",
+  "Magasin|BSH": "Pays|GB",
+  "Magasin|BER": "Pays|DE",
+  "Pays|DE": "Continent|EU",
+  "Magasin|MUC": "Pays|DE",
+  "Magasin|HAM": "Pays|DE",
+  "Magasin|CGN": "Pays|DE",
+  "Magasin|FRA": "Pays|DE",
+  "Magasin|STR": "Pays|DE",
+  "Magasin|DUS": "Pays|DE",
+  "Magasin|LEJ": "Pays|DE",
+  "Magasin|DRS": "Pays|DE",
+  "Magasin|HAJ": "Pays|DE",
+  "Magasin|NUE": "Pays|DE",
+  "Magasin|AMS": "Pays|NL",
+  "Pays|NL": "Continent|EU",
+  "Magasin|RTM": "Pays|NL",
+  "Magasin|UTR": "Pays|NL",
+  "Magasin|EIN": "Pays|NL",
+  "Magasin|HAG": "Pays|NL",
+  "Magasin|CHS": "Pays|CH",
+  "Pays|CH": "Continent|EU",
+  "Magasin|ZRH": "Pays|CH",
+  "Magasin|GVA": "Pays|CH",
+  "Magasin|BSL": "Pays|CH",
+  "Magasin|BRU": "Pays|BE",
+  "Pays|BE": "Continent|EU",
+  "Magasin|ANR": "Pays|BE",
+  "Magasin|LGG": "Pays|BE",
+  "Magasin|GNT": "Pays|BE",
+  "Magasin|CRL": "Pays|BE",
+  "Magasin|LUX": "Pays|LU",
+  "Pays|LU": "Continent|EU",
+  "Magasin|MAD": "Pays|ES",
+  "Pays|ES": "Continent|EU",
+  "Magasin|BCN": "Pays|ES",
+  "Magasin|VLC": "Pays|ES",
+  "Magasin|SVQ": "Pays|ES",
+  "Magasin|BIO": "Pays|ES",
+  "Magasin|AGP": "Pays|ES",
+  "Magasin|ZAZ": "Pays|ES",
+  "Magasin|LIS": "Pays|PT",
+  "Pays|PT": "Continent|EU",
+  "Magasin|OPO": "Pays|PT",
+  "Magasin|FAO": "Pays|PT",
+  "Magasin|DUB": "Pays|IE",
+  "Pays|IE": "Continent|EU",
+  "Magasin|ORK": "Pays|IE",
+  "Magasin|WAW": "Pays|PL",
+  "Pays|PL": "Continent|EU",
+  "Magasin|KRK": "Pays|PL",
+  "Magasin|GDN": "Pays|PL",
+  "Magasin|ATH": "Pays|GR",
+  "Pays|GR": "Continent|EU",
+  "Magasin|SKG": "Pays|GR",
+  "Magasin|NIC": "Pays|CY",
+  "Pays|CY": "Continent|EU",
+  "Magasin|BOS": "Pays|US",
+  "Pays|US": "Continent|NA",
+  "Continent|NA": "Groupe|TOTAL",
+  "Magasin|NYC": "Pays|US",
+  "Magasin|PHL": "Pays|US",
+  "Magasin|CHI": "Pays|US",
+  "Magasin|MSP": "Pays|US",
+  "Magasin|ATL": "Pays|US",
+  "Magasin|MIA": "Pays|US",
+  "Magasin|DFW": "Pays|US",
+  "Magasin|AUS": "Pays|US",
+  "Magasin|DEN": "Pays|US",
+  "Magasin|SFO": "Pays|US",
+  "Magasin|LAX": "Pays|US",
+  "Magasin|SEA": "Pays|US",
+  "Magasin|YYZ": "Pays|CA",
+  "Pays|CA": "Continent|NA",
+  "Magasin|YUL": "Pays|CA",
+  "Magasin|YVR": "Pays|CA",
+  "Magasin|YYC": "Pays|CA",
+  "Magasin|YOW": "Pays|CA",
+  "Magasin|YQB": "Pays|CA",
+  "Magasin|YEG": "Pays|CA",
+  "Magasin|YWG": "Pays|CA",
+  "Magasin|YHZ": "Pays|CA",
+  "Magasin|YYJ": "Pays|CA",
+  "Magasin|YXE": "Pays|CA",
+  "Magasin|MSS": "Pays|CA",
+  "Magasin|MEX": "Pays|MX",
+  "Pays|MX": "Continent|NA",
+  "Magasin|GDL": "Pays|MX",
+  "Magasin|MTY": "Pays|MX",
+  "Magasin|SAO": "Pays|BR",
+  "Pays|BR": "Continent|SA",
+  "Continent|SA": "Groupe|TOTAL",
+  "Magasin|RIO": "Pays|BR",
+  "Magasin|BHZ": "Pays|BR",
+  "Magasin|CWB": "Pays|BR",
+  "Magasin|BUE": "Pays|AR",
+  "Pays|AR": "Continent|SA",
+  "Magasin|CBA": "Pays|AR",
+  "Magasin|CAY": "Pays|GF",
+  "Pays|GF": "Continent|SA",
+  "Magasin|CAS": "Pays|MA",
+  "Pays|MA": "Continent|AF",
+  "Continent|AF": "Groupe|TOTAL",
+  "Magasin|RAK": "Pays|MA",
+  "Magasin|TUN": "Pays|TN",
+  "Pays|TN": "Continent|AF",
+  "Magasin|JNB": "Pays|ZA",
+  "Pays|ZA": "Continent|AF",
+  "Magasin|CPT": "Pays|ZA",
+  "Magasin|DUR": "Pays|ZA",
+  "Magasin|DXB": "Pays|AE",
+  "Pays|AE": "Continent|AS",
+  "Continent|AS": "Groupe|TOTAL",
+  "Magasin|AUH": "Pays|AE",
+  "Magasin|SHJ": "Pays|AE",
+  "Magasin|DOH": "Pays|QA",
+  "Pays|QA": "Continent|AS",
+  "Magasin|BOM": "Pays|IN",
+  "Pays|IN": "Continent|AS",
+  "Magasin|DEL": "Pays|IN",
+  "Magasin|BLR": "Pays|IN",
+  "Magasin|MAA": "Pays|IN",
+  "Magasin|BKK": "Pays|TH",
+  "Pays|TH": "Continent|AS",
+  "Magasin|CNX": "Pays|TH",
+  "Magasin|KUL": "Pays|MY",
+  "Pays|MY": "Continent|AS",
+  "Magasin|PEN": "Pays|MY",
+  "Magasin|SIN": "Pays|SG",
+  "Pays|SG": "Continent|AS",
+  "Magasin|SGJ": "Pays|SG",
+  "Magasin|TYO": "Pays|JP",
+  "Pays|JP": "Continent|AS",
+  "Magasin|OSA": "Pays|JP",
+  "Magasin|NGO": "Pays|JP",
+  "Magasin|FUK": "Pays|JP",
+  "Magasin|SEL": "Pays|KR",
+  "Pays|KR": "Continent|AS",
+  "Magasin|PUS": "Pays|KR",
+  "Magasin|ICN": "Pays|KR",
+  "Magasin|SYD": "Pays|AU",
+  "Pays|AU": "Continent|OC",
+  "Continent|OC": "Groupe|TOTAL",
+  "Magasin|MEL": "Pays|AU",
+  "Magasin|BNE": "Pays|AU",
+  "Magasin|PER": "Pays|AU",
+  "Magasin|AKL": "Pays|NZ",
+  "Pays|NZ": "Continent|OC",
+  "Magasin|WLG": "Pays|NZ",
+  "Magasin|BKN": "Pays|US",
+  "Magasin|EWR": "Pays|US",
+  "Magasin|JCY": "Pays|US",
+  "Magasin|PIT": "Pays|US",
+  "Magasin|CBG": "Pays|US",
+  "Magasin|HFD": "Pays|US",
+  "Magasin|PVD": "Pays|US",
+  "Magasin|NPV": "Pays|US",
+  "Magasin|DTW": "Pays|US",
+  "Magasin|CMH": "Pays|US",
+  "Magasin|CLE": "Pays|US",
+  "Magasin|CVG": "Pays|US",
+  "Magasin|MKE": "Pays|US",
+  "Magasin|STL": "Pays|US",
+  "Magasin|MCI": "Pays|US",
+  "Magasin|IND": "Pays|US",
+  "Magasin|STP": "Pays|US",
+  "Magasin|HOU": "Pays|US",
+  "Magasin|SAT": "Pays|US",
+  "Magasin|MCO": "Pays|US",
+  "Magasin|TPA": "Pays|US",
+  "Magasin|ATB": "Pays|US",
+  "Magasin|CLT": "Pays|US",
+  "Magasin|RDU": "Pays|US",
+  "Magasin|BNA": "Pays|US",
+  "Magasin|RIC": "Pays|US",
+  "Magasin|WAS": "Pays|US",
+  "Magasin|BWI": "Pays|US",
+  "Magasin|MSY": "Pays|US",
+  "Magasin|SDF": "Pays|US",
+  "Magasin|PHX": "Pays|US",
+  "Magasin|LAS": "Pays|US",
+  "Magasin|PDX": "Pays|US",
+  "Magasin|SAN": "Pays|US",
+  "Magasin|SJC": "Pays|US",
+  "Magasin|SLC": "Pays|US",
+  "Magasin|ABQ": "Pays|US",
+  "Magasin|HAN": "Pays|VN",
+  "Pays|VN": "Continent|AS",
+  "Magasin|SGN": "Pays|VN",
+  "Magasin|DAD": "Pays|VN",
+  "Magasin|CPH": "Pays|DK",
+  "Pays|DK": "Continent|EU",
+  "Magasin|AAR": "Pays|DK",
+  "Magasin|VIE": "Pays|AT",
+  "Pays|AT": "Continent|EU",
+  "Magasin|GRZ": "Pays|AT",
+  "Magasin|SZG": "Pays|AT",
+  "Magasin|ALG": "Pays|DZ",
+  "Pays|DZ": "Continent|AF",
+  "Magasin|ORN": "Pays|DZ",
+  "Magasin|DKR": "Pays|SN",
+  "Pays|SN": "Continent|AF",
+  "Magasin|THS": "Pays|SN",
+  "Magasin|CAI": "Pays|EG",
+  "Pays|EG": "Continent|AF",
+  "Magasin|ALY": "Pays|EG",
+  "Magasin|GIZ": "Pays|EG",
+  "Magasin|RUH": "Pays|SA",
+  "Pays|SA": "Continent|AS",
+  "Magasin|JED": "Pays|SA",
+  "Magasin|DMM": "Pays|SA",
+  "Magasin|LAD": "Pays|AO",
+  "Pays|AO": "Continent|AF",
+  "Magasin|BEN": "Pays|AO",
+  "Magasin|ABJ": "Pays|CI",
+  "Pays|CI": "Continent|AF",
+  "Magasin|YAM": "Pays|CI",
+  "Magasin|UIO": "Pays|EC",
+  "Pays|EC": "Continent|SA",
+  "Magasin|GYE": "Pays|EC",
+  "Magasin|MVD": "Pays|UY",
+  "Pays|UY": "Continent|SA",
+  "Magasin|PDP": "Pays|UY",
+  "Magasin|TLV": "Pays|IL",
+  "Pays|IL": "Continent|AS",
+  "Magasin|JRS": "Pays|IL",
+  "Magasin|HFA": "Pays|IL",
+  "Magasin|LOS": "Pays|NG",
+  "Pays|NG": "Continent|AF",
+  "Magasin|ABV": "Pays|NG",
+  "Magasin|BAH": "Pays|BH",
+  "Pays|BH": "Continent|AS",
+  "Magasin|MCT": "Pays|OM",
+  "Pays|OM": "Continent|AS",
+  "Magasin|PNH": "Pays|KH",
+  "Pays|KH": "Continent|AS",
+  "Magasin|REP": "Pays|KH",
+  "Magasin|CGK": "Pays|ID",
+  "Pays|ID": "Continent|AS",
+  "Magasin|SUB": "Pays|ID",
+  "Magasin|DPS": "Pays|ID",
+  "Magasin|PRG": "Pays|CZ",
+  "Pays|CZ": "Continent|EU",
+  "Magasin|BRQ": "Pays|CZ",
+  "Magasin|STO": "Pays|SE",
+  "Pays|SE": "Continent|EU",
+  "Magasin|GOT": "Pays|SE",
+  "Magasin|MMX": "Pays|SE",
+  "Magasin|OSL": "Pays|NO",
+  "Pays|NO": "Continent|EU",
+  "Magasin|BGO": "Pays|NO",
+  "Magasin|HEL": "Pays|FI",
+  "Pays|FI": "Continent|EU",
+  "Magasin|TMP": "Pays|FI",
+  "Magasin|PGN": "Pays|FR",
+  "Magasin|CDG": "Pays|FR",
+  "Magasin|LST": "Pays|GB",
+  "Magasin|BHF": "Pays|DE",
+  "Magasin|MCE": "Pays|IT",
+  "Magasin|ATO": "Pays|ES",
+  "Magasin|AMC": "Pays|NL",
+  "Magasin|ZHB": "Pays|CH",
+  "Magasin|NYG": "Pays|US",
+  "Magasin|CHL": "Pays|US",
+  "Magasin|TYS": "Pays|JP",
+  "Magasin|SIA": "Pays|SG",
+  "Magasin|SEO": "Pays|KR",
+  "Magasin|SYC": "Pays|AU",
+  "Magasin|DXA": "Pays|AE",
+  "Magasin|VXS": "Pays|AT",
+  "Magasin|WFR": "Pays|W_FR",
+  "Pays|W_FR": "Continent|WEB",
+  "Continent|WEB": "Groupe|TOTAL",
+  "Magasin|WDE": "Pays|W_DE",
+  "Pays|W_DE": "Continent|WEB",
+  "Magasin|WIT": "Pays|W_IT",
+  "Pays|W_IT": "Continent|WEB",
+  "Magasin|WES": "Pays|W_ES",
+  "Pays|W_ES": "Continent|WEB",
+  "Magasin|WNL": "Pays|W_NL",
+  "Pays|W_NL": "Continent|WEB",
+  "Magasin|WBE": "Pays|W_BE",
+  "Pays|W_BE": "Continent|WEB",
+  "Magasin|WLU": "Pays|W_LU",
+  "Pays|W_LU": "Continent|WEB",
+  "Magasin|WPT": "Pays|W_PT",
+  "Pays|W_PT": "Continent|WEB",
+  "Magasin|WIE": "Pays|W_IE",
+  "Pays|W_IE": "Continent|WEB",
+  "Magasin|WAT": "Pays|W_AT",
+  "Pays|W_AT": "Continent|WEB",
+  "Magasin|WFI": "Pays|W_FI",
+  "Pays|W_FI": "Continent|WEB",
+  "Magasin|WGR": "Pays|W_GR",
+  "Pays|W_GR": "Continent|WEB",
+  "Magasin|WCY": "Pays|W_CY",
+  "Pays|W_CY": "Continent|WEB",
+  "Magasin|WGB": "Pays|W_GB",
+  "Pays|W_GB": "Continent|WEB",
+  "Magasin|WCH": "Pays|W_CH",
+  "Pays|W_CH": "Continent|WEB",
+  "Magasin|WPL": "Pays|W_PL",
+  "Pays|W_PL": "Continent|WEB",
+  "Magasin|WCZ": "Pays|W_CZ",
+  "Pays|W_CZ": "Continent|WEB",
+  "Magasin|WDK": "Pays|W_DK",
+  "Pays|W_DK": "Continent|WEB",
+  "Magasin|WSE": "Pays|W_SE",
+  "Pays|W_SE": "Continent|WEB",
+  "Magasin|WNO": "Pays|W_NO",
+  "Pays|W_NO": "Continent|WEB",
+  "Magasin|WUS": "Pays|W_US",
+  "Pays|W_US": "Continent|WEB",
+  "Magasin|WCA": "Pays|W_CA",
+  "Pays|W_CA": "Continent|WEB",
+  "Famille|HOME": "Groupe|TOTAL",
+  "SousFamille|HOME_SPR": "Famille|HOME",
+  "SousFamille|HOME_SOL": "Famille|HOME",
+  "SousFamille|HOME_VAI": "Famille|HOME",
+  "Famille|LESS": "Groupe|TOTAL",
+  "SousFamille|LESS_LIQ": "Famille|LESS",
+  "SousFamille|LESS_CAP": "Famille|LESS",
+  "SousFamille|LESS_ASS": "Famille|LESS",
+  "Famille|PAP": "Groupe|TOTAL",
+  "SousFamille|PAP_TOI": "Famille|PAP",
+  "SousFamille|PAP_ESS": "Famille|PAP",
+  "SousFamille|PAP_MOU": "Famille|PAP",
+  "Famille|SKIN": "Groupe|TOTAL",
+  "SousFamille|SKIN_VIS": "Famille|SKIN",
+  "SousFamille|SKIN_SOL": "Famille|SKIN",
+  "SousFamille|SKIN_COR": "Famille|SKIN",
+  "Famille|HAIR": "Groupe|TOTAL",
+  "SousFamille|HAIR_SHA": "Famille|HAIR",
+  "SousFamille|HAIR_SOI": "Famille|HAIR",
+  "SousFamille|HAIR_COI": "Famille|HAIR",
+  "Famille|DEO": "Groupe|TOTAL",
+  "SousFamille|DEO_DEO": "Famille|DEO",
+  "SousFamille|DEO_ORA": "Famille|DEO",
+  "SousFamille|DEO_BOU": "Famille|DEO",
+  "Famille|BAIN": "Groupe|TOTAL",
+  "SousFamille|BAIN_GEL": "Famille|BAIN",
+  "SousFamille|BAIN_SAV": "Famille|BAIN",
+  "SousFamille|BAIN_MOU": "Famille|BAIN",
+  "Famille|RAS": "Groupe|TOTAL",
+  "SousFamille|RAS_RAS": "Famille|RAS",
+  "SousFamille|RAS_MOU": "Famille|RAS",
+  "SousFamille|RAS_APR": "Famille|RAS",
+  "Groupe|TOTAL": null
+ },
+ "owners": {
+  "Magasin|LIL": "Yusuf Moreau",
+  "Pays|FR": "Hugo Becker",
+  "Continent|EU": "Priya Dubois",
+  "Magasin|PAR": "Maria Tanaka",
+  "Magasin|NAN": "Kwame Cohen",
+  "Magasin|SXB": "Lucas Martin",
+  "Magasin|RNS": "Pierre Fernández",
+  "Magasin|LYO": "Mei Wright",
+  "Magasin|MRS": "Jin Okafor",
+  "Magasin|BOD": "Mei Kim",
+  "Magasin|TLS": "Yusuf Chen",
+  "Magasin|NCE": "Nadia Kim",
+  "Magasin|MPL": "Tomás Taylor",
+  "Magasin|MIL": "Fatou Kim",
+  "Pays|IT": "Ines Fernández",
+  "Magasin|ROM": "Fatou Iyer",
+  "Magasin|TOR": "Lena Fernández",
+  "Magasin|NAP": "Ines Cohen",
+  "Magasin|BLQ": "Laila Santos",
+  "Magasin|FLR": "Nadia Rahman",
+  "Magasin|VCE": "Jin Haddad",
+  "Magasin|LON": "Ravi Rossi",
+  "Pays|GB": "Sofia Larsen",
+  "Magasin|MAN": "Leila Garcia",
+  "Magasin|BHM": "Marco Rossi",
+  "Magasin|LDS": "Elif Leroy",
+  "Magasin|BRS": "Ravi Mensah",
+  "Magasin|LPL": "Rafael Martin",
+  "Magasin|NCL": "Jin Tanaka",
+  "Magasin|BSH": "Omar Fernández",
+  "Magasin|BER": "Kenji Yilmaz",
+  "Pays|DE": "Jin Taylor",
+  "Magasin|MUC": "Hana Garcia",
+  "Magasin|HAM": "Leila Taylor",
+  "Magasin|CGN": "Mei Novak",
+  "Magasin|FRA": "Lucas Lopez",
+  "Magasin|STR": "Tomás Sharma",
+  "Magasin|DUS": "Nadia Pereira",
+  "Magasin|LEJ": "Clara Laurent",
+  "Magasin|DRS": "Laila Haddad",
+  "Magasin|HAJ": "Noah Weber",
+  "Magasin|NUE": "Kwame Martin",
+  "Magasin|AMS": "Ravi Pereira",
+  "Pays|NL": "Ana Moreau",
+  "Magasin|RTM": "Amara Novak",
+  "Magasin|UTR": "Elif Haddad",
+  "Magasin|EIN": "Jonas Rahman",
+  "Magasin|HAG": "Aiko Okafor",
+  "Magasin|CHS": "Priya Iyer",
+  "Pays|CH": "Ines Weber",
+  "Magasin|ZRH": "Ravi Becker",
+  "Magasin|GVA": "Zoe Tanaka",
+  "Magasin|BSL": "Clara Novak",
+  "Magasin|BRU": "Ines Fernández",
+  "Pays|BE": "Hana Wagner",
+  "Magasin|ANR": "Laila Okafor",
+  "Magasin|LGG": "Lena Bianchi",
+  "Magasin|GNT": "Alex Tanaka",
+  "Magasin|CRL": "Pierre Pereira",
+  "Magasin|LUX": "Erik Chen",
+  "Pays|LU": "Aiko Bianchi",
+  "Magasin|MAD": "Tomás Nakamura",
+  "Pays|ES": "Laila Lopez",
+  "Magasin|BCN": "Kenji Rossi",
+  "Magasin|VLC": "Erik Pereira",
+  "Magasin|SVQ": "Alex Chen",
+  "Magasin|BIO": "Marco Pereira",
+  "Magasin|AGP": "Hugo Moreau",
+  "Magasin|ZAZ": "Kwame Okafor",
+  "Magasin|LIS": "Lucas Iyer",
+  "Pays|PT": "Zoe Laurent",
+  "Magasin|OPO": "Nadia Dubois",
+  "Magasin|FAO": "Felix Benali",
+  "Magasin|DUB": "Ravi Benali",
+  "Pays|IE": "Alex Nakamura",
+  "Magasin|ORK": "Mei Kim",
+  "Magasin|WAW": "Pierre Tanaka",
+  "Pays|PL": "Mateo Taylor",
+  "Magasin|KRK": "Rafael Santos",
+  "Magasin|GDN": "Jin Laurent",
+  "Magasin|ATH": "Ingrid Laurent",
+  "Pays|GR": "Rafael Benali",
+  "Magasin|SKG": "Pierre Fernández",
+  "Magasin|NIC": "Marco Sato",
+  "Pays|CY": "Marco Weber",
+  "Magasin|BOS": "Ines Martin",
+  "Pays|US": "Jin Wagner",
+  "Continent|NA": "Alex Silva",
+  "Magasin|NYC": "Kwame Fernández",
+  "Magasin|PHL": "Priya Costa",
+  "Magasin|CHI": "Felix Karimi",
+  "Magasin|MSP": "Kenji Bianchi",
+  "Magasin|ATL": "Nadia Cohen",
+  "Magasin|MIA": "Jin Kim",
+  "Magasin|DFW": "Kenji Leroy",
+  "Magasin|AUS": "Chloé Leroy",
+  "Magasin|DEN": "Diego Wagner",
+  "Magasin|SFO": "Priya Laurent",
+  "Magasin|LAX": "Diego Nakamura",
+  "Magasin|SEA": "Ines Diop",
+  "Magasin|YYZ": "Maria Wright",
+  "Pays|CA": "Pierre Larsen",
+  "Magasin|YUL": "Noah Chen",
+  "Magasin|YVR": "Mateo Tanaka",
+  "Magasin|YYC": "Diego Wagner",
+  "Magasin|YOW": "Yusuf Silva",
+  "Magasin|YQB": "Omar Okafor",
+  "Magasin|YEG": "Yusuf Haddad",
+  "Magasin|YWG": "Laila Karimi",
+  "Magasin|YHZ": "Priya Kim",
+  "Magasin|YYJ": "Nadia Sharma",
+  "Magasin|YXE": "Marco Tanaka",
+  "Magasin|MSS": "Samuel Diop",
+  "Magasin|MEX": "Hana Diop",
+  "Pays|MX": "Priya Cohen",
+  "Magasin|GDL": "Ines Mensah",
+  "Magasin|MTY": "Zoe Garcia",
+  "Magasin|SAO": "Clara Weber",
+  "Pays|BR": "Diego Fernández",
+  "Continent|SA": "Aya Sharma",
+  "Magasin|RIO": "Erik Haddad",
+  "Magasin|BHZ": "Erik Wright",
+  "Magasin|CWB": "Laila Dubois",
+  "Magasin|BUE": "Maria Rahman",
+  "Pays|AR": "Pierre Park",
+  "Magasin|CBA": "Priya Becker",
+  "Magasin|CAY": "Felix Moreau",
+  "Pays|GF": "Marco Fernández",
+  "Magasin|CAS": "Laila Rossi",
+  "Pays|MA": "Pierre Rahman",
+  "Continent|AF": "Diego Nakamura",
+  "Magasin|RAK": "Amara Pereira",
+  "Magasin|TUN": "Diego Rahman",
+  "Pays|TN": "Jin Taylor",
+  "Magasin|JNB": "Chloé Sharma",
+  "Pays|ZA": "Nadia Rahman",
+  "Magasin|CPT": "Clara Laurent",
+  "Magasin|DUR": "Ines Fernández",
+  "Magasin|DXB": "Hugo Novak",
+  "Pays|AE": "Yusuf Kim",
+  "Continent|AS": "Priya Sato",
+  "Magasin|AUH": "Zoe Park",
+  "Magasin|SHJ": "Rafael Park",
+  "Magasin|DOH": "Pierre Benali",
+  "Pays|QA": "Laila Okafor",
+  "Magasin|BOM": "Mateo Wright",
+  "Pays|IN": "Fatou Martin",
+  "Magasin|DEL": "Tomás Kim",
+  "Magasin|BLR": "Noah Sharma",
+  "Magasin|MAA": "Ines Okafor",
+  "Magasin|BKK": "Elif Mensah",
+  "Pays|TH": "Laila Taylor",
+  "Magasin|CNX": "Lucas Mensah",
+  "Magasin|KUL": "Clara Leroy",
+  "Pays|MY": "Chloé Dubois",
+  "Magasin|PEN": "Yusuf Park",
+  "Magasin|SIN": "Erik Kim",
+  "Pays|SG": "Marco Yilmaz",
+  "Magasin|SGJ": "Fatou Weber",
+  "Magasin|TYO": "Jin Weber",
+  "Pays|JP": "Hana Benali",
+  "Magasin|OSA": "Ana Chen",
+  "Magasin|NGO": "Pierre Pereira",
+  "Magasin|FUK": "Pierre Laurent",
+  "Magasin|SEL": "Rafael Larsen",
+  "Pays|KR": "Ravi Kim",
+  "Magasin|PUS": "Hana Santos",
+  "Magasin|ICN": "Omar Garcia",
+  "Magasin|SYD": "Hugo Lopez",
+  "Pays|AU": "Amara Demir",
+  "Continent|OC": "Lucas Iyer",
+  "Magasin|MEL": "Amara Iyer",
+  "Magasin|BNE": "Mateo Dubois",
+  "Magasin|PER": "Ravi Cohen",
+  "Magasin|AKL": "Priya Leroy",
+  "Pays|NZ": "Yusuf Sato",
+  "Magasin|WLG": "Leila Nakamura",
+  "Magasin|BKN": "Pierre Bianchi",
+  "Magasin|EWR": "Chloé Nakamura",
+  "Magasin|JCY": "Jonas Okafor",
+  "Magasin|PIT": "Aiko Kim",
+  "Magasin|CBG": "Jonas Chen",
+  "Magasin|HFD": "Jin Laurent",
+  "Magasin|PVD": "Hugo Yilmaz",
+  "Magasin|NPV": "Felix Wagner",
+  "Magasin|DTW": "Nadia Benali",
+  "Magasin|CMH": "Samuel Diop",
+  "Magasin|CLE": "Kenji Pereira",
+  "Magasin|CVG": "Alex Weber",
+  "Magasin|MKE": "Ines Kim",
+  "Magasin|STL": "Fatou Haddad",
+  "Magasin|MCI": "Priya Johansson",
+  "Magasin|IND": "Ingrid Martin",
+  "Magasin|STP": "Aiko Bianchi",
+  "Magasin|HOU": "Lena Becker",
+  "Magasin|SAT": "Ana Nakamura",
+  "Magasin|MCO": "Leila Johansson",
+  "Magasin|TPA": "Mei Mensah",
+  "Magasin|ATB": "Sofia Karimi",
+  "Magasin|CLT": "Mei Novak",
+  "Magasin|RDU": "Ingrid Tanaka",
+  "Magasin|BNA": "Mei Leroy",
+  "Magasin|RIC": "Amara Leroy",
+  "Magasin|WAS": "Zoe Tanaka",
+  "Magasin|BWI": "Laila Taylor",
+  "Magasin|MSY": "Maria Mensah",
+  "Magasin|SDF": "Alex Wagner",
+  "Magasin|PHX": "Laila Weber",
+  "Magasin|LAS": "Hana Mensah",
+  "Magasin|PDX": "Priya Taylor",
+  "Magasin|SAN": "Marco Pereira",
+  "Magasin|SJC": "Lucas Kim",
+  "Magasin|SLC": "Erik Laurent",
+  "Magasin|ABQ": "Ravi Tanaka",
+  "Magasin|HAN": "Chloé Karimi",
+  "Pays|VN": "Mateo Park",
+  "Magasin|SGN": "Ines Yilmaz",
+  "Magasin|DAD": "Nadia Silva",
+  "Magasin|CPH": "Noah Mensah",
+  "Pays|DK": "Hugo Moreau",
+  "Magasin|AAR": "Lucas Okafor",
+  "Magasin|VIE": "Laila Mensah",
+  "Pays|AT": "Jin Yilmaz",
+  "Magasin|GRZ": "Omar Bianchi",
+  "Magasin|SZG": "Hugo Pereira",
+  "Magasin|ALG": "Hana Tanaka",
+  "Pays|DZ": "Ravi Bianchi",
+  "Magasin|ORN": "Mei Sharma",
+  "Magasin|DKR": "Mateo Costa",
+  "Pays|SN": "Chloé Silva",
+  "Magasin|THS": "Elif Cohen",
+  "Magasin|CAI": "Mateo Dubois",
+  "Pays|EG": "Ingrid Wagner",
+  "Magasin|ALY": "Elif Johansson",
+  "Magasin|GIZ": "Ingrid Santos",
+  "Magasin|RUH": "Clara Dubois",
+  "Pays|SA": "Maria Larsen",
+  "Magasin|JED": "Hugo Becker",
+  "Magasin|DMM": "Samuel Johansson",
+  "Magasin|LAD": "Lena Weber",
+  "Pays|AO": "Pierre Nakamura",
+  "Magasin|BEN": "Priya Cohen",
+  "Magasin|ABJ": "Kenji Tanaka",
+  "Pays|CI": "Diego Tanaka",
+  "Magasin|YAM": "Ravi Laurent",
+  "Magasin|UIO": "Aya Nakamura",
+  "Pays|EC": "Priya Dubois",
+  "Magasin|GYE": "Jin Cohen",
+  "Magasin|MVD": "Laila Wagner",
+  "Pays|UY": "Jin Cohen",
+  "Magasin|PDP": "Ana Haddad",
+  "Magasin|TLV": "Kwame Wright",
+  "Pays|IL": "Marco Dubois",
+  "Magasin|JRS": "Marco Martin",
+  "Magasin|HFA": "Rafael Haddad",
+  "Magasin|LOS": "Yusuf Park",
+  "Pays|NG": "Yusuf Benali",
+  "Magasin|ABV": "Omar Johansson",
+  "Magasin|BAH": "Mei Demir",
+  "Pays|BH": "Jonas Pereira",
+  "Magasin|MCT": "Sofia Johansson",
+  "Pays|OM": "Kenji Diop",
+  "Magasin|PNH": "Maria Santos",
+  "Pays|KH": "Maria Moreau",
+  "Magasin|REP": "Kwame Novak",
+  "Magasin|CGK": "Rafael Weber",
+  "Pays|ID": "Nadia Garcia",
+  "Magasin|SUB": "Hugo Diop",
+  "Magasin|DPS": "Diego Karimi",
+  "Magasin|PRG": "Jonas Martin",
+  "Pays|CZ": "Rafael Pereira",
+  "Magasin|BRQ": "Kwame Rossi",
+  "Magasin|STO": "Ingrid Iyer",
+  "Pays|SE": "Elif Lopez",
+  "Magasin|GOT": "Kenji Lopez",
+  "Magasin|MMX": "Nadia Cohen",
+  "Magasin|OSL": "Diego Bianchi",
+  "Pays|NO": "Zoe Dubois",
+  "Magasin|BGO": "Omar Mensah",
+  "Magasin|HEL": "Tomás Pereira",
+  "Pays|FI": "Pierre Karimi",
+  "Magasin|TMP": "Ravi Johansson",
+  "Magasin|PGN": "Noah Leroy",
+  "Magasin|CDG": "Mateo Lopez",
+  "Magasin|LST": "Laila Yilmaz",
+  "Magasin|BHF": "Hana Moreau",
+  "Magasin|MCE": "Samuel Pereira",
+  "Magasin|ATO": "Hana Park",
+  "Magasin|AMC": "Samuel Okafor",
+  "Magasin|ZHB": "Omar Moreau",
+  "Magasin|NYG": "Sofia Haddad",
+  "Magasin|CHL": "Samuel Becker",
+  "Magasin|TYS": "Tomás Taylor",
+  "Magasin|SIA": "Hana Lopez",
+  "Magasin|SEO": "Maria Moreau",
+  "Magasin|SYC": "Mateo Mensah",
+  "Magasin|DXA": "Ingrid Tanaka",
+  "Magasin|VXS": "Aya Bianchi",
+  "Magasin|WFR": "Nadia Costa",
+  "Pays|W_FR": "Nadia Novak",
+  "Continent|WEB": "Noah Nakamura",
+  "Magasin|WDE": "Kwame Leroy",
+  "Pays|W_DE": "Aiko Kim",
+  "Magasin|WIT": "Marco Leroy",
+  "Pays|W_IT": "Maria Garcia",
+  "Magasin|WES": "Rafael Nakamura",
+  "Pays|W_ES": "Amara Demir",
+  "Magasin|WNL": "Sofia Johansson",
+  "Pays|W_NL": "Elif Larsen",
+  "Magasin|WBE": "Zoe Dubois",
+  "Pays|W_BE": "Kwame Bianchi",
+  "Magasin|WLU": "Alex Benali",
+  "Pays|W_LU": "Felix Taylor",
+  "Magasin|WPT": "Aiko Larsen",
+  "Pays|W_PT": "Alex Karimi",
+  "Magasin|WIE": "Amara Mensah",
+  "Pays|W_IE": "Lena Sato",
+  "Magasin|WAT": "Nadia Karimi",
+  "Pays|W_AT": "Felix Larsen",
+  "Magasin|WFI": "Leila Demir",
+  "Pays|W_FI": "Samuel Silva",
+  "Magasin|WGR": "Ana Sharma",
+  "Pays|W_GR": "Omar Tanaka",
+  "Magasin|WCY": "Hugo Santos",
+  "Pays|W_CY": "Priya Dubois",
+  "Magasin|WGB": "Noah Wagner",
+  "Pays|W_GB": "Hugo Garcia",
+  "Magasin|WCH": "Ines Costa",
+  "Pays|W_CH": "Nadia Sharma",
+  "Magasin|WPL": "Zoe Tanaka",
+  "Pays|W_PL": "Aiko Diop",
+  "Magasin|WCZ": "Chloé Garcia",
+  "Pays|W_CZ": "Ana Sato",
+  "Magasin|WDK": "Felix Nakamura",
+  "Pays|W_DK": "Ravi Haddad",
+  "Magasin|WSE": "Felix Fernández",
+  "Pays|W_SE": "Lucas Weber",
+  "Magasin|WNO": "Nadia Kim",
+  "Pays|W_NO": "Hana Pereira",
+  "Magasin|WUS": "Ingrid Lopez",
+  "Pays|W_US": "Amara Santos",
+  "Magasin|WCA": "Chloé Lopez",
+  "Pays|W_CA": "Noah Bianchi",
+  "Famille|HOME": "Leila Dubois",
+  "SousFamille|HOME_SPR": "Ravi Cohen",
+  "SousFamille|HOME_SOL": "Ravi Chen",
+  "SousFamille|HOME_VAI": "Erik Karimi",
+  "Famille|LESS": "Clara Nakamura",
+  "SousFamille|LESS_LIQ": "Diego Iyer",
+  "SousFamille|LESS_CAP": "Laila Costa",
+  "SousFamille|LESS_ASS": "Yusuf Taylor",
+  "Famille|PAP": "Pierre Bianchi",
+  "SousFamille|PAP_TOI": "Laila Chen",
+  "SousFamille|PAP_ESS": "Amara Yilmaz",
+  "SousFamille|PAP_MOU": "Ines Laurent",
+  "Famille|SKIN": "Omar Cohen",
+  "SousFamille|SKIN_VIS": "Erik Diop",
+  "SousFamille|SKIN_SOL": "Diego Okafor",
+  "SousFamille|SKIN_COR": "Aya Mensah",
+  "Famille|HAIR": "Aya Fernández",
+  "SousFamille|HAIR_SHA": "Hugo Haddad",
+  "SousFamille|HAIR_SOI": "Ingrid Rossi",
+  "SousFamille|HAIR_COI": "Jin Cohen",
+  "Famille|DEO": "Jonas Rahman",
+  "SousFamille|DEO_DEO": "Hana Okafor",
+  "SousFamille|DEO_ORA": "Kenji Weber",
+  "SousFamille|DEO_BOU": "Erik Costa",
+  "Famille|BAIN": "Diego Benali",
+  "SousFamille|BAIN_GEL": "Hana Dubois",
+  "SousFamille|BAIN_SAV": "Lena Mensah",
+  "SousFamille|BAIN_MOU": "Yusuf Bianchi",
+  "Famille|RAS": "Nadia Bianchi",
+  "SousFamille|RAS_RAS": "Pierre Park",
+  "SousFamille|RAS_MOU": "Jonas Garcia",
+  "SousFamille|RAS_APR": "Zoe Weber",
+  "Groupe|TOTAL": "Giulia Ferraro"
+ },
+ "status": {
+  "Magasin|LIL": "open",
+  "Magasin|PAR": "submitted",
+  "Magasin|NAN": "open",
+  "Magasin|SXB": "open",
+  "Magasin|RNS": "open",
+  "Magasin|LYO": "approved",
+  "Magasin|MRS": "open",
+  "Magasin|BOD": "approved",
+  "Magasin|TLS": "approved",
+  "Magasin|NCE": "rejected",
+  "Magasin|MPL": "open",
+  "Magasin|PGN": "approved",
+  "Magasin|CDG": "open",
+  "Pays|FR": "open",
+  "Magasin|MIL": "approved",
+  "Magasin|ROM": "submitted",
+  "Magasin|TOR": "open",
+  "Magasin|NAP": "approved",
+  "Magasin|BLQ": "approved",
+  "Magasin|FLR": "approved",
+  "Magasin|VCE": "approved",
+  "Magasin|MCE": "open",
+  "Pays|IT": "open",
+  "Magasin|LON": "approved",
+  "Magasin|MAN": "submitted",
+  "Magasin|BHM": "open",
+  "Magasin|LDS": "approved",
+  "Magasin|BRS": "submitted",
+  "Magasin|LPL": "open",
+  "Magasin|NCL": "open",
+  "Magasin|BSH": "open",
+  "Magasin|LST": "approved",
+  "Pays|GB": "open",
+  "Magasin|BER": "approved",
+  "Magasin|MUC": "open",
+  "Magasin|HAM": "submitted",
+  "Magasin|CGN": "submitted",
+  "Magasin|FRA": "submitted",
+  "Magasin|STR": "open",
+  "Magasin|DUS": "approved",
+  "Magasin|LEJ": "rejected",
+  "Magasin|DRS": "approved",
+  "Magasin|HAJ": "open",
+  "Magasin|NUE": "approved",
+  "Magasin|BHF": "approved",
+  "Pays|DE": "open",
+  "Magasin|AMS": "submitted",
+  "Magasin|RTM": "open",
+  "Magasin|UTR": "submitted",
+  "Magasin|EIN": "approved",
+  "Magasin|HAG": "rejected",
+  "Magasin|AMC": "open",
+  "Pays|NL": "open",
+  "Magasin|CHS": "open",
+  "Magasin|ZRH": "open",
+  "Magasin|GVA": "approved",
+  "Magasin|BSL": "submitted",
+  "Magasin|ZHB": "approved",
+  "Pays|CH": "open",
+  "Magasin|BRU": "approved",
+  "Magasin|ANR": "submitted",
+  "Magasin|LGG": "open",
+  "Magasin|GNT": "submitted",
+  "Magasin|CRL": "rejected",
+  "Pays|BE": "open",
+  "Magasin|LUX": "submitted",
+  "Pays|LU": "open",
+  "Magasin|MAD": "approved",
+  "Magasin|BCN": "open",
+  "Magasin|VLC": "open",
+  "Magasin|SVQ": "submitted",
+  "Magasin|BIO": "approved",
+  "Magasin|AGP": "submitted",
+  "Magasin|ZAZ": "approved",
+  "Magasin|ATO": "submitted",
+  "Pays|ES": "open",
+  "Magasin|LIS": "submitted",
+  "Magasin|OPO": "open",
+  "Magasin|FAO": "open",
+  "Pays|PT": "open",
+  "Magasin|DUB": "approved",
+  "Magasin|ORK": "submitted",
+  "Pays|IE": "open",
+  "Magasin|WAW": "submitted",
+  "Magasin|KRK": "submitted",
+  "Magasin|GDN": "approved",
+  "Pays|PL": "open",
+  "Magasin|ATH": "approved",
+  "Magasin|SKG": "submitted",
+  "Pays|GR": "open",
+  "Magasin|NIC": "submitted",
+  "Pays|CY": "open",
+  "Magasin|CPH": "rejected",
+  "Magasin|AAR": "approved",
+  "Pays|DK": "open",
+  "Magasin|VIE": "submitted",
+  "Magasin|GRZ": "approved",
+  "Magasin|SZG": "approved",
+  "Magasin|VXS": "approved",
+  "Pays|AT": "open",
+  "Magasin|PRG": "submitted",
+  "Magasin|BRQ": "open",
+  "Pays|CZ": "open",
+  "Magasin|STO": "submitted",
+  "Magasin|GOT": "rejected",
+  "Magasin|MMX": "open",
+  "Pays|SE": "open",
+  "Magasin|OSL": "submitted",
+  "Magasin|BGO": "open",
+  "Pays|NO": "open",
+  "Magasin|HEL": "approved",
+  "Magasin|TMP": "approved",
+  "Pays|FI": "submitted",
+  "Continent|EU": "open",
+  "Magasin|BOS": "submitted",
+  "Magasin|NYC": "submitted",
+  "Magasin|PHL": "approved",
+  "Magasin|CHI": "approved",
+  "Magasin|MSP": "submitted",
+  "Magasin|ATL": "open",
+  "Magasin|MIA": "submitted",
+  "Magasin|DFW": "open",
+  "Magasin|AUS": "approved",
+  "Magasin|DEN": "approved",
+  "Magasin|SFO": "submitted",
+  "Magasin|LAX": "rejected",
+  "Magasin|SEA": "approved",
+  "Magasin|BKN": "submitted",
+  "Magasin|EWR": "submitted",
+  "Magasin|JCY": "approved",
+  "Magasin|PIT": "open",
+  "Magasin|CBG": "approved",
+  "Magasin|HFD": "open",
+  "Magasin|PVD": "submitted",
+  "Magasin|NPV": "approved",
+  "Magasin|DTW": "approved",
+  "Magasin|CMH": "submitted",
+  "Magasin|CLE": "approved",
+  "Magasin|CVG": "open",
+  "Magasin|MKE": "submitted",
+  "Magasin|STL": "approved",
+  "Magasin|MCI": "approved",
+  "Magasin|IND": "submitted",
+  "Magasin|STP": "submitted",
+  "Magasin|HOU": "submitted",
+  "Magasin|SAT": "approved",
+  "Magasin|MCO": "approved",
+  "Magasin|TPA": "approved",
+  "Magasin|ATB": "submitted",
+  "Magasin|CLT": "approved",
+  "Magasin|RDU": "approved",
+  "Magasin|BNA": "rejected",
+  "Magasin|RIC": "rejected",
+  "Magasin|WAS": "approved",
+  "Magasin|BWI": "open",
+  "Magasin|MSY": "approved",
+  "Magasin|SDF": "submitted",
+  "Magasin|PHX": "submitted",
+  "Magasin|LAS": "approved",
+  "Magasin|PDX": "submitted",
+  "Magasin|SAN": "submitted",
+  "Magasin|SJC": "submitted",
+  "Magasin|SLC": "submitted",
+  "Magasin|ABQ": "submitted",
+  "Magasin|NYG": "submitted",
+  "Magasin|CHL": "approved",
+  "Pays|US": "open",
+  "Magasin|YYZ": "open",
+  "Magasin|YUL": "submitted",
+  "Magasin|YVR": "approved",
+  "Magasin|YYC": "submitted",
+  "Magasin|YOW": "submitted",
+  "Magasin|YQB": "submitted",
+  "Magasin|YEG": "approved",
+  "Magasin|YWG": "submitted",
+  "Magasin|YHZ": "submitted",
+  "Magasin|YYJ": "rejected",
+  "Magasin|YXE": "open",
+  "Magasin|MSS": "open",
+  "Pays|CA": "open",
+  "Magasin|MEX": "submitted",
+  "Magasin|GDL": "submitted",
+  "Magasin|MTY": "submitted",
+  "Pays|MX": "open",
+  "Continent|NA": "open",
+  "Magasin|SAO": "submitted",
+  "Magasin|RIO": "open",
+  "Magasin|BHZ": "open",
+  "Magasin|CWB": "rejected",
+  "Pays|BR": "open",
+  "Magasin|BUE": "open",
+  "Magasin|CBA": "open",
+  "Pays|AR": "open",
+  "Magasin|CAY": "submitted",
+  "Pays|GF": "open",
+  "Magasin|UIO": "approved",
+  "Magasin|GYE": "submitted",
+  "Pays|EC": "open",
+  "Magasin|MVD": "submitted",
+  "Magasin|PDP": "submitted",
+  "Pays|UY": "open",
+  "Continent|SA": "open",
+  "Magasin|CAS": "submitted",
+  "Magasin|RAK": "approved",
+  "Pays|MA": "open",
+  "Magasin|TUN": "rejected",
+  "Pays|TN": "open",
+  "Magasin|JNB": "submitted",
+  "Magasin|CPT": "submitted",
+  "Magasin|DUR": "open",
+  "Pays|ZA": "open",
+  "Magasin|ALG": "submitted",
+  "Magasin|ORN": "open",
+  "Pays|DZ": "open",
+  "Magasin|DKR": "approved",
+  "Magasin|THS": "submitted",
+  "Pays|SN": "open",
+  "Magasin|CAI": "approved",
+  "Magasin|ALY": "submitted",
+  "Magasin|GIZ": "open",
+  "Pays|EG": "open",
+  "Magasin|LAD": "approved",
+  "Magasin|BEN": "submitted",
+  "Pays|AO": "open",
+  "Magasin|ABJ": "open",
+  "Magasin|YAM": "submitted",
+  "Pays|CI": "open",
+  "Magasin|LOS": "approved",
+  "Magasin|ABV": "open",
+  "Pays|NG": "open",
+  "Continent|AF": "open",
+  "Magasin|DXB": "open",
+  "Magasin|AUH": "rejected",
+  "Magasin|SHJ": "rejected",
+  "Magasin|DXA": "open",
+  "Pays|AE": "open",
+  "Magasin|DOH": "submitted",
+  "Pays|QA": "open",
+  "Magasin|BOM": "open",
+  "Magasin|DEL": "open",
+  "Magasin|BLR": "submitted",
+  "Magasin|MAA": "open",
+  "Pays|IN": "open",
+  "Magasin|BKK": "approved",
+  "Magasin|CNX": "open",
+  "Pays|TH": "open",
+  "Magasin|KUL": "open",
+  "Magasin|PEN": "approved",
+  "Pays|MY": "open",
+  "Magasin|SIN": "approved",
+  "Magasin|SGJ": "submitted",
+  "Magasin|SIA": "approved",
+  "Pays|SG": "open",
+  "Magasin|TYO": "submitted",
+  "Magasin|OSA": "open",
+  "Magasin|NGO": "open",
+  "Magasin|FUK": "submitted",
+  "Magasin|TYS": "submitted",
+  "Pays|JP": "open",
+  "Magasin|SEL": "approved",
+  "Magasin|PUS": "open",
+  "Magasin|ICN": "submitted",
+  "Magasin|SEO": "submitted",
+  "Pays|KR": "open",
+  "Magasin|HAN": "approved",
+  "Magasin|SGN": "open",
+  "Magasin|DAD": "approved",
+  "Pays|VN": "open",
+  "Magasin|RUH": "submitted",
+  "Magasin|JED": "rejected",
+  "Magasin|DMM": "open",
+  "Pays|SA": "open",
+  "Magasin|TLV": "approved",
+  "Magasin|JRS": "submitted",
+  "Magasin|HFA": "open",
+  "Pays|IL": "open",
+  "Magasin|BAH": "submitted",
+  "Pays|BH": "open",
+  "Magasin|MCT": "approved",
+  "Pays|OM": "submitted",
+  "Magasin|PNH": "submitted",
+  "Magasin|REP": "submitted",
+  "Pays|KH": "open",
+  "Magasin|CGK": "submitted",
+  "Magasin|SUB": "open",
+  "Magasin|DPS": "approved",
+  "Pays|ID": "open",
+  "Continent|AS": "open",
+  "Magasin|SYD": "submitted",
+  "Magasin|MEL": "rejected",
+  "Magasin|BNE": "submitted",
+  "Magasin|PER": "submitted",
+  "Magasin|SYC": "submitted",
+  "Pays|AU": "open",
+  "Magasin|AKL": "approved",
+  "Magasin|WLG": "approved",
+  "Pays|NZ": "open",
+  "Continent|OC": "open",
+  "Magasin|WFR": "submitted",
+  "Pays|W_FR": "open",
+  "Magasin|WDE": "approved",
+  "Pays|W_DE": "open",
+  "Magasin|WIT": "approved",
+  "Pays|W_IT": "submitted",
+  "Magasin|WES": "approved",
+  "Pays|W_ES": "submitted",
+  "Magasin|WNL": "approved",
+  "Pays|W_NL": "open",
+  "Magasin|WBE": "approved",
+  "Pays|W_BE": "open",
+  "Magasin|WLU": "approved",
+  "Pays|W_LU": "open",
+  "Magasin|WPT": "approved",
+  "Pays|W_PT": "open",
+  "Magasin|WIE": "approved",
+  "Pays|W_IE": "submitted",
+  "Magasin|WAT": "submitted",
+  "Pays|W_AT": "open",
+  "Magasin|WFI": "approved",
+  "Pays|W_FI": "submitted",
+  "Magasin|WGR": "submitted",
+  "Pays|W_GR": "open",
+  "Magasin|WCY": "submitted",
+  "Pays|W_CY": "open",
+  "Magasin|WGB": "open",
+  "Pays|W_GB": "open",
+  "Magasin|WCH": "submitted",
+  "Pays|W_CH": "open",
+  "Magasin|WPL": "approved",
+  "Pays|W_PL": "open",
+  "Magasin|WCZ": "rejected",
+  "Pays|W_CZ": "open",
+  "Magasin|WDK": "approved",
+  "Pays|W_DK": "submitted",
+  "Magasin|WSE": "submitted",
+  "Pays|W_SE": "open",
+  "Magasin|WNO": "submitted",
+  "Pays|W_NO": "open",
+  "Magasin|WUS": "submitted",
+  "Pays|W_US": "open",
+  "Magasin|WCA": "approved",
+  "Pays|W_CA": "submitted",
+  "Continent|WEB": "open",
+  "SousFamille|HOME_SPR": "submitted",
+  "SousFamille|HOME_SOL": "submitted",
+  "SousFamille|HOME_VAI": "open",
+  "Famille|HOME": "open",
+  "SousFamille|LESS_LIQ": "submitted",
+  "SousFamille|LESS_CAP": "rejected",
+  "SousFamille|LESS_ASS": "rejected",
+  "Famille|LESS": "open",
+  "SousFamille|PAP_TOI": "approved",
+  "SousFamille|PAP_ESS": "submitted",
+  "SousFamille|PAP_MOU": "approved",
+  "Famille|PAP": "open",
+  "SousFamille|SKIN_VIS": "approved",
+  "SousFamille|SKIN_SOL": "submitted",
+  "SousFamille|SKIN_COR": "approved",
+  "Famille|SKIN": "open",
+  "SousFamille|HAIR_SHA": "open",
+  "SousFamille|HAIR_SOI": "open",
+  "SousFamille|HAIR_COI": "rejected",
+  "Famille|HAIR": "open",
+  "SousFamille|DEO_DEO": "open",
+  "SousFamille|DEO_ORA": "open",
+  "SousFamille|DEO_BOU": "submitted",
+  "Famille|DEO": "open",
+  "SousFamille|BAIN_GEL": "rejected",
+  "SousFamille|BAIN_SAV": "approved",
+  "SousFamille|BAIN_MOU": "open",
+  "Famille|BAIN": "open",
+  "SousFamille|RAS_RAS": "open",
+  "SousFamille|RAS_MOU": "open",
+  "SousFamille|RAS_APR": "open",
+  "Famille|RAS": "open",
+  "Groupe|TOTAL": "open"
+ },
+ "history": [
+  {
+   "t": "2026-12-03T08:02",
+   "node": "Magasin|GRZ",
+   "action": "submit",
+   "by": "Omar Bianchi"
+  },
+  {
+   "t": "2026-12-03T08:47",
+   "node": "Magasin|JNB",
+   "action": "submit",
+   "by": "Chloé Sharma"
+  },
+  {
+   "t": "2026-12-03T09:11",
+   "node": "Magasin|ATB",
+   "action": "submit",
+   "by": "Sofia Karimi"
+  },
+  {
+   "t": "2026-12-03T09:13",
+   "node": "Magasin|SDF",
+   "action": "submit",
+   "by": "Alex Wagner"
+  },
+  {
+   "t": "2026-12-03T09:17",
+   "node": "Magasin|LON",
+   "action": "submit",
+   "by": "Ravi Rossi"
+  },
+  {
+   "t": "2026-12-03T09:18",
+   "node": "Magasin|CAI",
+   "action": "submit",
+   "by": "Mateo Dubois"
+  },
+  {
+   "t": "2026-12-03T09:30",
+   "node": "Magasin|ATH",
+   "action": "submit",
+   "by": "Ingrid Laurent"
+  },
+  {
+   "t": "2026-12-03T09:32",
+   "node": "Magasin|DPS",
+   "action": "submit",
+   "by": "Diego Karimi"
+  },
+  {
+   "t": "2026-12-03T09:44",
+   "node": "Magasin|BEN",
+   "action": "submit",
+   "by": "Priya Cohen"
+  },
+  {
+   "t": "2026-12-03T09:50",
+   "node": "Magasin|DUB",
+   "action": "submit",
+   "by": "Ravi Benali"
+  },
+  {
+   "t": "2026-12-03T10:02",
+   "node": "Magasin|VIE",
+   "action": "submit",
+   "by": "Laila Mensah"
+  },
+  {
+   "t": "2026-12-03T10:16",
+   "node": "Magasin|LST",
+   "action": "submit",
+   "by": "Laila Yilmaz"
+  },
+  {
+   "t": "2026-12-03T10:26",
+   "node": "Magasin|UIO",
+   "action": "submit",
+   "by": "Aya Nakamura"
+  },
+  {
+   "t": "2026-12-03T10:27",
+   "node": "Magasin|CMH",
+   "action": "submit",
+   "by": "Samuel Diop"
+  },
+  {
+   "t": "2026-12-03T10:45",
+   "node": "Magasin|WBE",
+   "action": "submit",
+   "by": "Zoe Dubois"
+  },
+  {
+   "t": "2026-12-03T10:49",
+   "node": "Magasin|TPA",
+   "action": "submit",
+   "by": "Mei Mensah"
+  },
+  {
+   "t": "2026-12-03T11:04",
+   "node": "Magasin|OSL",
+   "action": "submit",
+   "by": "Diego Bianchi"
+  },
+  {
+   "t": "2026-12-03T11:08",
+   "node": "Magasin|LYO",
+   "action": "submit",
+   "by": "Mei Wright"
+  },
+  {
+   "t": "2026-12-03T11:17",
+   "node": "Magasin|NYG",
+   "action": "submit",
+   "by": "Sofia Haddad"
+  },
+  {
+   "t": "2026-12-03T11:41",
+   "node": "Magasin|WDK",
+   "action": "submit",
+   "by": "Felix Nakamura"
+  },
+  {
+   "t": "2026-12-03T11:43",
+   "node": "Magasin|PGN",
+   "action": "submit",
+   "by": "Noah Leroy"
+  },
+  {
+   "t": "2026-12-03T11:55",
+   "node": "Magasin|ICN",
+   "action": "submit",
+   "by": "Omar Garcia"
+  },
+  {
+   "t": "2026-12-03T11:56",
+   "node": "Magasin|CHI",
+   "action": "submit",
+   "by": "Felix Karimi"
+  },
+  {
+   "t": "2026-12-03T12:10",
+   "node": "Magasin|YAM",
+   "action": "submit",
+   "by": "Ravi Laurent"
+  },
+  {
+   "t": "2026-12-03T12:13",
+   "node": "Magasin|BSL",
+   "action": "submit",
+   "by": "Clara Novak"
+  },
+  {
+   "t": "2026-12-03T12:19",
+   "node": "Magasin|NCE",
+   "action": "submit",
+   "by": "Nadia Kim"
+  },
+  {
+   "t": "2026-12-03T12:20",
+   "node": "Magasin|GDN",
+   "action": "submit",
+   "by": "Jin Laurent"
+  },
+  {
+   "t": "2026-12-03T12:25",
+   "node": "Magasin|TMP",
+   "action": "submit",
+   "by": "Ravi Johansson"
+  },
+  {
+   "t": "2026-12-03T12:27",
+   "node": "Magasin|WIE",
+   "action": "submit",
+   "by": "Amara Mensah"
+  },
+  {
+   "t": "2026-12-03T12:38",
+   "node": "Magasin|WES",
+   "action": "submit",
+   "by": "Rafael Nakamura"
+  },
+  {
+   "t": "2026-12-03T12:51",
+   "node": "Magasin|PAR",
+   "action": "submit",
+   "by": "Maria Tanaka"
+  },
+  {
+   "t": "2026-12-03T12:54",
+   "node": "Magasin|CPH",
+   "action": "submit",
+   "by": "Noah Mensah"
+  },
+  {
+   "t": "2026-12-03T12:56",
+   "node": "Magasin|HEL",
+   "action": "submit",
+   "by": "Tomás Pereira"
+  },
+  {
+   "t": "2026-12-03T13:01",
+   "node": "Magasin|NYC",
+   "action": "submit",
+   "by": "Kwame Fernández"
+  },
+  {
+   "t": "2026-12-03T13:04",
+   "node": "Magasin|NAP",
+   "action": "submit",
+   "by": "Ines Cohen"
+  },
+  {
+   "t": "2026-12-03T13:24",
+   "node": "Magasin|FUK",
+   "action": "submit",
+   "by": "Pierre Laurent"
+  },
+  {
+   "t": "2026-12-03T13:30",
+   "node": "Magasin|YQB",
+   "action": "submit",
+   "by": "Omar Okafor"
+  },
+  {
+   "t": "2026-12-03T13:54",
+   "node": "Magasin|MVD",
+   "action": "submit",
+   "by": "Laila Wagner"
+  },
+  {
+   "t": "2026-12-03T13:56",
+   "node": "Magasin|EWR",
+   "action": "submit",
+   "by": "Chloé Nakamura"
+  },
+  {
+   "t": "2026-12-03T14:03",
+   "node": "Magasin|PEN",
+   "action": "submit",
+   "by": "Yusuf Park"
+  },
+  {
+   "t": "2026-12-03T14:23",
+   "node": "Magasin|SAT",
+   "action": "submit",
+   "by": "Ana Nakamura"
+  },
+  {
+   "t": "2026-12-03T14:34",
+   "node": "Magasin|LOS",
+   "action": "submit",
+   "by": "Yusuf Park"
+  },
+  {
+   "t": "2026-12-03T14:56",
+   "node": "Magasin|SEA",
+   "action": "submit",
+   "by": "Ines Diop"
+  },
+  {
+   "t": "2026-12-03T15:06",
+   "node": "Magasin|BKN",
+   "action": "submit",
+   "by": "Pierre Bianchi"
+  },
+  {
+   "t": "2026-12-03T15:09",
+   "node": "Magasin|WFI",
+   "action": "submit",
+   "by": "Leila Demir"
+  },
+  {
+   "t": "2026-12-03T15:20",
+   "node": "Magasin|LAX",
+   "action": "submit",
+   "by": "Diego Nakamura"
+  },
+  {
+   "t": "2026-12-03T15:22",
+   "node": "Magasin|CLE",
+   "action": "submit",
+   "by": "Kenji Pereira"
+  },
+  {
+   "t": "2026-12-03T15:26",
+   "node": "Magasin|REP",
+   "action": "submit",
+   "by": "Kwame Novak"
+  },
+  {
+   "t": "2026-12-03T15:27",
+   "node": "Magasin|SAN",
+   "action": "submit",
+   "by": "Marco Pereira"
+  },
+  {
+   "t": "2026-12-03T15:30",
+   "node": "Magasin|WNL",
+   "action": "submit",
+   "by": "Sofia Johansson"
+  },
+  {
+   "t": "2026-12-03T15:32",
+   "node": "Magasin|DUS",
+   "action": "submit",
+   "by": "Nadia Pereira"
+  },
+  {
+   "t": "2026-12-03T15:35",
+   "node": "Magasin|SJC",
+   "action": "submit",
+   "by": "Lucas Kim"
+  },
+  {
+   "t": "2026-12-03T15:51",
+   "node": "Magasin|BOD",
+   "action": "submit",
+   "by": "Mei Kim"
+  },
+  {
+   "t": "2026-12-03T16:13",
+   "node": "Magasin|ALG",
+   "action": "submit",
+   "by": "Hana Tanaka"
+  },
+  {
+   "t": "2026-12-03T16:29",
+   "node": "Magasin|SIA",
+   "action": "submit",
+   "by": "Hana Lopez"
+  },
+  {
+   "t": "2026-12-03T16:36",
+   "node": "Magasin|MCI",
+   "action": "submit",
+   "by": "Priya Johansson"
+  },
+  {
+   "t": "2026-12-03T17:10",
+   "node": "Magasin|YWG",
+   "action": "submit",
+   "by": "Laila Karimi"
+  },
+  {
+   "t": "2026-12-03T17:46",
+   "node": "Magasin|AKL",
+   "action": "submit",
+   "by": "Priya Leroy"
+  },
+  {
+   "t": "2026-12-03T17:59",
+   "node": "Magasin|GDL",
+   "action": "submit",
+   "by": "Ines Mensah"
+  },
+  {
+   "t": "2026-12-04T08:00",
+   "node": "Magasin|JCY",
+   "action": "submit",
+   "by": "Jonas Okafor"
+  },
+  {
+   "t": "2026-12-04T08:00",
+   "node": "Magasin|MCO",
+   "action": "submit",
+   "by": "Leila Johansson"
+  },
+  {
+   "t": "2026-12-04T08:07",
+   "node": "Magasin|HOU",
+   "action": "submit",
+   "by": "Lena Becker"
+  },
+  {
+   "t": "2026-12-04T08:09",
+   "node": "Magasin|PVD",
+   "action": "submit",
+   "by": "Hugo Yilmaz"
+  },
+  {
+   "t": "2026-12-04T08:18",
+   "node": "Magasin|LAS",
+   "action": "submit",
+   "by": "Hana Mensah"
+  },
+  {
+   "t": "2026-12-04T08:18",
+   "node": "Magasin|YOW",
+   "action": "submit",
+   "by": "Yusuf Silva"
+  },
+  {
+   "t": "2026-12-04T08:21",
+   "node": "Magasin|JRS",
+   "action": "submit",
+   "by": "Marco Martin"
+  },
+  {
+   "t": "2026-12-04T08:27",
+   "node": "Magasin|IND",
+   "action": "submit",
+   "by": "Ingrid Martin"
+  },
+  {
+   "t": "2026-12-04T08:34",
+   "node": "Magasin|WFI",
+   "action": "approve",
+   "by": "Samuel Silva"
+  },
+  {
+   "t": "2026-12-04T08:40",
+   "node": "Magasin|LST",
+   "action": "approve",
+   "by": "Sofia Larsen"
+  },
+  {
+   "t": "2026-12-04T08:42",
+   "node": "Magasin|BNA",
+   "action": "submit",
+   "by": "Mei Leroy"
+  },
+  {
+   "t": "2026-12-04T08:51",
+   "node": "Magasin|ATH",
+   "action": "approve",
+   "by": "Rafael Benali"
+  },
+  {
+   "t": "2026-12-04T08:53",
+   "node": "Magasin|STL",
+   "action": "submit",
+   "by": "Fatou Haddad"
+  },
+  {
+   "t": "2026-12-04T08:59",
+   "node": "Magasin|MCT",
+   "action": "submit",
+   "by": "Sofia Johansson"
+  },
+  {
+   "t": "2026-12-04T09:03",
+   "node": "Magasin|DUB",
+   "action": "approve",
+   "by": "Alex Nakamura"
+  },
+  {
+   "t": "2026-12-04T09:05",
+   "node": "Magasin|VCE",
+   "action": "submit",
+   "by": "Jin Haddad"
+  },
+  {
+   "t": "2026-12-04T09:09",
+   "node": "Magasin|YUL",
+   "action": "submit",
+   "by": "Noah Chen"
+  },
+  {
+   "t": "2026-12-04T09:11",
+   "node": "Magasin|LAD",
+   "action": "submit",
+   "by": "Lena Weber"
+  },
+  {
+   "t": "2026-12-04T09:16",
+   "node": "Magasin|LON",
+   "action": "approve",
+   "by": "Sofia Larsen"
+  },
+  {
+   "t": "2026-12-04T09:16",
+   "node": "Magasin|WIT",
+   "action": "submit",
+   "by": "Marco Leroy"
+  },
+  {
+   "t": "2026-12-04T09:25",
+   "node": "Magasin|TPA",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-04T09:29",
+   "node": "Magasin|SLC",
+   "action": "submit",
+   "by": "Erik Laurent"
+  },
+  {
+   "t": "2026-12-04T09:30",
+   "node": "Magasin|CPH",
+   "action": "reject",
+   "by": "Hugo Moreau",
+   "comment": "Headcount does not match the new opening hours.",
+   "comment_fr": "L'effectif ne correspond pas aux nouveaux horaires d'ouverture."
+  },
+  {
+   "t": "2026-12-04T09:38",
+   "node": "Magasin|SAO",
+   "action": "submit",
+   "by": "Clara Weber"
+  },
+  {
+   "t": "2026-12-04T09:40",
+   "node": "Magasin|PHL",
+   "action": "submit",
+   "by": "Priya Costa"
+  },
+  {
+   "t": "2026-12-04T09:50",
+   "node": "Magasin|PRG",
+   "action": "submit",
+   "by": "Jonas Martin"
+  },
+  {
+   "t": "2026-12-04T10:10",
+   "node": "Magasin|NAP",
+   "action": "approve",
+   "by": "Ines Fernández"
+  },
+  {
+   "t": "2026-12-04T10:10",
+   "node": "Magasin|WLU",
+   "action": "submit",
+   "by": "Alex Benali"
+  },
+  {
+   "t": "2026-12-04T10:13",
+   "node": "Magasin|WNL",
+   "action": "approve",
+   "by": "Elif Larsen"
+  },
+  {
+   "t": "2026-12-04T10:21",
+   "node": "Magasin|GYE",
+   "action": "submit",
+   "by": "Jin Cohen"
+  },
+  {
+   "t": "2026-12-04T10:26",
+   "node": "Magasin|SEA",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-04T10:32",
+   "node": "Magasin|WCZ",
+   "action": "submit",
+   "by": "Chloé Garcia"
+  },
+  {
+   "t": "2026-12-04T10:34",
+   "node": "Magasin|WDK",
+   "action": "approve",
+   "by": "Ravi Haddad"
+  },
+  {
+   "t": "2026-12-04T10:39",
+   "node": "Magasin|SAT",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-04T10:47",
+   "node": "SousFamille|DEO_BOU",
+   "action": "submit",
+   "by": "Erik Costa"
+  },
+  {
+   "t": "2026-12-04T10:57",
+   "node": "Magasin|MIL",
+   "action": "submit",
+   "by": "Fatou Kim"
+  },
+  {
+   "t": "2026-12-04T10:57",
+   "node": "Magasin|MIA",
+   "action": "submit",
+   "by": "Jin Kim"
+  },
+  {
+   "t": "2026-12-04T11:01",
+   "node": "SousFamille|SKIN_COR",
+   "action": "submit",
+   "by": "Aya Mensah"
+  },
+  {
+   "t": "2026-12-04T11:11",
+   "node": "Magasin|WPL",
+   "action": "submit",
+   "by": "Zoe Tanaka"
+  },
+  {
+   "t": "2026-12-04T11:14",
+   "node": "Magasin|EIN",
+   "action": "submit",
+   "by": "Jonas Rahman"
+  },
+  {
+   "t": "2026-12-04T11:15",
+   "node": "Magasin|LYO",
+   "action": "approve",
+   "by": "Hugo Becker"
+  },
+  {
+   "t": "2026-12-04T11:16",
+   "node": "SousFamille|BAIN_SAV",
+   "action": "submit",
+   "by": "Lena Mensah"
+  },
+  {
+   "t": "2026-12-04T11:17",
+   "node": "Magasin|LIS",
+   "action": "submit",
+   "by": "Lucas Iyer"
+  },
+  {
+   "t": "2026-12-04T11:22",
+   "node": "Magasin|ATO",
+   "action": "submit",
+   "by": "Hana Park"
+  },
+  {
+   "t": "2026-12-04T11:35",
+   "node": "Magasin|NCE",
+   "action": "reject",
+   "by": "Hugo Becker",
+   "comment": "Headcount does not match the new opening hours.",
+   "comment_fr": "L'effectif ne correspond pas aux nouveaux horaires d'ouverture."
+  },
+  {
+   "t": "2026-12-04T11:41",
+   "node": "Magasin|WFR",
+   "action": "submit",
+   "by": "Nadia Costa"
+  },
+  {
+   "t": "2026-12-04T11:46",
+   "node": "Magasin|NIC",
+   "action": "submit",
+   "by": "Marco Sato"
+  },
+  {
+   "t": "2026-12-04T11:46",
+   "node": "Magasin|CAI",
+   "action": "approve",
+   "by": "Ingrid Wagner"
+  },
+  {
+   "t": "2026-12-04T11:48",
+   "node": "Magasin|DUS",
+   "action": "approve",
+   "by": "Jin Taylor"
+  },
+  {
+   "t": "2026-12-04T11:54",
+   "node": "Magasin|AAR",
+   "action": "submit",
+   "by": "Lucas Okafor"
+  },
+  {
+   "t": "2026-12-04T12:03",
+   "node": "Magasin|GVA",
+   "action": "submit",
+   "by": "Zoe Tanaka"
+  },
+  {
+   "t": "2026-12-04T12:11",
+   "node": "Magasin|DKR",
+   "action": "submit",
+   "by": "Mateo Costa"
+  },
+  {
+   "t": "2026-12-04T12:13",
+   "node": "Magasin|TYO",
+   "action": "submit",
+   "by": "Jin Weber"
+  },
+  {
+   "t": "2026-12-04T12:19",
+   "node": "Magasin|BNE",
+   "action": "submit",
+   "by": "Mateo Dubois"
+  },
+  {
+   "t": "2026-12-04T12:32",
+   "node": "Magasin|STO",
+   "action": "submit",
+   "by": "Ingrid Iyer"
+  },
+  {
+   "t": "2026-12-04T12:36",
+   "node": "Magasin|HEL",
+   "action": "approve",
+   "by": "Pierre Karimi"
+  },
+  {
+   "t": "2026-12-04T12:47",
+   "node": "Magasin|UTR",
+   "action": "submit",
+   "by": "Elif Haddad"
+  },
+  {
+   "t": "2026-12-04T12:55",
+   "node": "Magasin|WES",
+   "action": "approve",
+   "by": "Amara Demir"
+  },
+  {
+   "t": "2026-12-04T13:04",
+   "node": "Magasin|STP",
+   "action": "submit",
+   "by": "Aiko Bianchi"
+  },
+  {
+   "t": "2026-12-04T13:05",
+   "node": "Magasin|DTW",
+   "action": "submit",
+   "by": "Nadia Benali"
+  },
+  {
+   "t": "2026-12-04T13:13",
+   "node": "Magasin|SYD",
+   "action": "submit",
+   "by": "Hugo Lopez"
+  },
+  {
+   "t": "2026-12-04T13:15",
+   "node": "Magasin|GOT",
+   "action": "submit",
+   "by": "Kenji Lopez"
+  },
+  {
+   "t": "2026-12-04T13:17",
+   "node": "Magasin|CHI",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-04T13:20",
+   "node": "SousFamille|LESS_LIQ",
+   "action": "submit",
+   "by": "Diego Iyer"
+  },
+  {
+   "t": "2026-12-04T13:21",
+   "node": "Magasin|AKL",
+   "action": "approve",
+   "by": "Yusuf Sato"
+  },
+  {
+   "t": "2026-12-04T13:29",
+   "node": "Magasin|PGN",
+   "action": "approve",
+   "by": "Hugo Becker"
+  },
+  {
+   "t": "2026-12-04T13:48",
+   "node": "Magasin|WCA",
+   "action": "submit",
+   "by": "Chloé Lopez"
+  },
+  {
+   "t": "2026-12-04T13:57",
+   "node": "Magasin|RDU",
+   "action": "submit",
+   "by": "Ingrid Tanaka"
+  },
+  {
+   "t": "2026-12-04T14:00",
+   "node": "Magasin|LOS",
+   "action": "approve",
+   "by": "Yusuf Benali"
+  },
+  {
+   "t": "2026-12-04T14:02",
+   "node": "Magasin|DEN",
+   "action": "submit",
+   "by": "Diego Wagner"
+  },
+  {
+   "t": "2026-12-04T14:17",
+   "node": "Magasin|HAM",
+   "action": "submit",
+   "by": "Leila Taylor"
+  },
+  {
+   "t": "2026-12-04T14:26",
+   "node": "Magasin|SHJ",
+   "action": "submit",
+   "by": "Rafael Park"
+  },
+  {
+   "t": "2026-12-04T14:34",
+   "node": "SousFamille|HOME_SOL",
+   "action": "submit",
+   "by": "Ravi Chen"
+  },
+  {
+   "t": "2026-12-04T14:45",
+   "node": "Magasin|FRA",
+   "action": "submit",
+   "by": "Lucas Lopez"
+  },
+  {
+   "t": "2026-12-04T14:45",
+   "node": "Magasin|GRZ",
+   "action": "approve",
+   "by": "Jin Yilmaz"
+  },
+  {
+   "t": "2026-12-04T14:52",
+   "node": "Magasin|FLR",
+   "action": "submit",
+   "by": "Nadia Rahman"
+  },
+  {
+   "t": "2026-12-04T14:55",
+   "node": "Magasin|WAS",
+   "action": "submit",
+   "by": "Zoe Tanaka"
+  },
+  {
+   "t": "2026-12-04T14:59",
+   "node": "SousFamille|HAIR_COI",
+   "action": "submit",
+   "by": "Jin Cohen"
+  },
+  {
+   "t": "2026-12-04T15:00",
+   "node": "Magasin|TYS",
+   "action": "submit",
+   "by": "Tomás Taylor"
+  },
+  {
+   "t": "2026-12-04T15:07",
+   "node": "Magasin|ABQ",
+   "action": "submit",
+   "by": "Ravi Tanaka"
+  },
+  {
+   "t": "2026-12-04T15:08",
+   "node": "Magasin|PHX",
+   "action": "submit",
+   "by": "Laila Weber"
+  },
+  {
+   "t": "2026-12-04T15:18",
+   "node": "Magasin|PNH",
+   "action": "submit",
+   "by": "Maria Santos"
+  },
+  {
+   "t": "2026-12-04T15:19",
+   "node": "Magasin|CBG",
+   "action": "submit",
+   "by": "Jonas Chen"
+  },
+  {
+   "t": "2026-12-04T15:24",
+   "node": "Magasin|PDX",
+   "action": "submit",
+   "by": "Priya Taylor"
+  },
+  {
+   "t": "2026-12-04T15:28",
+   "node": "Magasin|BOD",
+   "action": "approve",
+   "by": "Hugo Becker"
+  },
+  {
+   "t": "2026-12-04T15:59",
+   "node": "Magasin|CHL",
+   "action": "submit",
+   "by": "Samuel Becker"
+  },
+  {
+   "t": "2026-12-04T16:05",
+   "node": "Magasin|CRL",
+   "action": "submit",
+   "by": "Pierre Pereira"
+  },
+  {
+   "t": "2026-12-04T16:07",
+   "node": "Magasin|MAN",
+   "action": "submit",
+   "by": "Leila Garcia"
+  },
+  {
+   "t": "2026-12-04T16:10",
+   "node": "Magasin|CAS",
+   "action": "submit",
+   "by": "Laila Rossi"
+  },
+  {
+   "t": "2026-12-04T16:12",
+   "node": "Magasin|BRU",
+   "action": "submit",
+   "by": "Ines Fernández"
+  },
+  {
+   "t": "2026-12-04T16:14",
+   "node": "Magasin|BLR",
+   "action": "submit",
+   "by": "Noah Sharma"
+  },
+  {
+   "t": "2026-12-04T16:15",
+   "node": "Magasin|MTY",
+   "action": "submit",
+   "by": "Zoe Garcia"
+  },
+  {
+   "t": "2026-12-04T16:16",
+   "node": "Magasin|ANR",
+   "action": "submit",
+   "by": "Laila Okafor"
+  },
+  {
+   "t": "2026-12-04T16:16",
+   "node": "Magasin|CAY",
+   "action": "submit",
+   "by": "Felix Moreau"
+  },
+  {
+   "t": "2026-12-04T16:17",
+   "node": "Magasin|KRK",
+   "action": "submit",
+   "by": "Rafael Santos"
+  },
+  {
+   "t": "2026-12-04T16:17",
+   "node": "Magasin|SFO",
+   "action": "submit",
+   "by": "Priya Laurent"
+  },
+  {
+   "t": "2026-12-04T16:19",
+   "node": "Magasin|HAN",
+   "action": "submit",
+   "by": "Chloé Karimi"
+  },
+  {
+   "t": "2026-12-04T16:24",
+   "node": "Magasin|UIO",
+   "action": "approve",
+   "by": "Priya Dubois"
+  },
+  {
+   "t": "2026-12-04T16:27",
+   "node": "Magasin|NPV",
+   "action": "submit",
+   "by": "Felix Wagner"
+  },
+  {
+   "t": "2026-12-04T16:39",
+   "node": "SousFamille|LESS_ASS",
+   "action": "submit",
+   "by": "Yusuf Taylor"
+  },
+  {
+   "t": "2026-12-04T16:40",
+   "node": "Magasin|PDP",
+   "action": "submit",
+   "by": "Ana Haddad"
+  },
+  {
+   "t": "2026-12-04T16:44",
+   "node": "Magasin|BRS",
+   "action": "submit",
+   "by": "Ravi Mensah"
+  },
+  {
+   "t": "2026-12-04T16:48",
+   "node": "Magasin|WDE",
+   "action": "submit",
+   "by": "Kwame Leroy"
+  },
+  {
+   "t": "2026-12-04T16:54",
+   "node": "Magasin|SIA",
+   "action": "approve",
+   "by": "Marco Yilmaz"
+  },
+  {
+   "t": "2026-12-04T17:09",
+   "node": "Magasin|DPS",
+   "action": "approve",
+   "by": "Nadia Garcia"
+  },
+  {
+   "t": "2026-12-04T17:12",
+   "node": "Magasin|AMS",
+   "action": "submit",
+   "by": "Ravi Pereira"
+  },
+  {
+   "t": "2026-12-04T17:14",
+   "node": "Magasin|ZAZ",
+   "action": "submit",
+   "by": "Kwame Okafor"
+  },
+  {
+   "t": "2026-12-04T17:25",
+   "node": "Magasin|BHF",
+   "action": "submit",
+   "by": "Hana Moreau"
+  },
+  {
+   "t": "2026-12-04T17:25",
+   "node": "Magasin|AUS",
+   "action": "submit",
+   "by": "Chloé Leroy"
+  },
+  {
+   "t": "2026-12-04T17:26",
+   "node": "Magasin|PEN",
+   "action": "approve",
+   "by": "Chloé Dubois"
+  },
+  {
+   "t": "2026-12-04T17:28",
+   "node": "Magasin|SZG",
+   "action": "submit",
+   "by": "Hugo Pereira"
+  },
+  {
+   "t": "2026-12-04T17:29",
+   "node": "Magasin|YYC",
+   "action": "submit",
+   "by": "Diego Wagner"
+  },
+  {
+   "t": "2026-12-04T17:30",
+   "node": "Magasin|CLE",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-04T17:37",
+   "node": "Magasin|WIE",
+   "action": "approve",
+   "by": "Lena Sato"
+  },
+  {
+   "t": "2026-12-04T17:41",
+   "node": "Magasin|TMP",
+   "action": "approve",
+   "by": "Pierre Karimi"
+  },
+  {
+   "t": "2026-12-04T17:52",
+   "node": "Magasin|LAX",
+   "action": "reject",
+   "by": "Jin Wagner",
+   "comment": "Promotion uplift in Q1 is too optimistic.",
+   "comment_fr": "La hausse liée aux promotions du T1 est trop optimiste."
+  },
+  {
+   "t": "2026-12-04T17:57",
+   "node": "Magasin|CPT",
+   "action": "submit",
+   "by": "Clara Laurent"
+  },
+  {
+   "t": "2026-12-04T18:29",
+   "node": "Magasin|WBE",
+   "action": "approve",
+   "by": "Kwame Bianchi"
+  },
+  {
+   "t": "2026-12-04T18:33",
+   "node": "Magasin|GDN",
+   "action": "approve",
+   "by": "Mateo Taylor"
+  },
+  {
+   "t": "2026-12-04T18:41",
+   "node": "Magasin|MCI",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-05T08:06",
+   "node": "Magasin|WAS",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-05T08:08",
+   "node": "Magasin|WLU",
+   "action": "approve",
+   "by": "Felix Taylor"
+  },
+  {
+   "t": "2026-12-05T08:09",
+   "node": "Magasin|CGK",
+   "action": "submit",
+   "by": "Rafael Weber"
+  },
+  {
+   "t": "2026-12-05T08:16",
+   "node": "SousFamille|BAIN_SAV",
+   "action": "approve",
+   "by": "Diego Benali"
+  },
+  {
+   "t": "2026-12-05T08:20",
+   "node": "Magasin|VCE",
+   "action": "approve",
+   "by": "Ines Fernández"
+  },
+  {
+   "t": "2026-12-05T08:22",
+   "node": "Magasin|TLS",
+   "action": "submit",
+   "by": "Yusuf Chen"
+  },
+  {
+   "t": "2026-12-05T08:24",
+   "node": "Magasin|DKR",
+   "action": "approve",
+   "by": "Chloé Silva"
+  },
+  {
+   "t": "2026-12-05T08:29",
+   "node": "Magasin|DTW",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-05T08:29",
+   "node": "Magasin|MCT",
+   "action": "approve",
+   "by": "Kenji Diop"
+  },
+  {
+   "t": "2026-12-05T08:35",
+   "node": "Magasin|WDE",
+   "action": "approve",
+   "by": "Aiko Kim"
+  },
+  {
+   "t": "2026-12-05T08:48",
+   "node": "Magasin|WSE",
+   "action": "submit",
+   "by": "Felix Fernández"
+  },
+  {
+   "t": "2026-12-05T08:54",
+   "node": "Magasin|DRS",
+   "action": "submit",
+   "by": "Laila Haddad"
+  },
+  {
+   "t": "2026-12-05T08:55",
+   "node": "Magasin|PER",
+   "action": "submit",
+   "by": "Ravi Cohen"
+  },
+  {
+   "t": "2026-12-05T08:59",
+   "node": "Magasin|CBG",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-05T09:01",
+   "node": "Magasin|WCA",
+   "action": "approve",
+   "by": "Noah Bianchi"
+  },
+  {
+   "t": "2026-12-05T09:02",
+   "node": "Magasin|MSP",
+   "action": "submit",
+   "by": "Kenji Bianchi"
+  },
+  {
+   "t": "2026-12-05T09:02",
+   "node": "Magasin|WLG",
+   "action": "submit",
+   "by": "Leila Nakamura"
+  },
+  {
+   "t": "2026-12-05T09:05",
+   "node": "Magasin|SHJ",
+   "action": "reject",
+   "by": "Yusuf Kim",
+   "comment": "Please align the sun care seasonality with last year.",
+   "comment_fr": "Merci d'aligner la saisonnalité des solaires sur l'an dernier."
+  },
+  {
+   "t": "2026-12-05T09:06",
+   "node": "Magasin|FLR",
+   "action": "approve",
+   "by": "Ines Fernández"
+  },
+  {
+   "t": "2026-12-05T09:38",
+   "node": "Magasin|YVR",
+   "action": "submit",
+   "by": "Mateo Tanaka"
+  },
+  {
+   "t": "2026-12-05T09:57",
+   "node": "Magasin|LEJ",
+   "action": "submit",
+   "by": "Clara Laurent"
+  },
+  {
+   "t": "2026-12-05T10:27",
+   "node": "Magasin|CWB",
+   "action": "submit",
+   "by": "Laila Dubois"
+  },
+  {
+   "t": "2026-12-05T10:27",
+   "node": "Magasin|THS",
+   "action": "submit",
+   "by": "Elif Cohen"
+  },
+  {
+   "t": "2026-12-05T10:34",
+   "node": "Magasin|JCY",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-05T10:35",
+   "node": "Magasin|WPL",
+   "action": "approve",
+   "by": "Aiko Diop"
+  },
+  {
+   "t": "2026-12-05T10:40",
+   "node": "Magasin|TUN",
+   "action": "submit",
+   "by": "Diego Rahman"
+  },
+  {
+   "t": "2026-12-05T10:45",
+   "node": "Magasin|ZHB",
+   "action": "submit",
+   "by": "Omar Moreau"
+  },
+  {
+   "t": "2026-12-05T10:51",
+   "node": "Magasin|MEX",
+   "action": "submit",
+   "by": "Hana Diop"
+  },
+  {
+   "t": "2026-12-05T10:54",
+   "node": "Magasin|BIO",
+   "action": "submit",
+   "by": "Marco Pereira"
+  },
+  {
+   "t": "2026-12-05T10:56",
+   "node": "Magasin|BKK",
+   "action": "submit",
+   "by": "Elif Mensah"
+  },
+  {
+   "t": "2026-12-05T11:03",
+   "node": "SousFamille|HAIR_COI",
+   "action": "reject",
+   "by": "Aya Fernández",
+   "comment": "Headcount does not match the new opening hours.",
+   "comment_fr": "L'effectif ne correspond pas aux nouveaux horaires d'ouverture."
+  },
+  {
+   "t": "2026-12-05T11:05",
+   "node": "Magasin|YYJ",
+   "action": "submit",
+   "by": "Nadia Sharma"
+  },
+  {
+   "t": "2026-12-05T11:11",
+   "node": "Magasin|WIT",
+   "action": "approve",
+   "by": "Maria Garcia"
+  },
+  {
+   "t": "2026-12-05T11:17",
+   "node": "Magasin|MAD",
+   "action": "submit",
+   "by": "Tomás Nakamura"
+  },
+  {
+   "t": "2026-12-05T11:29",
+   "node": "Magasin|YEG",
+   "action": "submit",
+   "by": "Yusuf Haddad"
+  },
+  {
+   "t": "2026-12-05T11:38",
+   "node": "Magasin|SGJ",
+   "action": "submit",
+   "by": "Fatou Weber"
+  },
+  {
+   "t": "2026-12-05T11:41",
+   "node": "Magasin|BAH",
+   "action": "submit",
+   "by": "Mei Demir"
+  },
+  {
+   "t": "2026-12-05T11:46",
+   "node": "Magasin|SKG",
+   "action": "submit",
+   "by": "Pierre Fernández"
+  },
+  {
+   "t": "2026-12-05T11:47",
+   "node": "SousFamille|SKIN_COR",
+   "action": "approve",
+   "by": "Omar Cohen"
+  },
+  {
+   "t": "2026-12-05T11:49",
+   "node": "Magasin|GNT",
+   "action": "submit",
+   "by": "Alex Tanaka"
+  },
+  {
+   "t": "2026-12-05T11:56",
+   "node": "Magasin|BOS",
+   "action": "submit",
+   "by": "Ines Martin"
+  },
+  {
+   "t": "2026-12-05T12:00",
+   "node": "Magasin|AGP",
+   "action": "submit",
+   "by": "Hugo Moreau"
+  },
+  {
+   "t": "2026-12-05T12:04",
+   "node": "Magasin|WAT",
+   "action": "submit",
+   "by": "Nadia Karimi"
+  },
+  {
+   "t": "2026-12-05T12:15",
+   "node": "Magasin|CLT",
+   "action": "submit",
+   "by": "Mei Novak"
+  },
+  {
+   "t": "2026-12-05T12:31",
+   "node": "Magasin|MCO",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-05T12:31",
+   "node": "Magasin|RAK",
+   "action": "submit",
+   "by": "Amara Pereira"
+  },
+  {
+   "t": "2026-12-05T12:31",
+   "node": "Magasin|TLV",
+   "action": "submit",
+   "by": "Kwame Wright"
+  },
+  {
+   "t": "2026-12-05T12:46",
+   "node": "Magasin|RDU",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-05T12:49",
+   "node": "Magasin|ROM",
+   "action": "submit",
+   "by": "Fatou Iyer"
+  },
+  {
+   "t": "2026-12-05T13:03",
+   "node": "Magasin|SZG",
+   "action": "approve",
+   "by": "Jin Yilmaz"
+  },
+  {
+   "t": "2026-12-05T13:13",
+   "node": "Magasin|WAW",
+   "action": "submit",
+   "by": "Pierre Tanaka"
+  },
+  {
+   "t": "2026-12-05T13:14",
+   "node": "Magasin|ZAZ",
+   "action": "approve",
+   "by": "Laila Lopez"
+  },
+  {
+   "t": "2026-12-05T13:15",
+   "node": "Magasin|WCZ",
+   "action": "reject",
+   "by": "Ana Sato",
+   "comment": "Promotion uplift in Q1 is too optimistic.",
+   "comment_fr": "La hausse liée aux promotions du T1 est trop optimiste."
+  },
+  {
+   "t": "2026-12-05T13:19",
+   "node": "Magasin|PHL",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-05T13:21",
+   "node": "Magasin|NPV",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-05T13:28",
+   "node": "Magasin|RIC",
+   "action": "submit",
+   "by": "Amara Leroy"
+  },
+  {
+   "t": "2026-12-05T13:35",
+   "node": "Magasin|RUH",
+   "action": "submit",
+   "by": "Clara Dubois"
+  },
+  {
+   "t": "2026-12-05T13:35",
+   "node": "Magasin|WUS",
+   "action": "submit",
+   "by": "Ingrid Lopez"
+  },
+  {
+   "t": "2026-12-05T13:44",
+   "node": "Magasin|LUX",
+   "action": "submit",
+   "by": "Erik Chen"
+  },
+  {
+   "t": "2026-12-05T14:06",
+   "node": "Magasin|WGR",
+   "action": "submit",
+   "by": "Ana Sharma"
+  },
+  {
+   "t": "2026-12-05T14:06",
+   "node": "SousFamille|SKIN_SOL",
+   "action": "submit",
+   "by": "Diego Okafor"
+  },
+  {
+   "t": "2026-12-05T14:07",
+   "node": "SousFamille|PAP_ESS",
+   "action": "submit",
+   "by": "Amara Yilmaz"
+  },
+  {
+   "t": "2026-12-05T14:10",
+   "node": "SousFamille|BAIN_GEL",
+   "action": "submit",
+   "by": "Hana Dubois"
+  },
+  {
+   "t": "2026-12-05T14:17",
+   "node": "Magasin|MIL",
+   "action": "approve",
+   "by": "Ines Fernández"
+  },
+  {
+   "t": "2026-12-05T14:23",
+   "node": "Magasin|SYC",
+   "action": "submit",
+   "by": "Mateo Mensah"
+  },
+  {
+   "t": "2026-12-05T14:35",
+   "node": "Magasin|SVQ",
+   "action": "submit",
+   "by": "Alex Chen"
+  },
+  {
+   "t": "2026-12-05T14:38",
+   "node": "Magasin|SEL",
+   "action": "submit",
+   "by": "Rafael Larsen"
+  },
+  {
+   "t": "2026-12-05T14:43",
+   "node": "Magasin|CHL",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-05T14:44",
+   "node": "Magasin|SIN",
+   "action": "submit",
+   "by": "Erik Kim"
+  },
+  {
+   "t": "2026-12-05T14:48",
+   "node": "Magasin|DEN",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-05T14:53",
+   "node": "Magasin|MKE",
+   "action": "submit",
+   "by": "Ines Kim"
+  },
+  {
+   "t": "2026-12-05T14:56",
+   "node": "Magasin|YHZ",
+   "action": "submit",
+   "by": "Priya Kim"
+  },
+  {
+   "t": "2026-12-05T14:58",
+   "node": "Magasin|LDS",
+   "action": "submit",
+   "by": "Elif Leroy"
+  },
+  {
+   "t": "2026-12-05T15:04",
+   "node": "Magasin|AAR",
+   "action": "approve",
+   "by": "Hugo Moreau"
+  },
+  {
+   "t": "2026-12-05T15:07",
+   "node": "SousFamille|LESS_CAP",
+   "action": "submit",
+   "by": "Laila Costa"
+  },
+  {
+   "t": "2026-12-05T15:11",
+   "node": "Magasin|BER",
+   "action": "submit",
+   "by": "Kenji Yilmaz"
+  },
+  {
+   "t": "2026-12-05T15:15",
+   "node": "Magasin|ALY",
+   "action": "submit",
+   "by": "Elif Johansson"
+  },
+  {
+   "t": "2026-12-05T15:22",
+   "node": "Magasin|VXS",
+   "action": "submit",
+   "by": "Aya Bianchi"
+  },
+  {
+   "t": "2026-12-05T15:31",
+   "node": "Magasin|WCH",
+   "action": "submit",
+   "by": "Ines Costa"
+  },
+  {
+   "t": "2026-12-05T15:37",
+   "node": "Magasin|CGN",
+   "action": "submit",
+   "by": "Mei Novak"
+  },
+  {
+   "t": "2026-12-05T15:42",
+   "node": "Magasin|DAD",
+   "action": "submit",
+   "by": "Nadia Silva"
+  },
+  {
+   "t": "2026-12-05T16:12",
+   "node": "Magasin|AUH",
+   "action": "submit",
+   "by": "Zoe Park"
+  },
+  {
+   "t": "2026-12-05T16:17",
+   "node": "Magasin|BLQ",
+   "action": "submit",
+   "by": "Laila Santos"
+  },
+  {
+   "t": "2026-12-05T16:17",
+   "node": "Magasin|BNA",
+   "action": "reject",
+   "by": "Jin Wagner",
+   "comment": "Please align the sun care seasonality with last year.",
+   "comment_fr": "Merci d'aligner la saisonnalité des solaires sur l'an dernier."
+  },
+  {
+   "t": "2026-12-05T16:20",
+   "node": "Magasin|WPT",
+   "action": "submit",
+   "by": "Aiko Larsen"
+  },
+  {
+   "t": "2026-12-05T16:32",
+   "node": "Magasin|WNO",
+   "action": "submit",
+   "by": "Nadia Kim"
+  },
+  {
+   "t": "2026-12-05T16:38",
+   "node": "Magasin|HAG",
+   "action": "submit",
+   "by": "Aiko Okafor"
+  },
+  {
+   "t": "2026-12-05T16:40",
+   "node": "Magasin|WCY",
+   "action": "submit",
+   "by": "Hugo Santos"
+  },
+  {
+   "t": "2026-12-05T16:47",
+   "node": "Magasin|MSY",
+   "action": "submit",
+   "by": "Maria Mensah"
+  },
+  {
+   "t": "2026-12-05T17:01",
+   "node": "Magasin|SEO",
+   "action": "submit",
+   "by": "Maria Moreau"
+  },
+  {
+   "t": "2026-12-05T17:09",
+   "node": "Magasin|LAS",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-05T17:09",
+   "node": "Magasin|DOH",
+   "action": "submit",
+   "by": "Pierre Benali"
+  },
+  {
+   "t": "2026-12-05T17:11",
+   "node": "Magasin|CRL",
+   "action": "reject",
+   "by": "Hana Wagner",
+   "comment": "Headcount does not match the new opening hours.",
+   "comment_fr": "L'effectif ne correspond pas aux nouveaux horaires d'ouverture."
+  },
+  {
+   "t": "2026-12-05T17:20",
+   "node": "Magasin|JED",
+   "action": "submit",
+   "by": "Hugo Becker"
+  },
+  {
+   "t": "2026-12-05T17:22",
+   "node": "Magasin|GOT",
+   "action": "reject",
+   "by": "Elif Lopez",
+   "comment": "Headcount does not match the new opening hours.",
+   "comment_fr": "L'effectif ne correspond pas aux nouveaux horaires d'ouverture."
+  },
+  {
+   "t": "2026-12-05T17:23",
+   "node": "Magasin|ORK",
+   "action": "submit",
+   "by": "Mei Kim"
+  },
+  {
+   "t": "2026-12-05T17:27",
+   "node": "Magasin|HAN",
+   "action": "approve",
+   "by": "Mateo Park"
+  },
+  {
+   "t": "2026-12-05T17:29",
+   "node": "Magasin|AUS",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-05T17:37",
+   "node": "Magasin|NUE",
+   "action": "submit",
+   "by": "Kwame Martin"
+  },
+  {
+   "t": "2026-12-05T17:46",
+   "node": "Magasin|BHF",
+   "action": "approve",
+   "by": "Jin Taylor"
+  },
+  {
+   "t": "2026-12-05T17:53",
+   "node": "Magasin|EIN",
+   "action": "approve",
+   "by": "Ana Moreau"
+  },
+  {
+   "t": "2026-12-05T17:58",
+   "node": "Magasin|MEL",
+   "action": "submit",
+   "by": "Amara Iyer"
+  },
+  {
+   "t": "2026-12-05T18:02",
+   "node": "SousFamille|LESS_ASS",
+   "action": "reject",
+   "by": "Clara Nakamura",
+   "comment": "Please align the sun care seasonality with last year.",
+   "comment_fr": "Merci d'aligner la saisonnalité des solaires sur l'an dernier."
+  },
+  {
+   "t": "2026-12-05T18:09",
+   "node": "Magasin|LAD",
+   "action": "approve",
+   "by": "Pierre Nakamura"
+  },
+  {
+   "t": "2026-12-05T18:16",
+   "node": "Magasin|BRU",
+   "action": "approve",
+   "by": "Hana Wagner"
+  },
+  {
+   "t": "2026-12-05T18:22",
+   "node": "Magasin|STL",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-05T18:40",
+   "node": "Magasin|GVA",
+   "action": "approve",
+   "by": "Ines Weber"
+  },
+  {
+   "t": "2026-12-06T08:10",
+   "node": "Magasin|LEJ",
+   "action": "reject",
+   "by": "Jin Taylor",
+   "comment": "Please align the sun care seasonality with last year.",
+   "comment_fr": "Merci d'aligner la saisonnalité des solaires sur l'an dernier."
+  },
+  {
+   "t": "2026-12-06T08:21",
+   "node": "SousFamille|BAIN_GEL",
+   "action": "reject",
+   "by": "Diego Benali",
+   "comment": "Headcount does not match the new opening hours.",
+   "comment_fr": "L'effectif ne correspond pas aux nouveaux horaires d'ouverture."
+  },
+  {
+   "t": "2026-12-06T08:31",
+   "node": "Magasin|AUH",
+   "action": "reject",
+   "by": "Yusuf Kim",
+   "comment": "Please align the sun care seasonality with last year.",
+   "comment_fr": "Merci d'aligner la saisonnalité des solaires sur l'an dernier."
+  },
+  {
+   "t": "2026-12-06T08:53",
+   "node": "Magasin|BLQ",
+   "action": "approve",
+   "by": "Ines Fernández"
+  },
+  {
+   "t": "2026-12-06T08:58",
+   "node": "Magasin|WLG",
+   "action": "approve",
+   "by": "Yusuf Sato"
+  },
+  {
+   "t": "2026-12-06T09:52",
+   "node": "Magasin|JED",
+   "action": "reject",
+   "by": "Maria Larsen",
+   "comment": "Transport costs look understated for the peak months.",
+   "comment_fr": "Les coûts de transport semblent sous-estimés sur les mois de pointe."
+  },
+  {
+   "t": "2026-12-06T10:52",
+   "node": "Magasin|TLS",
+   "action": "approve",
+   "by": "Hugo Becker"
+  },
+  {
+   "t": "2026-12-06T11:07",
+   "node": "Magasin|RIC",
+   "action": "reject",
+   "by": "Jin Wagner",
+   "comment": "Promotion uplift in Q1 is too optimistic.",
+   "comment_fr": "La hausse liée aux promotions du T1 est trop optimiste."
+  },
+  {
+   "t": "2026-12-06T11:12",
+   "node": "SousFamille|PAP_TOI",
+   "action": "submit",
+   "by": "Laila Chen"
+  },
+  {
+   "t": "2026-12-06T11:16",
+   "node": "Magasin|NUE",
+   "action": "approve",
+   "by": "Jin Taylor"
+  },
+  {
+   "t": "2026-12-06T11:18",
+   "node": "Magasin|SEL",
+   "action": "approve",
+   "by": "Ravi Kim"
+  },
+  {
+   "t": "2026-12-06T11:19",
+   "node": "Magasin|TUN",
+   "action": "reject",
+   "by": "Jin Taylor",
+   "comment": "Please align the sun care seasonality with last year.",
+   "comment_fr": "Merci d'aligner la saisonnalité des solaires sur l'an dernier."
+  },
+  {
+   "t": "2026-12-06T11:31",
+   "node": "Magasin|BKK",
+   "action": "approve",
+   "by": "Laila Taylor"
+  },
+  {
+   "t": "2026-12-06T11:54",
+   "node": "Magasin|YVR",
+   "action": "approve",
+   "by": "Pierre Larsen"
+  },
+  {
+   "t": "2026-12-06T11:55",
+   "node": "SousFamille|SKIN_VIS",
+   "action": "submit",
+   "by": "Erik Diop"
+  },
+  {
+   "t": "2026-12-06T12:06",
+   "node": "Magasin|ZHB",
+   "action": "approve",
+   "by": "Ines Weber"
+  },
+  {
+   "t": "2026-12-06T12:27",
+   "node": "SousFamille|LESS_CAP",
+   "action": "reject",
+   "by": "Clara Nakamura",
+   "comment": "Headcount does not match the new opening hours.",
+   "comment_fr": "L'effectif ne correspond pas aux nouveaux horaires d'ouverture."
+  },
+  {
+   "t": "2026-12-06T12:51",
+   "node": "Magasin|DRS",
+   "action": "approve",
+   "by": "Jin Taylor"
+  },
+  {
+   "t": "2026-12-06T13:12",
+   "node": "Magasin|YYJ",
+   "action": "reject",
+   "by": "Pierre Larsen",
+   "comment": "Promotion uplift in Q1 is too optimistic.",
+   "comment_fr": "La hausse liée aux promotions du T1 est trop optimiste."
+  },
+  {
+   "t": "2026-12-06T14:11",
+   "node": "SousFamille|PAP_MOU",
+   "action": "submit",
+   "by": "Ines Laurent"
+  },
+  {
+   "t": "2026-12-06T14:25",
+   "node": "Magasin|CWB",
+   "action": "reject",
+   "by": "Diego Fernández",
+   "comment": "Transport costs look understated for the peak months.",
+   "comment_fr": "Les coûts de transport semblent sous-estimés sur les mois de pointe."
+  },
+  {
+   "t": "2026-12-06T15:00",
+   "node": "Magasin|VXS",
+   "action": "approve",
+   "by": "Jin Yilmaz"
+  },
+  {
+   "t": "2026-12-06T15:36",
+   "node": "SousFamille|HOME_SPR",
+   "action": "submit",
+   "by": "Ravi Cohen"
+  },
+  {
+   "t": "2026-12-06T15:42",
+   "node": "Magasin|WPT",
+   "action": "approve",
+   "by": "Alex Karimi"
+  },
+  {
+   "t": "2026-12-06T16:07",
+   "node": "Magasin|MAD",
+   "action": "approve",
+   "by": "Laila Lopez"
+  },
+  {
+   "t": "2026-12-06T16:10",
+   "node": "Magasin|MEL",
+   "action": "reject",
+   "by": "Amara Demir",
+   "comment": "Please align the sun care seasonality with last year.",
+   "comment_fr": "Merci d'aligner la saisonnalité des solaires sur l'an dernier."
+  },
+  {
+   "t": "2026-12-06T16:35",
+   "node": "Magasin|HAG",
+   "action": "reject",
+   "by": "Ana Moreau",
+   "comment": "Promotion uplift in Q1 is too optimistic.",
+   "comment_fr": "La hausse liée aux promotions du T1 est trop optimiste."
+  },
+  {
+   "t": "2026-12-06T16:48",
+   "node": "Magasin|YEG",
+   "action": "approve",
+   "by": "Pierre Larsen"
+  },
+  {
+   "t": "2026-12-06T16:57",
+   "node": "Magasin|DAD",
+   "action": "approve",
+   "by": "Mateo Park"
+  },
+  {
+   "t": "2026-12-06T17:02",
+   "node": "Magasin|TLV",
+   "action": "approve",
+   "by": "Marco Dubois"
+  },
+  {
+   "t": "2026-12-06T17:03",
+   "node": "Magasin|MSY",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-06T17:07",
+   "node": "Magasin|CLT",
+   "action": "approve",
+   "by": "Jin Wagner"
+  },
+  {
+   "t": "2026-12-06T17:38",
+   "node": "Magasin|BIO",
+   "action": "approve",
+   "by": "Laila Lopez"
+  },
+  {
+   "t": "2026-12-06T17:59",
+   "node": "Magasin|SIN",
+   "action": "approve",
+   "by": "Marco Yilmaz"
+  },
+  {
+   "t": "2026-12-06T18:22",
+   "node": "Magasin|BER",
+   "action": "approve",
+   "by": "Jin Taylor"
+  },
+  {
+   "t": "2026-12-06T18:33",
+   "node": "Magasin|LDS",
+   "action": "approve",
+   "by": "Sofia Larsen"
+  },
+  {
+   "t": "2026-12-06T18:41",
+   "node": "Magasin|RAK",
+   "action": "approve",
+   "by": "Pierre Rahman"
+  },
+  {
+   "t": "2026-12-07T11:08",
+   "node": "SousFamille|PAP_TOI",
+   "action": "approve",
+   "by": "Pierre Bianchi"
+  },
+  {
+   "t": "2026-12-07T16:17",
+   "node": "SousFamille|PAP_MOU",
+   "action": "approve",
+   "by": "Pierre Bianchi"
+  },
+  {
+   "t": "2026-12-07T17:13",
+   "node": "SousFamille|SKIN_VIS",
+   "action": "approve",
+   "by": "Omar Cohen"
+  },
+  {
+   "t": "2026-12-08T08:24",
+   "node": "Pays|W_IE",
+   "action": "submit",
+   "by": "Lena Sato"
+  },
+  {
+   "t": "2026-12-08T09:13",
+   "node": "Pays|W_CA",
+   "action": "submit",
+   "by": "Noah Bianchi"
+  },
+  {
+   "t": "2026-12-08T10:26",
+   "node": "Pays|W_FI",
+   "action": "submit",
+   "by": "Samuel Silva"
+  },
+  {
+   "t": "2026-12-08T12:21",
+   "node": "Pays|W_ES",
+   "action": "submit",
+   "by": "Amara Demir"
+  },
+  {
+   "t": "2026-12-08T14:20",
+   "node": "Pays|W_IT",
+   "action": "submit",
+   "by": "Maria Garcia"
+  },
+  {
+   "t": "2026-12-09T13:23",
+   "node": "Pays|OM",
+   "action": "submit",
+   "by": "Kenji Diop"
+  },
+  {
+   "t": "2026-12-10T12:14",
+   "node": "Pays|FI",
+   "action": "submit",
+   "by": "Pierre Karimi"
+  },
+  {
+   "t": "2026-12-10T13:02",
+   "node": "Pays|W_DK",
+   "action": "submit",
+   "by": "Ravi Haddad"
+  }
+ ]
+}

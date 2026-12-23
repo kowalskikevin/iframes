@@ -1,0 +1,131 @@
+{
+ "_comment": "Contenu auteur (non issu de Board) : histoire FICTIVE d'une enseigne de démonstration (scénario retail nommé Board International à la demande du CoE en v0.18), calquée sur quelques jalons publics de Board International. Toute ressemblance avec une enseigne existante serait fortuite.",
+ "name": "Board International",
+ "legal": "Board International demo retail scenario (fictitious)",
+ "founded": 1994,
+ "hq": [
+  "Chiasso",
+  "Boston"
+ ],
+ "tagline": {
+  "en": "Everyday care, planned with care.",
+  "fr": "Le soin du quotidien, planifié avec soin."
+ },
+ "timeline": [
+  {
+   "y": 1994,
+   "en": "Demo scenario: two pharmacists open the first drugstore of the demo retailer in Chiasso, Ticino.",
+   "fr": "Scénario de démonstration : deux pharmaciens ouvrent la première droguerie de l'enseigne de démonstration à Chiasso, au Tessin.",
+   "board": "Board International a été fondée en 1994 à Chiasso (Suisse).",
+   "board_en": "Board International was founded in 1994 in Chiasso, Switzerland."
+  },
+  {
+   "y": 1996,
+   "en": "First store outside Switzerland, in Munich.",
+   "fr": "Premier magasin hors de Suisse, à Munich.",
+   "board": null
+  },
+  {
+   "y": 1998,
+   "en": "Creation of the group purchasing company (demo scenario).",
+   "fr": "Création de la centrale d'achat du groupe (scénario de démonstration).",
+   "board": null
+  },
+  {
+   "y": 2001,
+   "en": "Paris La Défense flagship opens.",
+   "fr": "Ouverture du magasin amiral de Paris La Défense.",
+   "board": null
+  },
+  {
+   "y": 2008,
+   "en": "First North American store, in Boston.",
+   "fr": "Premier magasin nord-américain, à Boston.",
+   "board": null
+  },
+  {
+   "y": 2012,
+   "en": "First stores in Brazil and Australia.",
+   "fr": "Premiers magasins au Brésil et en Australie.",
+   "board": null
+  },
+  {
+   "y": 2015,
+   "en": "Click & collect and home delivery launched in every country.",
+   "fr": "Lancement du drive et de la livraison dans tous les pays.",
+   "board": null
+  },
+  {
+   "y": 2016,
+   "en": "Headquarters co-located in Chiasso and Boston.",
+   "fr": "Sièges co-localisés à Chiasso et Boston.",
+   "board": "Board International a annoncé le 7 novembre 2016 des sièges co-localisés à Boston et Chiasso.",
+   "board_en": "On 7 November 2016 Board International announced co-located headquarters in Boston and Chiasso."
+  },
+  {
+   "y": 2019,
+   "en": "A private equity investor takes a majority stake alongside the founders.",
+   "fr": "Un investisseur en capital-investissement prend une participation majoritaire aux côtés des fondateurs.",
+   "board": "Nordic Capital a annoncé le 9 janvier 2019 l'acquisition d'une participation majoritaire dans Board International.",
+   "board_en": "On 9 January 2019 Nordic Capital announced the acquisition of a majority stake in Board International."
+  },
+  {
+   "y": 2021,
+   "en": "The founder hands over the CEO role after 27 years.",
+   "fr": "Le fondateur transmet la direction générale après 27 ans.",
+   "board": "Giovanni Grossi, fondateur, a été CEO de Board International de 1994 à 2021.",
+   "board_en": "Giovanni Grossi, founder, was CEO of Board International from 1994 to 2021."
+  },
+  {
+   "y": 2024,
+   "en": "Acquisition of a predictive-planning start-up to sharpen forecasts.",
+   "fr": "Acquisition d'une jeune pousse de planification prédictive pour affiner les prévisions.",
+   "board": "Board a annoncé le 13 novembre 2024 l'acquisition de Prevedere (planification prédictive).",
+   "board_en": "On 13 November 2024 Board announced the acquisition of Prevedere (predictive planning)."
+  },
+  {
+   "y": 2015,
+   "en": "The demo retailer opens its first online stores in France, Germany and the UK.",
+   "fr": "L'enseigne de démonstration ouvre ses premiers magasins en ligne en France, en Allemagne et au Royaume-Uni.",
+   "board": null
+  },
+  {
+   "y": 2021,
+   "en": "First Express stores in railway stations and airports.",
+   "fr": "Premiers magasins Express en gare et en aéroport.",
+   "board": null
+  },
+  {
+   "y": 2026,
+   "en": "238 stores and 22 online stores in 54 countries on 6 continents.",
+   "fr": "238 magasins et 22 magasins en ligne dans 54 pays sur 6 continents.",
+   "board": null
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia, Board International (consulté le 2026-12-08) : fondation en 1994 à Chiasso",
+   "url": "https://www.wikipedia.org/wiki/BOARD"
+  },
+  {
+   "label": "CB Insights, Board International (consulté le 2026-12-08) : fondation en 1994, siège à Chiasso",
+   "url": "https://www.cbinsights.com/investor/board-international"
+  },
+  {
+   "label": "Business Wire via ITWeb, 7 novembre 2016 : sièges co-localisés Boston et Chiasso",
+   "url": "https://www.itweb.co.za/article/board-international-announces-co-located-headquarters-in-boston-ma-and-chiasso-switzerland/YKzQenMjyDR7Zd2r"
+  },
+  {
+   "label": "Nordic Capital, communiqué du 9 janvier 2019 : participation majoritaire",
+   "url": "https://www.nordiccapital.com/news-views/press-releases/nordic-capital-acquires-board-international-provider-of-the-1-decision-making-platform/"
+  },
+  {
+   "label": "MarketScreener, Giovanni Grossi (consulté le 2026-12-08) : fondateur et CEO de 1994 à 2021",
+   "url": "https://in.marketscreener.com/insider/GIOVANNI-GROSSI-A217VL/experience"
+  },
+  {
+   "label": "Business Wire, 13 novembre 2024 : acquisition de Prevedere",
+   "url": "https://www.businesswire.com/news/home/20241113643480/en"
+  }
+ ]
+}

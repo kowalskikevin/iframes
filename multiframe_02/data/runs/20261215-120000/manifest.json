@@ -1,0 +1,271 @@
+{
+ "schema": "board-framy/data-run@1",
+ "frame": "board-international",
+ "runId": "20261215-120000",
+ "createdAt": "2026-12-23T12:38:35.009Z",
+ "source": {
+  "dataModel": "BI_Retail_Demo",
+  "dataset": "DS_RETAIL_WORLD",
+  "exportMethod": "Export dataset (Procedure step), un fichier par Layout, entités by row",
+  "exportedAt": "2026-12-15T12:00:00Z",
+  "exportedBy": "procédure PRC_EXPORT_FRAMES (simulée)"
+ },
+ "bundleVersion": "0.26",
+ "generator": "0.27.0",
+ "culture": {
+  "delimiter": ";",
+  "decimal": ","
+ },
+ "inputsSha256": "ce23f429e4d2a4fdca4fb229d05296a963b8f316e3b972d00e6e9e4df1f6b099",
+ "files": [
+  {
+   "name": "approvisionnement.csv",
+   "bytes": 326023,
+   "sha256": "21ed0487cc7ffeaa671fa0469502b5a4e7b7900b209d4f00a564a9e84b239233"
+  },
+  {
+   "name": "assortiment-entrepot.csv",
+   "bytes": 14882,
+   "sha256": "edf98b984136eaefdfa747df9752148afc1a3b5e23ca9c369afd18ef8a3fc3a8"
+  },
+  {
+   "name": "assortiment.csv",
+   "bytes": 354408,
+   "sha256": "fad67f2873131074470c5258dfd1f21547ff770c74c1c795ce49ca853c3ef3d8"
+  },
+  {
+   "name": "bilan.csv",
+   "bytes": 923240,
+   "sha256": "0726aa9ed88d998e69f4bbc7aca73b39680b2ce851be6b11520c78e274bd1bef"
+  },
+  {
+   "name": "canaux.csv",
+   "bytes": 632082,
+   "sha256": "acac96b479bd43d415045c5d734ea3f4eb87ed04fe0a651a98c631abbd80b2ff"
+  },
+  {
+   "name": "capacite-zone.csv",
+   "bytes": 1654,
+   "sha256": "5156d70dd7d0f7b86908f37b6d1f733bf9b338aad9645fc9febbde1e47c6453e"
+  },
+  {
+   "name": "capacite.csv",
+   "bytes": 83330,
+   "sha256": "6de50745ead63ffc7367291c56fa731456d335f1550d8f2b11d41d0b63a8cabc"
+  },
+  {
+   "name": "colis-internet-statut.csv",
+   "bytes": 1819930,
+   "sha256": "d243a20f1f9a75d07c3907f9ca4b1d9897bc74f07d6e9fa71edba0d35ce85322"
+  },
+  {
+   "name": "colis-internet.csv",
+   "bytes": 38608,
+   "sha256": "80a06afc62f008b148c412e8a72b4cf075a324cd5d9dbbe6d7eea8258b08275b"
+  },
+  {
+   "name": "company.json",
+   "bytes": 5467,
+   "sha256": "4aaf3b345b4bdb8447de1617a15576bb9c3f300485ace62c4932b7be97f49cca"
+  },
+  {
+   "name": "compte-resultat.csv",
+   "bytes": 1293489,
+   "sha256": "0c407de041454bc0a9a5da618a1f7b1800aa38534586d57f24fd1fbd653d9927"
+  },
+  {
+   "name": "contours.csv",
+   "bytes": 11443,
+   "sha256": "b71a0d07cd2d26e8e6b05783e2012c0830e9f0ac5b586e8dddee50fcf6f169e0"
+  },
+  {
+   "name": "entities.json",
+   "bytes": 322258,
+   "sha256": "c6244c1fbfb3c72eb4f8335934ef0628a8ad31401f60fe95a8678cba0d5fa518"
+  },
+  {
+   "name": "esg.csv",
+   "bytes": 841812,
+   "sha256": "949ae21dfdc9d7f80a84b6e12b9a2075e50de4ddcf83f06f95b9d641f4029446"
+  },
+  {
+   "name": "expeditions.csv",
+   "bytes": 1193674,
+   "sha256": "e25e7be92a54110f1c5ec32703abad66a3fc81088f3b997de0cc286258307d32"
+  },
+  {
+   "name": "exploitation.csv",
+   "bytes": 677004,
+   "sha256": "5b46f65d5a0a351c51f4b8010e6a3e7233a8b90b7e7ba24dce931a85aef6be78"
+  },
+  {
+   "name": "facts.csv",
+   "bytes": 11520877,
+   "sha256": "2d21674a29f113451460269f818f82fb448c8e290e73ed5001dc72df715e6c5a"
+  },
+  {
+   "name": "flux-primaires.csv",
+   "bytes": 913711,
+   "sha256": "0da4fa105ed6990a457f32a8c8cacbd680e27ed4be832c3c29b8cc531506d682"
+  },
+  {
+   "name": "flux-transferts.csv",
+   "bytes": 294240,
+   "sha256": "9e83ccd902c8657c469555ee88eb00c0183d900cd13013026afb30d59e0269b7"
+  },
+  {
+   "name": "fret-luxe.csv",
+   "bytes": 1630,
+   "sha256": "b4c35e008ff8cbedbfe399fb57e4e17218a89fd5e2930d7e3f2aa0c7893efc2e"
+  },
+  {
+   "name": "lineage.json",
+   "bytes": 35442,
+   "sha256": "696cf22f74b84ebefefb1daf63cbb9d0e3067883ee1b1368e6c40260f1570b9e"
+  },
+  {
+   "name": "magasin-mois.csv",
+   "bytes": 673197,
+   "sha256": "34f4de54b60157cb189c811845865e3a6cbe534205fa05eed367416e7dd0586f"
+  },
+  {
+   "name": "magasins.csv",
+   "bytes": 5873,
+   "sha256": "889c3197ef6de324501d8b8604c4e29755f4703506edec313a4b0588c0524659"
+  },
+  {
+   "name": "manifest.json",
+   "bytes": 14141,
+   "sha256": "f62e881e60caab5e46e9b61c63379d4193dd2aed524c2bb0837b17945a19aa81"
+  },
+  {
+   "name": "marche.csv",
+   "bytes": 481208,
+   "sha256": "c0f1045d4559631389357bacfb5e410864f5c45ecf03dd94d8fe0f3ead0078e3"
+  },
+  {
+   "name": "plan-sourcing.csv",
+   "bytes": 9962,
+   "sha256": "f4e3dec70130fea9cc1fe88ff53a866c113f8c3a286b0d8ad366277bc758e3a4"
+  },
+  {
+   "name": "production.csv",
+   "bytes": 48478,
+   "sha256": "bede80bd39f14bd8a023bdc9163f5dc46e928d40ef46c97a5570f20d6b649c79"
+  },
+  {
+   "name": "produits.csv",
+   "bytes": 3163220,
+   "sha256": "4593efce6c65b25f5b4e5c33a180b48459fe3de1e0d45ef28ad10bd33308a568"
+  },
+  {
+   "name": "reseau-entrepot.csv",
+   "bytes": 32264,
+   "sha256": "3fa4afbaa494227bfcf1ec7a8a89caa6012f71c610fadea09194e183158cf1d0"
+  },
+  {
+   "name": "stock-destination.csv",
+   "bytes": 1322331,
+   "sha256": "dbbad9aa37d06ac868584ffc7b20aa4d6b67dddb265bda417cd047f75d1036fe"
+  },
+  {
+   "name": "stock-entrepot.csv",
+   "bytes": 417318,
+   "sha256": "61f7fcce02197b8523be90a87feb6ea340f30c23c6b850324b4a62232bb34dd0"
+  },
+  {
+   "name": "stock-zone.csv",
+   "bytes": 244544,
+   "sha256": "60f6dd5a55e3a9da3069a3661fb723ec44c655576803811b83f6f65e8e3dcac1"
+  },
+  {
+   "name": "taux-change.csv",
+   "bytes": 109640,
+   "sha256": "06cb3831c1f02891a3ca265cf65e3f4ad7360f3e10bd5f925d6369bb52de0919"
+  },
+  {
+   "name": "totals-continent.csv",
+   "bytes": 31835,
+   "sha256": "21222b8478ee55133b623ca4002e88afa18f0b9b49eb99841f5a7029cb6a4f50"
+  },
+  {
+   "name": "totals-format.csv",
+   "bytes": 23344,
+   "sha256": "d9ff481a3c36dfea9a678a61020c0687b2f38a9a6ac7641dee445b0de9bfe672"
+  },
+  {
+   "name": "totals-groupe.csv",
+   "bytes": 5309,
+   "sha256": "0231fd2c387190b2c99640e41614b319e8ea1f7490030a7c5a76b719a4c5c198"
+  },
+  {
+   "name": "totals-magasin.csv",
+   "bytes": 1465111,
+   "sha256": "629d904f6c2876eb1759d675d9c5a2af745918e080747772f343190f6078b8e0"
+  },
+  {
+   "name": "totals-pays.csv",
+   "bytes": 448918,
+   "sha256": "5c46fec7e85a30ecdcc8aaa2bd7da049aa84417ad7d9f7faa072d78aaef70cbd"
+  },
+  {
+   "name": "totals-secteur.csv",
+   "bytes": 26346,
+   "sha256": "0ed803f8dfb24e31f62bb4b2499264849f4cd89fdfd9711423a3a2cab941812d"
+  },
+  {
+   "name": "visuals.json",
+   "bytes": 301,
+   "sha256": "d01205024cdb15c062bf79a74be7ec4547d1bbc27342c4c0458376eb33898b91"
+  },
+  {
+   "name": "workflow.json",
+   "bytes": 74765,
+   "sha256": "735dad0364afa7394e28531d6c0b750fc311882466ae07fe5bcd4af59efab728"
+  },
+  {
+   "name": "zones.csv",
+   "bytes": 68341,
+   "sha256": "fd4efbef2f1afdc782c3f1adf2c863ceae32cc2ed76f4c6f430787afdaacec09"
+  }
+ ],
+ "model": {
+  "file": "model.bin",
+  "encoding": "deflate-raw",
+  "bytes": 4762838,
+  "sha256": "21a4caca843c72c60de6de01ae427f935f38478e896a447fc12694f24c56bb67",
+  "jsonBytes": 15234641,
+  "generator": "0.27.0"
+ },
+ "checks": 3119778,
+ "recon": {
+  "Magasin": {
+   "rows": 31506,
+   "ecarts": 0
+  },
+  "Secteur": {
+   "rows": 488,
+   "ecarts": 0
+  },
+  "Pays": {
+   "rows": 9272,
+   "ecarts": 0
+  },
+  "Continent": {
+   "rows": 854,
+   "ecarts": 0
+  },
+  "Groupe": {
+   "rows": 122,
+   "ecarts": 0
+  },
+  "Format": {
+   "rows": 610,
+   "ecarts": 0
+  }
+ },
+ "warnings": [],
+ "notes": [
+  "Jeu de référence fictif publié par node generate.mjs"
+ ]
+}

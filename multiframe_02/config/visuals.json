@@ -1,0 +1,13 @@
+{
+ "_comment": "Referentiel visuel auteur (choix CoE) : archetype de produit 3D par Famille. Illustrations generiques, sans marque reelle.",
+ "famille": {
+  "HOME": "spray",
+  "LESS": "jug",
+  "PAP": "roll",
+  "SKIN": "jar",
+  "HAIR": "bottle",
+  "DEO": "stick",
+  "BAIN": "gel",
+  "RAS": "razor"
+ }
+}
