@@ -2,18 +2,18 @@
  "schema": "board-framy/app@1",
  "frame": "board-international",
  "version": "0.27.0",
- "builtAt": "2026-12-23T12:38:35.009Z",
+ "builtAt": "2026-12-23T12:56:31.284Z",
  "entry": "index.html",
  "files": [
   {
    "name": "index.html",
-   "bytes": 3130420,
-   "sha256": "734abc71c252951b9eb8194a891360dc28ebfcdbe60cfb94c389beeb726075c0"
+   "bytes": 3130715,
+   "sha256": "63c278dc18cd69ecefe24032977d0db831dbb7de1930925e91bfc44988445787"
   },
   {
    "name": "assets/worker-assets.zip",
    "bytes": 3796813,
-   "sha256": "d901ae59b0a4deeda91a9d3ab29842a0ddecf86fdd3258c880cf441cc363ef27"
+   "sha256": "d72bedc3bd8930dee9c6785746563b97a20de29ab34f5e7a9a2306a798aec51a"
   }
  ],
  "dataContract": "board-framy/data-contract@1",

@@ -959,6 +959,9 @@ body.boardhost #app{min-height:0}
 body.boardhost.bare #subnav,body.boardhost.bare #bhbar,body.boardhost.bare .titlerow,body.boardhost.bare #kpis,body.boardhost.bare #detail,body.boardhost.bare .ovtog,body.boardhost.bare .ov{display:none!important}
 [data-theme="dark"] body.boardhost.bare,body.boardhost.bare[data-theme="dark"]{--stage:#142245;--ground:#142245;--main:#142245;--sea:#1d3468;--border:transparent}
 body.boardhost.bare .screen.full>.stage{inset:0!important;border:0!important;border-radius:0!important}
+body.boardhost.bare,body.boardhost.bare #app,body.boardhost.bare #main,body.boardhost.bare #screens{overflow:hidden!important}
+body.boardhost.bare #app{min-height:0!important;height:100vh!important}
+body.boardhost.bare .stage{min-height:0!important}
 body.boardhost.bare .screen,body.boardhost.bare .screen.full{padding:0!important}
 body.boardhost.sidecollapsed #main,body.boardhost.sidecollapsed #body{padding-left:0!important;margin-left:0!important}
 body.boardhost #main,body.boardhost #body{margin-left:0!important;padding-left:0!important}
@@ -9433,7 +9436,7 @@ var BH={on:false,set:null,labels:[],ignored:[],unknown:[]};
 function bhNorm(x){return String(x==null?'':x).trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\u2019']/g,"'").replace(/&/g,' and ').replace(/\+/g,' plus ').replace(/\s+/g,' ');}
 function bhIsAll(v){return ['','all','tous','toutes','tutti','tutte','*'].indexOf(bhNorm(v))>=0;}
 function bhRatio(v){return /^\s*\d+\s*\/\s*\d+\s*$/.test(v);}
-function bhIndex(ent){var ix={};Object.keys(ent).forEach(function(c){ix[bhNorm(c)]=c;var e=ent[c]||{},v=[];if(typeof e==='string')v.push(e);else Object.keys(e).forEach(function(k){if(['en','fr','it','label','name','description','description_fr','description_it'].indexOf(k)>=0&&typeof e[k]==='string')v.push(e[k]);});v.forEach(function(x){var n=bhNorm(x);if(n&&ix[n]==null)ix[n]=c;});});return ix;}
+function bhIndex(ent){var ix={};Object.keys(ent).forEach(function(c){ix[bhNorm(c)]=c;var e=ent[c]||{},v=[];if(typeof e==='string')v.push(e);else Object.keys(e).forEach(function(k){if(['en','fr','it','label','name','description','description_fr','description_it'].indexOf(k)>=0&&typeof e[k]==='string')v.push(e[k]);});v.forEach(function(x){var n=bhNorm(x);if(n&&ix[n]==null)ix[n]=c;var m=bhNorm(c+' '+x);if(ix[m]==null)ix[m]=c;});});return ix;}
 /* liste de libellés séparés par des virgules ; un libellé peut lui-même contenir une virgule : la plus longue correspondance gagne */
 function bhParse(v,ent){var r={all:false,ratio:false,codes:[],bad:[]};v=String(v==null?'':v);if(bhIsAll(v)){r.all=true;return r;}if(bhRatio(v)){r.ratio=true;return r;}
   var ix=bhIndex(ent),one=ix[bhNorm(v)];if(one!=null){r.codes=[one];return r;}
