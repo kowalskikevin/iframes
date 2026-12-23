@@ -1,0 +1,18 @@
+{
+ "entry": "FE-20261223T213456-gvc1",
+ "comment": "Tunis Les Berges du Lac, Apr 2027, Budget, +1 EUR",
+ "rows": [
+  {
+   "store": "TUN",
+   "family": "HOME",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 24823.32,
+   "units": 3109,
+   "costLC": 17846.39
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "8c64d228f764f0205d1881ccc5cebd80bd2412dc",
+ "status": "Loaded"
+}
