@@ -1,0 +1,81 @@
+{
+ "entry": "FE-20261223T213436-blcm",
+ "comment": "Guadalajara Chapultepec, Jul 2027, Budget, +5000 EUR",
+ "rows": [
+  {
+   "store": "GDL",
+   "family": "HOME",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 193253.65,
+   "units": 2990,
+   "costLC": 127752.01
+  },
+  {
+   "store": "GDL",
+   "family": "LESS",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 150325.78,
+   "units": 2432,
+   "costLC": 102856.3
+  },
+  {
+   "store": "GDL",
+   "family": "PAP",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 98445.9,
+   "units": 2996,
+   "costLC": 73148.16
+  },
+  {
+   "store": "GDL",
+   "family": "SKIN",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 162861.32,
+   "units": 3394,
+   "costLC": 96887.19
+  },
+  {
+   "store": "GDL",
+   "family": "HAIR",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 79327,
+   "units": 1752,
+   "costLC": 48726.45
+  },
+  {
+   "store": "GDL",
+   "family": "DEO",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 93192.26,
+   "units": 2108,
+   "costLC": 62676.16
+  },
+  {
+   "store": "GDL",
+   "family": "BAIN",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 81376.66,
+   "units": 2079,
+   "costLC": 54035.08
+  },
+  {
+   "store": "GDL",
+   "family": "RAS",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 30197.94,
+   "units": 587,
+   "costLC": 18159.81
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "8c64d228f764f0205d1881ccc5cebd80bd2412dc",
+ "status": "Loaded"
+}
