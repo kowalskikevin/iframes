@@ -1,0 +1,81 @@
+{
+ "entry": "FE-20261223T213628-afrx",
+ "comment": "Bordeaux Mériadeck, Feb 2027, Budget, -500 EUR",
+ "rows": [
+  {
+   "store": "BOD",
+   "family": "HOME",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 26394,
+   "units": 4335,
+   "costLC": 17815
+  },
+  {
+   "store": "BOD",
+   "family": "LESS",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 22212,
+   "units": 4064,
+   "costLC": 15306
+  },
+  {
+   "store": "BOD",
+   "family": "PAP",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 13561,
+   "units": 4736,
+   "costLC": 9955
+  },
+  {
+   "store": "BOD",
+   "family": "SKIN",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 14143,
+   "units": 3157,
+   "costLC": 8235
+  },
+  {
+   "store": "BOD",
+   "family": "HAIR",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 10553,
+   "units": 2604,
+   "costLC": 6449
+  },
+  {
+   "store": "BOD",
+   "family": "DEO",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 8685,
+   "units": 2091,
+   "costLC": 5547
+  },
+  {
+   "store": "BOD",
+   "family": "BAIN",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 9913,
+   "units": 2818,
+   "costLC": 6426
+  },
+  {
+   "store": "BOD",
+   "family": "RAS",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 3539,
+   "units": 769,
+   "costLC": 2138
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "c4a292024105e146a51721eff5a4c6ebcdd0b47b",
+ "status": "Loaded"
+}
