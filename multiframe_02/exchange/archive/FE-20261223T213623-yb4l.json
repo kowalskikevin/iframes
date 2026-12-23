@@ -1,0 +1,81 @@
+{
+ "entry": "FE-20261223T213623-yb4l",
+ "comment": "Zürich Bahnhofstrasse, Aug 2027, Budget, -1234 EUR",
+ "rows": [
+  {
+   "store": "ZRH",
+   "family": "HOME",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 20309.21,
+   "units": 2533,
+   "costLC": 13296.62
+  },
+  {
+   "store": "ZRH",
+   "family": "LESS",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 12718.19,
+   "units": 1624,
+   "costLC": 8994.71
+  },
+  {
+   "store": "ZRH",
+   "family": "PAP",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 10089.08,
+   "units": 2486,
+   "costLC": 7536.74
+  },
+  {
+   "store": "ZRH",
+   "family": "SKIN",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 12839.24,
+   "units": 2083,
+   "costLC": 7689.94
+  },
+  {
+   "store": "ZRH",
+   "family": "HAIR",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 6896.54,
+   "units": 1294,
+   "costLC": 4334.49
+  },
+  {
+   "store": "ZRH",
+   "family": "DEO",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 8728.97,
+   "units": 1520,
+   "costLC": 5798.94
+  },
+  {
+   "store": "ZRH",
+   "family": "BAIN",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 7354.86,
+   "units": 1515,
+   "costLC": 4841.79
+  },
+  {
+   "store": "ZRH",
+   "family": "RAS",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 2593.06,
+   "units": 416,
+   "costLC": 1508.51
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "c4a292024105e146a51721eff5a4c6ebcdd0b47b",
+ "status": "Loaded"
+}
