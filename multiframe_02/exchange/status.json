@@ -1,6 +1,17 @@
 {
- "updatedAt": "2026-12-23T21:42:31Z",
+ "updatedAt": "2026-12-23T21:43:16Z",
  "entries": [
+  {
+   "entry": "BE-23122026-224255",
+   "user": "Board user",
+   "enteredAt": "23/12/2026 22:42:55",
+   "comment": "Budget entry screen (Board)",
+   "status": "Loaded",
+   "loadedAt": "23/12/2026 22:42:55",
+   "rowsSent": "62",
+   "rowsLoaded": "62",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51445018486"
+  },
   {
    "entry": "FE-20261223T213459-6zxf",
    "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51443732922",
@@ -323,5 +334,5 @@
    "rowsLoaded": "7"
   }
  ],
- "liveAt": "2026-12-23T21:42:32Z"
+ "liveAt": "2026-12-23T21:43:16Z"
 }
