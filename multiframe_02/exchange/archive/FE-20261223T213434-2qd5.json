@@ -1,0 +1,72 @@
+{
+ "entry": "FE-20261223T213434-2qd5",
+ "comment": "Marrakech Guéliz, Feb 2027, Budget, +999 EUR",
+ "rows": [
+  {
+   "store": "RAK",
+   "family": "HOME",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 41829.88,
+   "units": 1393,
+   "costLC": 29540.24
+  },
+  {
+   "store": "RAK",
+   "family": "LESS",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 20807.51,
+   "units": 780,
+   "costLC": 14228.04
+  },
+  {
+   "store": "RAK",
+   "family": "PAP",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 9512.19,
+   "units": 682,
+   "costLC": 7165.04
+  },
+  {
+   "store": "RAK",
+   "family": "SKIN",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 19538.81,
+   "units": 918,
+   "costLC": 10950.8
+  },
+  {
+   "store": "RAK",
+   "family": "HAIR",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 15178.28,
+   "units": 800,
+   "costLC": 9183.97
+  },
+  {
+   "store": "RAK",
+   "family": "DEO",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 17301.12,
+   "units": 871,
+   "costLC": 11328.41
+  },
+  {
+   "store": "RAK",
+   "family": "BAIN",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 15340.14,
+   "units": 889,
+   "costLC": 10374.6
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "8c64d228f764f0205d1881ccc5cebd80bd2412dc",
+ "status": "Loaded"
+}
