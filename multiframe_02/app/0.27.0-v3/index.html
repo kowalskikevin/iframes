@@ -9450,12 +9450,16 @@ var BH_SIZE={S:'Small',M:'Medium',L:'Large',XL:'Extra large',WEB:'Online'};
 var BH_WTY={CENTRAL:'Central',REGIONAL:'Regional',HUB:'Hub',ECOM:'E-commerce'},BH_WSZ={S:'Small',M:'Medium',L:'Large',XL:'Extra large'},BH_ORI={BOARD:'Board brands',TPB:'Third-party brands'},BH_STY={MAG:'Store',ENT:'Warehouse',USI:'Plant'};
 function bhNames(o){var r={};Object.keys(o).forEach(function(k){r[k]={en:o[k]};});return r;}
 /* dimension generique : items filtres par plusieurs niveaux ; un ratio est sans perte s'il decoule deja des autres niveaux choisis */
+/* ne garde que les sélections qui restreignent vraiment le périmètre : Board envoie aussi, pour chaque dimension liée, la liste déduite des autres choix */
+function bhMinimal(list,n,test,rank){var keep=list.slice(),cnt=function(l){var c=0;for(var i=0;i<n;i++)if(l.every(function(x){return test(x,i);}))c++;return c;},full=cnt(keep);
+  list.slice().sort(function(a,c){return c.codes.length-a.codes.length||rank(a)-rank(c);}).forEach(function(x){var l=keep.filter(function(y){return y!==x;});if(l.length&&cnt(l)===full)keep=l;});return keep;}
 function bhDim(q,n,levels,ign,bad){var ok=null,labs=[],rat=[];levels.forEach(function(l){var v=q.get(l.p);if(v==null)return;var r=bhParse(v,l.ent);if(r.all)return;if(r.ratio){rat.push([l,v]);return;}r.bad.forEach(function(x){bad.push(x);});if(!r.codes.length)return;
-    var set={};r.codes.forEach(function(c){set[c]=1;});var nx={};for(var i=0;i<n;i++)if((!ok||ok[i])&&set[l.get(i)])nx[i]=1;ok=nx;labs.push({lev:l.lev,codes:r.codes,ent:l.ent});});
+    var set={};r.codes.forEach(function(c){set[c]=1;});var nx={};for(var i=0;i<n;i++)if((!ok||ok[i])&&set[l.get(i)])nx[i]=1;ok=nx;labs.push({lev:l.lev,codes:r.codes,ent:l.ent,set:set,get:l.get});});
+  if(labs.length>1)labs=bhMinimal(labs,n,function(x,i){return !!x.set[x.get(i)];},function(x){return ['Origine','Univers','Marque','Famille','SousFamille','Produit'].indexOf(x.lev);});
   rat.forEach(function(x){var c={};for(var i=0;i<n;i++)if(!ok||ok[i])c[x[0].get(i)]=1;if(Object.keys(c).length!==+x[1].split('/')[0])ign.push([x[0].lev,x[1]]);});
   return {ok:ok,labs:labs};}
 function bhLab(x){var n=x.codes.length;return x.codes.slice(0,4).map(function(c){var e=x.ent[c]||{};return e.en?L(e):(e.description||c);}).join(', ')+(n>4?' +'+(n-4):'');}
-function bhNorm(x){return String(x==null?'':x).trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\u2019']/g,"'").replace(/&/g,' and ').replace(/\+/g,' plus ').replace(/\s+/g,' ');}
+function bhNorm(x){return String(x==null?'':x).trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\u2019']/g,"'").replace(/&/g,' and ').replace(/\+/g,' plus ').replace(/\s+/g,' ').trim();}
 function bhIsAll(v){return ['','all','tous','toutes','tutti','tutte','*'].indexOf(bhNorm(v))>=0;}
 function bhRatio(v){return /^\s*\d+\s*\/\s*\d+\s*$/.test(v);}
 function bhIndex(ent){var ix={};Object.keys(ent).forEach(function(c){ix[bhNorm(c)]=c;var e=ent[c]||{},v=[];if(typeof e==='string')v.push(e);else Object.keys(e).forEach(function(k){if(['en','fr','it','label','name','description','description_fr','description_it'].indexOf(k)>=0&&typeof e[k]==='string')v.push(e[k]);});v.forEach(function(x){var n=bhNorm(x);if(n&&ix[n]==null)ix[n]=c;var m=bhNorm(c+' '+x);if(ix[m]==null)ix[m]=c;});});return ix;}
@@ -9483,7 +9487,8 @@ function boardUrl(q){
     var r=bhParse(v,ent);if(r.all)return;if(r.ratio){ratios.push([lev,v]);return;}bad=bad.concat(r.bad);
     if(!r.codes.length){return;}var set={};r.codes.forEach(function(c){set[c==='NA_SEC'?'null':c]=1;});
     inter(function(s){var k=bhKey(s,lev);return !!set[k==null||k===''?'null':k];});
-    geo.push({level:lev,codes:r.codes});});
+    geo.push({level:lev,codes:r.codes,set:set});});
+  if(geo.length>1)geo=bhMinimal(geo,NS,function(x,i){var k=bhKey(ST[i],x.level);return !!x.set[k==null||k===''?'null':k];},function(x){return ['Climat','Taille','Format','Continent','Secteur','Region','Pays','Magasin'].indexOf(x.level);});
   /* ratio « 20/76 » : sans perte si le nombre de membres est celui que donnent déjà les autres niveaux choisis */
   ratios.forEach(function(x){var c={},n=0;for(var i=0;i<NS;i++)if(!ok||ok[i])c[bhKey(ST[i],x[0])]=1;delete c['null'];delete c['undefined'];n=Object.keys(c).length;if(n!==+x[1].split('/')[0])ign.push(x);});
   if(ok){var ids=Object.keys(ok);
