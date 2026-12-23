@@ -1,0 +1,27 @@
+{
+ "entry": "FE-20261223T220900-e009",
+ "comment": "Test error: Unknown family",
+ "rows": [
+  {
+   "store": "OSL",
+   "family": "ZZZ",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 1000,
+   "units": 10,
+   "costLC": 500
+  },
+  {
+   "store": "OSL",
+   "family": "HOME",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 1000,
+   "units": 10,
+   "costLC": 500
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "c4a292024105e146a51721eff5a4c6ebcdd0b47b",
+ "status": "Rejected: rows missing"
+}
