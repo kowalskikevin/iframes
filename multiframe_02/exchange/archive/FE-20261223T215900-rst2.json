@@ -1,0 +1,18 @@
+{
+ "entry": "FE-20261223T215900-rst2",
+ "comment": "Test campaign: back to the starting value, Oslo Nov 2026",
+ "rows": [
+  {
+   "store": "OSL",
+   "family": "HOME",
+   "month": "202611",
+   "scenario": "BU",
+   "salesLC": 221550,
+   "units": 2476,
+   "costLC": 149342
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "19634568e9cc41b94ad62cb53d389636f4d7b75b",
+ "status": "Loaded"
+}
