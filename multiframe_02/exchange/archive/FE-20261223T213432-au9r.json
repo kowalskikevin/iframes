@@ -1,0 +1,72 @@
+{
+ "entry": "FE-20261223T213432-au9r",
+ "comment": "Winnipeg Portage, May 2027, Budget, +250 EUR",
+ "rows": [
+  {
+   "store": "YWG",
+   "family": "HOME",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 10817.33,
+   "units": 1140,
+   "costLC": 7093.38
+  },
+  {
+   "store": "YWG",
+   "family": "LESS",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 7521.54,
+   "units": 839,
+   "costLC": 5309.62
+  },
+  {
+   "store": "YWG",
+   "family": "PAP",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 2003.87,
+   "units": 424,
+   "costLC": 1468.29
+  },
+  {
+   "store": "YWG",
+   "family": "SKIN",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 6166.12,
+   "units": 880,
+   "costLC": 3568.37
+  },
+  {
+   "store": "YWG",
+   "family": "HAIR",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 3475.29,
+   "units": 543,
+   "costLC": 2217.88
+  },
+  {
+   "store": "YWG",
+   "family": "DEO",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 4032.25,
+   "units": 640,
+   "costLC": 2544.4
+  },
+  {
+   "store": "YWG",
+   "family": "BAIN",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 3462.29,
+   "units": 623,
+   "costLC": 2335.13
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "8c64d228f764f0205d1881ccc5cebd80bd2412dc",
+ "status": "Loaded"
+}
