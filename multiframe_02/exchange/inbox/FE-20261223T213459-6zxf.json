@@ -1,0 +1,69 @@
+{
+ "entry": "FE-20261223T213459-6zxf",
+ "comment": "Marseille Vieux-Port, Jan 2027, Budget, +250 EUR",
+ "rows": [
+  {
+   "store": "MRS",
+   "family": "HOME",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 6909,
+   "units": 1174,
+   "costLC": 4599
+  },
+  {
+   "store": "MRS",
+   "family": "LESS",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 4012,
+   "units": 707,
+   "costLC": 2783
+  },
+  {
+   "store": "MRS",
+   "family": "PAP",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 1293,
+   "units": 449,
+   "costLC": 939
+  },
+  {
+   "store": "MRS",
+   "family": "SKIN",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 3529,
+   "units": 788,
+   "costLC": 1992
+  },
+  {
+   "store": "MRS",
+   "family": "HAIR",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 2174,
+   "units": 553,
+   "costLC": 1326
+  },
+  {
+   "store": "MRS",
+   "family": "DEO",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 1727,
+   "units": 417,
+   "costLC": 1066
+  },
+  {
+   "store": "MRS",
+   "family": "BAIN",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 2052,
+   "units": 571,
+   "costLC": 1338
+  }
+ ]
+}

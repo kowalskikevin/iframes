@@ -1,0 +1,15 @@
+{
+ "entry": "FE-20261223T213458-b3zo",
+ "comment": "Oslo Karl Johans gate, Sep 2027, Budget, -1 EUR",
+ "rows": [
+  {
+   "store": "OSL",
+   "family": "HOME",
+   "month": "202709",
+   "scenario": "BU",
+   "salesLC": 247606.48,
+   "units": 2654,
+   "costLC": 166046.27
+  }
+ ]
+}

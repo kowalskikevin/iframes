@@ -1,0 +1,69 @@
+{
+ "entry": "FE-20261223T213444-4613",
+ "comment": "Siem Reap Pub Street, Nov 2027, Budget, +777 EUR",
+ "rows": [
+  {
+   "store": "REP",
+   "family": "HOME",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 11526623.93,
+   "units": 1277,
+   "costLC": 7703250.6
+  },
+  {
+   "store": "REP",
+   "family": "LESS",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 8344555.26,
+   "units": 953,
+   "costLC": 5854369.36
+  },
+  {
+   "store": "REP",
+   "family": "PAP",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 2878419.01,
+   "units": 641,
+   "costLC": 2121956.58
+  },
+  {
+   "store": "REP",
+   "family": "SKIN",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 5957323.23,
+   "units": 864,
+   "costLC": 3568933.5
+  },
+  {
+   "store": "REP",
+   "family": "HAIR",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 5357603.37,
+   "units": 884,
+   "costLC": 3357111.99
+  },
+  {
+   "store": "REP",
+   "family": "DEO",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 5039735.71,
+   "units": 787,
+   "costLC": 3206907.5
+  },
+  {
+   "store": "REP",
+   "family": "BAIN",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 3483364.32,
+   "units": 604,
+   "costLC": 2347639.01
+  }
+ ]
+}

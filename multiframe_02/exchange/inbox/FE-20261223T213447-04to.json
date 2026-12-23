@@ -1,0 +1,69 @@
+{
+ "entry": "FE-20261223T213447-04to",
+ "comment": "Haifa German Colony, Aug 2027, Budget, -2500 EUR",
+ "rows": [
+  {
+   "store": "HFA",
+   "family": "HOME",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 26144.27,
+   "units": 955,
+   "costLC": 17992.3
+  },
+  {
+   "store": "HFA",
+   "family": "LESS",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 20420.14,
+   "units": 802,
+   "costLC": 14456.33
+  },
+  {
+   "store": "HFA",
+   "family": "PAP",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 6139.13,
+   "units": 461,
+   "costLC": 4637.02
+  },
+  {
+   "store": "HFA",
+   "family": "SKIN",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 20822.27,
+   "units": 996,
+   "costLC": 12550.6
+  },
+  {
+   "store": "HFA",
+   "family": "HAIR",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 10550.51,
+   "units": 576,
+   "costLC": 6415.89
+  },
+  {
+   "store": "HFA",
+   "family": "DEO",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 17301.51,
+   "units": 910,
+   "costLC": 11704.86
+  },
+  {
+   "store": "HFA",
+   "family": "BAIN",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 10265.76,
+   "units": 609,
+   "costLC": 6844.76
+  }
+ ]
+}

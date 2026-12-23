@@ -1,0 +1,15 @@
+{
+ "entry": "FE-20261223T213430-ufb3",
+ "comment": "Bristol Cabot, Dec 2026, Budget, -1 EUR",
+ "rows": [
+  {
+   "store": "BRS",
+   "family": "HOME",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 15065.13,
+   "units": 3181,
+   "costLC": 10126.42
+  }
+ ]
+}

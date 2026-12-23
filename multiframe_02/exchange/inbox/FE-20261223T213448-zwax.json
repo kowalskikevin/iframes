@@ -1,0 +1,69 @@
+{
+ "entry": "FE-20261223T213448-zwax",
+ "comment": "Kraków Rynek, Dec 2026, Budget, +8 EUR",
+ "rows": [
+  {
+   "store": "KRK",
+   "family": "HOME",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 38789.76,
+   "units": 2515,
+   "costLC": 25721.81
+  },
+  {
+   "store": "KRK",
+   "family": "LESS",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 27335.38,
+   "units": 1860,
+   "costLC": 18732
+  },
+  {
+   "store": "KRK",
+   "family": "PAP",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 15767.38,
+   "units": 2087,
+   "costLC": 11769.27
+  },
+  {
+   "store": "KRK",
+   "family": "SKIN",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 24930.38,
+   "units": 2206,
+   "costLC": 15230.68
+  },
+  {
+   "store": "KRK",
+   "family": "HAIR",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 14827.38,
+   "units": 1437,
+   "costLC": 9711.87
+  },
+  {
+   "store": "KRK",
+   "family": "DEO",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 13244.38,
+   "units": 1262,
+   "costLC": 8399.78
+  },
+  {
+   "store": "KRK",
+   "family": "BAIN",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 14023.38,
+   "units": 1447,
+   "costLC": 9622.01
+  }
+ ]
+}

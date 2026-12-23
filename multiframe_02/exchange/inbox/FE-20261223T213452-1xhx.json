@@ -1,0 +1,78 @@
+{
+ "entry": "FE-20261223T213452-1xhx",
+ "comment": "Lagos Victoria Island, Feb 2027, Budget, +1500 EUR",
+ "rows": [
+  {
+   "store": "LOS",
+   "family": "HOME",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 12881436.09,
+   "units": 5355,
+   "costLC": 8541868.59
+  },
+  {
+   "store": "LOS",
+   "family": "LESS",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 9194928.12,
+   "units": 3985,
+   "costLC": 6273667
+  },
+  {
+   "store": "LOS",
+   "family": "PAP",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 5158038.91,
+   "units": 4438,
+   "costLC": 3903833.71
+  },
+  {
+   "store": "LOS",
+   "family": "SKIN",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 5062467.35,
+   "units": 2810,
+   "costLC": 2928409.6
+  },
+  {
+   "store": "LOS",
+   "family": "HAIR",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 4199349.14,
+   "units": 2622,
+   "costLC": 2607280.21
+  },
+  {
+   "store": "LOS",
+   "family": "DEO",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 4554010.19,
+   "units": 2797,
+   "costLC": 2837476.21
+  },
+  {
+   "store": "LOS",
+   "family": "BAIN",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 3754574.53,
+   "units": 2578,
+   "costLC": 2512421.6
+  },
+  {
+   "store": "LOS",
+   "family": "RAS",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 1851337.99,
+   "units": 973,
+   "costLC": 1081443.55
+  }
+ ]
+}
