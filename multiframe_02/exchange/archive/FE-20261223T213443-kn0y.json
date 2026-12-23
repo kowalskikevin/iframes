@@ -1,0 +1,81 @@
+{
+ "entry": "FE-20261223T213443-kn0y",
+ "comment": "Riyadh Olaya, Jun 2027, Budget, -500 EUR",
+ "rows": [
+  {
+   "store": "RUH",
+   "family": "HOME",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 97506.48,
+   "units": 3756,
+   "costLC": 63444.64
+  },
+  {
+   "store": "RUH",
+   "family": "LESS",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 82934.47,
+   "units": 3528,
+   "costLC": 58190.76
+  },
+  {
+   "store": "RUH",
+   "family": "PAP",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 50043.39,
+   "units": 4052,
+   "costLC": 38060.2
+  },
+  {
+   "store": "RUH",
+   "family": "SKIN",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 45232.56,
+   "units": 2411,
+   "costLC": 28247.84
+  },
+  {
+   "store": "RUH",
+   "family": "HAIR",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 39299.21,
+   "units": 2380,
+   "costLC": 24063.73
+  },
+  {
+   "store": "RUH",
+   "family": "DEO",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 54852.98,
+   "units": 3147,
+   "costLC": 37255.92
+  },
+  {
+   "store": "RUH",
+   "family": "BAIN",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 39753.21,
+   "units": 2577,
+   "costLC": 26198.63
+  },
+  {
+   "store": "RUH",
+   "family": "RAS",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 20227.37,
+   "units": 1061,
+   "costLC": 12261.39
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "8c64d228f764f0205d1881ccc5cebd80bd2412dc",
+ "status": "Loaded"
+}
