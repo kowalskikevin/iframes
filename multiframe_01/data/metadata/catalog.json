@@ -1,0 +1,256 @@
+{
+ "version": "0.28.1",
+ "frames": {
+  "geography": {
+   "title": {
+    "en": "Geography",
+    "fr": "Géographie"
+   },
+   "appVersion": "0.28.1",
+   "screens": [
+    "map",
+    "countries",
+    "sites"
+   ],
+   "files": [
+    "entities/month.csv",
+    "entities/scenario.csv",
+    "entities/currency.csv",
+    "entities/region.csv",
+    "entities/country.csv",
+    "entities/city.csv",
+    "entities/legal_entity.csv",
+    "entities/site_type.csv",
+    "entities/site.csv",
+    "entities/pnl_line.csv",
+    "entities/account.csv",
+    "entities/indicator.csv",
+    "facts/finance.csv",
+    "facts/fx_rate.csv",
+    "facts/esg.csv"
+   ]
+  },
+  "finance": {
+   "title": {
+    "en": "Finance",
+    "fr": "Finance"
+   },
+   "appVersion": "0.28.1",
+   "screens": [
+    "pnl",
+    "trend",
+    "entities"
+   ],
+   "files": [
+    "entities/month.csv",
+    "entities/scenario.csv",
+    "entities/currency.csv",
+    "entities/region.csv",
+    "entities/country.csv",
+    "entities/city.csv",
+    "entities/legal_entity.csv",
+    "entities/site_type.csv",
+    "entities/site.csv",
+    "entities/pnl_line.csv",
+    "entities/account.csv",
+    "facts/finance.csv",
+    "facts/fx_rate.csv"
+   ]
+  },
+  "operations": {
+   "title": {
+    "en": "Operations",
+    "fr": "Opérations"
+   },
+   "appVersion": "0.28.1",
+   "screens": [
+    "overview",
+    "stock",
+    "sales"
+   ],
+   "files": [
+    "entities/month.csv",
+    "entities/scenario.csv",
+    "entities/region.csv",
+    "entities/country.csv",
+    "entities/city.csv",
+    "entities/legal_entity.csv",
+    "entities/site_type.csv",
+    "entities/site.csv",
+    "entities/zone.csv",
+    "entities/asset_type.csv",
+    "entities/asset.csv",
+    "entities/category.csv",
+    "entities/product.csv",
+    "entities/indicator.csv",
+    "facts/operations.csv",
+    "facts/inventory.csv",
+    "facts/sales.csv"
+   ]
+  },
+  "store-3d": {
+   "title": {
+    "en": "Store 3D",
+    "fr": "Magasin 3D"
+   },
+   "appVersion": "0.28.1",
+   "screens": [
+    "view",
+    "shelves",
+    "sales"
+   ],
+   "files": [
+    "entities/month.csv",
+    "entities/scenario.csv",
+    "entities/region.csv",
+    "entities/country.csv",
+    "entities/city.csv",
+    "entities/legal_entity.csv",
+    "entities/site_type.csv",
+    "entities/site.csv",
+    "entities/zone_type.csv",
+    "entities/zone.csv",
+    "entities/asset_type.csv",
+    "entities/asset.csv",
+    "entities/category.csv",
+    "entities/product.csv",
+    "entities/indicator.csv",
+    "facts/operations.csv",
+    "facts/inventory.csv",
+    "facts/sales.csv"
+   ]
+  },
+  "plant-3d": {
+   "title": {
+    "en": "Plant 3D",
+    "fr": "Usine 3D"
+   },
+   "appVersion": "0.28.1",
+   "screens": [
+    "view",
+    "lines",
+    "stock"
+   ],
+   "files": [
+    "entities/month.csv",
+    "entities/scenario.csv",
+    "entities/region.csv",
+    "entities/country.csv",
+    "entities/city.csv",
+    "entities/legal_entity.csv",
+    "entities/site_type.csv",
+    "entities/site.csv",
+    "entities/zone_type.csv",
+    "entities/zone.csv",
+    "entities/asset_type.csv",
+    "entities/asset.csv",
+    "entities/category.csv",
+    "entities/product.csv",
+    "entities/indicator.csv",
+    "facts/operations.csv",
+    "facts/inventory.csv"
+   ]
+  },
+  "warehouse-3d": {
+   "title": {
+    "en": "Warehouse 3D",
+    "fr": "Entrepôt 3D"
+   },
+   "appVersion": "0.28.1",
+   "screens": [
+    "view",
+    "racks",
+    "docks"
+   ],
+   "files": [
+    "entities/month.csv",
+    "entities/scenario.csv",
+    "entities/region.csv",
+    "entities/country.csv",
+    "entities/city.csv",
+    "entities/legal_entity.csv",
+    "entities/site_type.csv",
+    "entities/site.csv",
+    "entities/zone_type.csv",
+    "entities/zone.csv",
+    "entities/asset_type.csv",
+    "entities/asset.csv",
+    "entities/category.csv",
+    "entities/product.csv",
+    "entities/indicator.csv",
+    "facts/operations.csv",
+    "facts/inventory.csv"
+   ]
+  },
+  "transport-3d": {
+   "title": {
+    "en": "Transport & Loads 3D",
+    "fr": "Transports et chargements 3D"
+   },
+   "appVersion": "0.28.1",
+   "screens": [
+    "network",
+    "shipments",
+    "load"
+   ],
+   "files": [
+    "entities/month.csv",
+    "entities/scenario.csv",
+    "entities/region.csv",
+    "entities/country.csv",
+    "entities/city.csv",
+    "entities/legal_entity.csv",
+    "entities/site_type.csv",
+    "entities/site.csv",
+    "entities/lane.csv",
+    "entities/carrier.csv",
+    "entities/vehicle.csv",
+    "entities/load_unit.csv",
+    "entities/category.csv",
+    "entities/product.csv",
+    "facts/shipment.csv",
+    "facts/load_plan.csv"
+   ]
+  },
+  "esg": {
+   "title": {
+    "en": "ESG",
+    "fr": "ESG"
+   },
+   "appVersion": "0.28.1",
+   "screens": [
+    "overview",
+    "sites",
+    "transport"
+   ],
+   "files": [
+    "entities/month.csv",
+    "entities/scenario.csv",
+    "entities/region.csv",
+    "entities/country.csv",
+    "entities/city.csv",
+    "entities/legal_entity.csv",
+    "entities/site_type.csv",
+    "entities/site.csv",
+    "entities/indicator.csv",
+    "facts/esg.csv",
+    "entities/lane.csv",
+    "entities/vehicle.csv",
+    "facts/shipment.csv"
+   ]
+  }
+ },
+ "urlParameters": [
+  "screen",
+  "lang",
+  "month",
+  "scenario",
+  "compare",
+  "period",
+  "currency",
+  "perimeter",
+  "site",
+  "shipment",
+  "root"
+ ]
+}

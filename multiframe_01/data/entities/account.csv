@@ -1,0 +1,10 @@
+Account;PnlLine;Description_EN;Description_FR
+A7000;REV;Sales of goods;Ventes de marchandises
+A6000;COGS;Cost of goods;Achats consommés
+A6400;OPEX;Personnel;Personnel
+A6130;OPEX;Rent;Loyers
+A6060;OPEX;Energy;Énergie
+A6240;OPEX;Logistics;Logistique
+A6230;OPEX;Marketing;Marketing
+A6280;OPEX;Other expenses;Autres charges
+A6810;DA;Depreciation;Amortissements

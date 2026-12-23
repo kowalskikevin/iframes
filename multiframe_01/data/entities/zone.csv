@@ -1,0 +1,97 @@
+Zone;Site;ZoneType;Description_EN;Description_FR;X_m;Y_m;Width_m;Depth_m
+S01-Z1;S01;ENTRANCE;Entrance;Entrée;0;0;60;6
+S01-Z2;S01;SALES;Sales floor;Surface de vente;0;6;60;26
+S01-Z3;S01;CHECKOUT;Checkout;Caisses;0;32;30;8
+S01-Z4;S01;BACKROOM;Back room;Réserve magasin;30;32;30;8
+S02-Z1;S02;ENTRANCE;Entrance;Entrée;0;0;60;6
+S02-Z2;S02;SALES;Sales floor;Surface de vente;0;6;60;26
+S02-Z3;S02;CHECKOUT;Checkout;Caisses;0;32;30;8
+S02-Z4;S02;BACKROOM;Back room;Réserve magasin;30;32;30;8
+S03-Z1;S03;ENTRANCE;Entrance;Entrée;0;0;60;6
+S03-Z2;S03;SALES;Sales floor;Surface de vente;0;6;60;26
+S03-Z3;S03;CHECKOUT;Checkout;Caisses;0;32;30;8
+S03-Z4;S03;BACKROOM;Back room;Réserve magasin;30;32;30;8
+S04-Z1;S04;ENTRANCE;Entrance;Entrée;0;0;60;6
+S04-Z2;S04;SALES;Sales floor;Surface de vente;0;6;60;26
+S04-Z3;S04;CHECKOUT;Checkout;Caisses;0;32;30;8
+S04-Z4;S04;BACKROOM;Back room;Réserve magasin;30;32;30;8
+S05-Z1;S05;ENTRANCE;Entrance;Entrée;0;0;60;6
+S05-Z2;S05;SALES;Sales floor;Surface de vente;0;6;60;26
+S05-Z3;S05;CHECKOUT;Checkout;Caisses;0;32;30;8
+S05-Z4;S05;BACKROOM;Back room;Réserve magasin;30;32;30;8
+S06-Z1;S06;ENTRANCE;Entrance;Entrée;0;0;60;6
+S06-Z2;S06;SALES;Sales floor;Surface de vente;0;6;60;26
+S06-Z3;S06;CHECKOUT;Checkout;Caisses;0;32;30;8
+S06-Z4;S06;BACKROOM;Back room;Réserve magasin;30;32;30;8
+S07-Z1;S07;ENTRANCE;Entrance;Entrée;0;0;60;6
+S07-Z2;S07;SALES;Sales floor;Surface de vente;0;6;60;26
+S07-Z3;S07;CHECKOUT;Checkout;Caisses;0;32;30;8
+S07-Z4;S07;BACKROOM;Back room;Réserve magasin;30;32;30;8
+S08-Z1;S08;ENTRANCE;Entrance;Entrée;0;0;60;6
+S08-Z2;S08;SALES;Sales floor;Surface de vente;0;6;60;26
+S08-Z3;S08;CHECKOUT;Checkout;Caisses;0;32;30;8
+S08-Z4;S08;BACKROOM;Back room;Réserve magasin;30;32;30;8
+S09-Z1;S09;ENTRANCE;Entrance;Entrée;0;0;60;6
+S09-Z2;S09;SALES;Sales floor;Surface de vente;0;6;60;26
+S09-Z3;S09;CHECKOUT;Checkout;Caisses;0;32;30;8
+S09-Z4;S09;BACKROOM;Back room;Réserve magasin;30;32;30;8
+S10-Z1;S10;ENTRANCE;Entrance;Entrée;0;0;60;6
+S10-Z2;S10;SALES;Sales floor;Surface de vente;0;6;60;26
+S10-Z3;S10;CHECKOUT;Checkout;Caisses;0;32;30;8
+S10-Z4;S10;BACKROOM;Back room;Réserve magasin;30;32;30;8
+S11-Z1;S11;ENTRANCE;Entrance;Entrée;0;0;60;6
+S11-Z2;S11;SALES;Sales floor;Surface de vente;0;6;60;26
+S11-Z3;S11;CHECKOUT;Checkout;Caisses;0;32;30;8
+S11-Z4;S11;BACKROOM;Back room;Réserve magasin;30;32;30;8
+S12-Z1;S12;ENTRANCE;Entrance;Entrée;0;0;60;6
+S12-Z2;S12;SALES;Sales floor;Surface de vente;0;6;60;26
+S12-Z3;S12;CHECKOUT;Checkout;Caisses;0;32;30;8
+S12-Z4;S12;BACKROOM;Back room;Réserve magasin;30;32;30;8
+S13-Z1;S13;ENTRANCE;Entrance;Entrée;0;0;60;6
+S13-Z2;S13;SALES;Sales floor;Surface de vente;0;6;60;26
+S13-Z3;S13;CHECKOUT;Checkout;Caisses;0;32;30;8
+S13-Z4;S13;BACKROOM;Back room;Réserve magasin;30;32;30;8
+S14-Z1;S14;ENTRANCE;Entrance;Entrée;0;0;60;6
+S14-Z2;S14;SALES;Sales floor;Surface de vente;0;6;60;26
+S14-Z3;S14;CHECKOUT;Checkout;Caisses;0;32;30;8
+S14-Z4;S14;BACKROOM;Back room;Réserve magasin;30;32;30;8
+P01-Z1;P01;RECEIVING;Receiving;Réception;0;0;120;14
+P01-Z2;P01;PRODUCTION;Production;Production;0;14;80;66
+P01-Z3;P01;STORAGE;Storage;Stockage;80;14;40;50
+P01-Z4;P01;SHIPPING;Shipping;Expédition;80;64;40;16
+P02-Z1;P02;RECEIVING;Receiving;Réception;0;0;120;14
+P02-Z2;P02;PRODUCTION;Production;Production;0;14;80;66
+P02-Z3;P02;STORAGE;Storage;Stockage;80;14;40;50
+P02-Z4;P02;SHIPPING;Shipping;Expédition;80;64;40;16
+P03-Z1;P03;RECEIVING;Receiving;Réception;0;0;120;14
+P03-Z2;P03;PRODUCTION;Production;Production;0;14;80;66
+P03-Z3;P03;STORAGE;Storage;Stockage;80;14;40;50
+P03-Z4;P03;SHIPPING;Shipping;Expédition;80;64;40;16
+P04-Z1;P04;RECEIVING;Receiving;Réception;0;0;120;14
+P04-Z2;P04;PRODUCTION;Production;Production;0;14;80;66
+P04-Z3;P04;STORAGE;Storage;Stockage;80;14;40;50
+P04-Z4;P04;SHIPPING;Shipping;Expédition;80;64;40;16
+W01-Z1;W01;INBOUND;Inbound;Quais de réception;0;0;140;14
+W01-Z2;W01;RESERVE;Reserve;Réserve;0;14;140;40
+W01-Z3;W01;PICKING;Picking;Préparation;0;54;140;22
+W01-Z4;W01;OUTBOUND;Outbound;Quais d'expédition;0;76;140;14
+W02-Z1;W02;INBOUND;Inbound;Quais de réception;0;0;140;14
+W02-Z2;W02;RESERVE;Reserve;Réserve;0;14;140;40
+W02-Z3;W02;PICKING;Picking;Préparation;0;54;140;22
+W02-Z4;W02;OUTBOUND;Outbound;Quais d'expédition;0;76;140;14
+W03-Z1;W03;INBOUND;Inbound;Quais de réception;0;0;140;14
+W03-Z2;W03;RESERVE;Reserve;Réserve;0;14;140;40
+W03-Z3;W03;PICKING;Picking;Préparation;0;54;140;22
+W03-Z4;W03;OUTBOUND;Outbound;Quais d'expédition;0;76;140;14
+W04-Z1;W04;INBOUND;Inbound;Quais de réception;0;0;140;14
+W04-Z2;W04;RESERVE;Reserve;Réserve;0;14;140;40
+W04-Z3;W04;PICKING;Picking;Préparation;0;54;140;22
+W04-Z4;W04;OUTBOUND;Outbound;Quais d'expédition;0;76;140;14
+W05-Z1;W05;INBOUND;Inbound;Quais de réception;0;0;140;14
+W05-Z2;W05;RESERVE;Reserve;Réserve;0;14;140;40
+W05-Z3;W05;PICKING;Picking;Préparation;0;54;140;22
+W05-Z4;W05;OUTBOUND;Outbound;Quais d'expédition;0;76;140;14
+W06-Z1;W06;INBOUND;Inbound;Quais de réception;0;0;140;14
+W06-Z2;W06;RESERVE;Reserve;Réserve;0;14;140;40
+W06-Z3;W06;PICKING;Picking;Préparation;0;54;140;22
+W06-Z4;W06;OUTBOUND;Outbound;Quais d'expédition;0;76;140;14

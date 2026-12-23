@@ -1,0 +1,5 @@
+Vehicle;Mode;Description_EN;Description_FR;Length_m;Width_m;Height_m;MaxPayload_kg;MaxPallets
+TRUCK13;ROAD;Semi-trailer 13.6 m;Semi-remorque 13,6 m;13,6;2,45;2,7;24000;33
+TRUCK7;ROAD;Rigid truck 7.2 m;Porteur 7,2 m;7,2;2,45;2,5;12000;18
+WAGON;RAIL;Rail wagon;Wagon ferroviaire;16;2,8;2,7;40000;40
+CONT40;SEA;40 ft container;Conteneur 40 pieds;12;2,35;2,39;26000;24

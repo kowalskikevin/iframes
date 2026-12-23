@@ -1,0 +1,17 @@
+{
+ "dataset": "Board International (fictitious)",
+ "version": "0.28.1",
+ "closedThrough": "202609",
+ "firstMonth": "202501",
+ "lastMonth": "202612",
+ "scenarios": {
+  "ACT": "202501-202609",
+  "BUD": "202501-202612",
+  "FC": "202610-202612"
+ },
+ "reportingCurrency": "EUR",
+ "fxConvention": "Rate = units of currency for 1 EUR; Amount_EUR = Amount_LC / Rate",
+ "exportedAt": "2026-12-21T10:00:00+01:00",
+ "exportedBy": "gen-data.mjs (CoE)",
+ "dataModel": "BF_MultiFrame"
+}

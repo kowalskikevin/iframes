@@ -1,0 +1,19 @@
+Product;Category;Description_EN;Description_FR;UnitWeight_kg
+SKIN1;SKIN;Day cream;Crème de jour;0,13
+SKIN2;SKIN;Serum;Sérum;0,11
+SKIN3;SKIN;Cleanser;Nettoyant;0,11
+HAIR1;HAIR;Shampoo;Shampooing;0,34
+HAIR2;HAIR;Conditioner;Après-shampooing;0,34
+HAIR3;HAIR;Hair mask;Masque capillaire;0,41
+BODY1;BODY;Shower gel;Gel douche;0,25
+BODY2;BODY;Body lotion;Lait corporel;0,26
+BODY3;BODY;Deodorant;Déodorant;0,3
+MAKEUP1;MAKEUP;Foundation;Fond de teint;0,06
+MAKEUP2;MAKEUP;Mascara;Mascara;0,07
+MAKEUP3;MAKEUP;Lipstick;Rouge à lèvres;0,05
+FRAG1;FRAG;Eau de parfum;Eau de parfum;0,28
+FRAG2;FRAG;Eau de toilette;Eau de toilette;0,27
+FRAG3;FRAG;Body mist;Brume parfumée;0,3
+HOME1;HOME;Detergent;Lessive;1,09
+HOME2;HOME;Surface cleaner;Nettoyant multi-surfaces;1,22
+HOME3;HOME;Scented candle;Bougie parfumée;0,89

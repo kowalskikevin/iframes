@@ -1,0 +1,9 @@
+LegalEntity;Country;Currency;Description_EN;Description_FR
+LE_FR;FR;EUR;Board International France;Board International France
+LE_BE;BE;EUR;Board International Belgium;Board International Belgique
+LE_NL;NL;EUR;Board International Netherlands;Board International Pays-Bas
+LE_GB;GB;GBP;Board International United Kingdom;Board International Royaume-Uni
+LE_DE;DE;EUR;Board International Germany;Board International Allemagne
+LE_PL;PL;PLN;Board International Poland;Board International Pologne
+LE_ES;ES;EUR;Board International Spain;Board International Espagne
+LE_IT;IT;EUR;Board International Italy;Board International Italie

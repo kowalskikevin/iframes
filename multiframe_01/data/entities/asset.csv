@@ -1,0 +1,327 @@
+Asset;Zone;AssetType;Category;Description_EN;Description_FR;X_m;Y_m;Z_m;Width_m;Depth_m;Height_m;Capacity;CapacityUnit
+S01-DOOR;S01-Z1;DOOR;;Main entrance;Entrée principale;26;1;0;8;2;3;0;
+S01-SH01;S01-Z2;SHELF;SKIN;Skin care shelf 1;Gondole soin du visage 1;4;9;0;6;2;2;600;units
+S01-SH02;S01-Z2;SHELF;SKIN;Skin care shelf 2;Gondole soin du visage 2;13,2;9;0;6;2;2;600;units
+S01-SH03;S01-Z2;SHELF;HAIR;Hair care shelf 1;Gondole capillaire 1;22,4;9;0;6;2;2;600;units
+S01-SH04;S01-Z2;SHELF;HAIR;Hair care shelf 2;Gondole capillaire 2;31,6;9;0;6;2;2;600;units
+S01-SH05;S01-Z2;SHELF;BODY;Body care shelf 1;Gondole soin du corps 1;40,8;9;0;6;2;2;600;units
+S01-SH06;S01-Z2;SHELF;BODY;Body care shelf 2;Gondole soin du corps 2;50;9;0;6;2;2;600;units
+S01-SH07;S01-Z2;SHELF;MAKEUP;Make-up shelf 1;Gondole maquillage 1;4;21;0;6;2;2;600;units
+S01-SH08;S01-Z2;SHELF;MAKEUP;Make-up shelf 2;Gondole maquillage 2;13,2;21;0;6;2;2;600;units
+S01-SH09;S01-Z2;SHELF;FRAG;Fragrance shelf 1;Gondole parfum 1;22,4;21;0;6;2;2;600;units
+S01-SH10;S01-Z2;SHELF;FRAG;Fragrance shelf 2;Gondole parfum 2;31,6;21;0;6;2;2;600;units
+S01-SH11;S01-Z2;SHELF;HOME;Home care shelf 1;Gondole entretien maison 1;40,8;21;0;6;2;2;600;units
+S01-SH12;S01-Z2;SHELF;HOME;Home care shelf 2;Gondole entretien maison 2;50;21;0;6;2;2;600;units
+S01-CHK;S01-Z3;CHECKOUT;;Checkout counters;Ligne de caisses;4;34;0;22;3;1,2;8;counters
+S01-BR1;S01-Z4;STOCKRACK;;Back-room rack;Rack de réserve;33;34;0;24;3;3;3000;units
+S02-DOOR;S02-Z1;DOOR;;Main entrance;Entrée principale;26;1;0;8;2;3;0;
+S02-SH01;S02-Z2;SHELF;SKIN;Skin care shelf 1;Gondole soin du visage 1;4;9;0;6;2;2;600;units
+S02-SH02;S02-Z2;SHELF;SKIN;Skin care shelf 2;Gondole soin du visage 2;13,2;9;0;6;2;2;600;units
+S02-SH03;S02-Z2;SHELF;HAIR;Hair care shelf 1;Gondole capillaire 1;22,4;9;0;6;2;2;600;units
+S02-SH04;S02-Z2;SHELF;HAIR;Hair care shelf 2;Gondole capillaire 2;31,6;9;0;6;2;2;600;units
+S02-SH05;S02-Z2;SHELF;BODY;Body care shelf 1;Gondole soin du corps 1;40,8;9;0;6;2;2;600;units
+S02-SH06;S02-Z2;SHELF;BODY;Body care shelf 2;Gondole soin du corps 2;50;9;0;6;2;2;600;units
+S02-SH07;S02-Z2;SHELF;MAKEUP;Make-up shelf 1;Gondole maquillage 1;4;21;0;6;2;2;600;units
+S02-SH08;S02-Z2;SHELF;MAKEUP;Make-up shelf 2;Gondole maquillage 2;13,2;21;0;6;2;2;600;units
+S02-SH09;S02-Z2;SHELF;FRAG;Fragrance shelf 1;Gondole parfum 1;22,4;21;0;6;2;2;600;units
+S02-SH10;S02-Z2;SHELF;FRAG;Fragrance shelf 2;Gondole parfum 2;31,6;21;0;6;2;2;600;units
+S02-SH11;S02-Z2;SHELF;HOME;Home care shelf 1;Gondole entretien maison 1;40,8;21;0;6;2;2;600;units
+S02-SH12;S02-Z2;SHELF;HOME;Home care shelf 2;Gondole entretien maison 2;50;21;0;6;2;2;600;units
+S02-CHK;S02-Z3;CHECKOUT;;Checkout counters;Ligne de caisses;4;34;0;22;3;1,2;8;counters
+S02-BR1;S02-Z4;STOCKRACK;;Back-room rack;Rack de réserve;33;34;0;24;3;3;3000;units
+S03-DOOR;S03-Z1;DOOR;;Main entrance;Entrée principale;26;1;0;8;2;3;0;
+S03-SH01;S03-Z2;SHELF;SKIN;Skin care shelf 1;Gondole soin du visage 1;4;9;0;6;2;2;600;units
+S03-SH02;S03-Z2;SHELF;SKIN;Skin care shelf 2;Gondole soin du visage 2;13,2;9;0;6;2;2;600;units
+S03-SH03;S03-Z2;SHELF;HAIR;Hair care shelf 1;Gondole capillaire 1;22,4;9;0;6;2;2;600;units
+S03-SH04;S03-Z2;SHELF;HAIR;Hair care shelf 2;Gondole capillaire 2;31,6;9;0;6;2;2;600;units
+S03-SH05;S03-Z2;SHELF;BODY;Body care shelf 1;Gondole soin du corps 1;40,8;9;0;6;2;2;600;units
+S03-SH06;S03-Z2;SHELF;BODY;Body care shelf 2;Gondole soin du corps 2;50;9;0;6;2;2;600;units
+S03-SH07;S03-Z2;SHELF;MAKEUP;Make-up shelf 1;Gondole maquillage 1;4;21;0;6;2;2;600;units
+S03-SH08;S03-Z2;SHELF;MAKEUP;Make-up shelf 2;Gondole maquillage 2;13,2;21;0;6;2;2;600;units
+S03-SH09;S03-Z2;SHELF;FRAG;Fragrance shelf 1;Gondole parfum 1;22,4;21;0;6;2;2;600;units
+S03-SH10;S03-Z2;SHELF;FRAG;Fragrance shelf 2;Gondole parfum 2;31,6;21;0;6;2;2;600;units
+S03-SH11;S03-Z2;SHELF;HOME;Home care shelf 1;Gondole entretien maison 1;40,8;21;0;6;2;2;600;units
+S03-SH12;S03-Z2;SHELF;HOME;Home care shelf 2;Gondole entretien maison 2;50;21;0;6;2;2;600;units
+S03-CHK;S03-Z3;CHECKOUT;;Checkout counters;Ligne de caisses;4;34;0;22;3;1,2;8;counters
+S03-BR1;S03-Z4;STOCKRACK;;Back-room rack;Rack de réserve;33;34;0;24;3;3;3000;units
+S04-DOOR;S04-Z1;DOOR;;Main entrance;Entrée principale;26;1;0;8;2;3;0;
+S04-SH01;S04-Z2;SHELF;SKIN;Skin care shelf 1;Gondole soin du visage 1;4;9;0;6;2;2;600;units
+S04-SH02;S04-Z2;SHELF;SKIN;Skin care shelf 2;Gondole soin du visage 2;13,2;9;0;6;2;2;600;units
+S04-SH03;S04-Z2;SHELF;HAIR;Hair care shelf 1;Gondole capillaire 1;22,4;9;0;6;2;2;600;units
+S04-SH04;S04-Z2;SHELF;HAIR;Hair care shelf 2;Gondole capillaire 2;31,6;9;0;6;2;2;600;units
+S04-SH05;S04-Z2;SHELF;BODY;Body care shelf 1;Gondole soin du corps 1;40,8;9;0;6;2;2;600;units
+S04-SH06;S04-Z2;SHELF;BODY;Body care shelf 2;Gondole soin du corps 2;50;9;0;6;2;2;600;units
+S04-SH07;S04-Z2;SHELF;MAKEUP;Make-up shelf 1;Gondole maquillage 1;4;21;0;6;2;2;600;units
+S04-SH08;S04-Z2;SHELF;MAKEUP;Make-up shelf 2;Gondole maquillage 2;13,2;21;0;6;2;2;600;units
+S04-SH09;S04-Z2;SHELF;FRAG;Fragrance shelf 1;Gondole parfum 1;22,4;21;0;6;2;2;600;units
+S04-SH10;S04-Z2;SHELF;FRAG;Fragrance shelf 2;Gondole parfum 2;31,6;21;0;6;2;2;600;units
+S04-SH11;S04-Z2;SHELF;HOME;Home care shelf 1;Gondole entretien maison 1;40,8;21;0;6;2;2;600;units
+S04-SH12;S04-Z2;SHELF;HOME;Home care shelf 2;Gondole entretien maison 2;50;21;0;6;2;2;600;units
+S04-CHK;S04-Z3;CHECKOUT;;Checkout counters;Ligne de caisses;4;34;0;22;3;1,2;8;counters
+S04-BR1;S04-Z4;STOCKRACK;;Back-room rack;Rack de réserve;33;34;0;24;3;3;3000;units
+S05-DOOR;S05-Z1;DOOR;;Main entrance;Entrée principale;26;1;0;8;2;3;0;
+S05-SH01;S05-Z2;SHELF;SKIN;Skin care shelf 1;Gondole soin du visage 1;4;9;0;6;2;2;600;units
+S05-SH02;S05-Z2;SHELF;SKIN;Skin care shelf 2;Gondole soin du visage 2;13,2;9;0;6;2;2;600;units
+S05-SH03;S05-Z2;SHELF;HAIR;Hair care shelf 1;Gondole capillaire 1;22,4;9;0;6;2;2;600;units
+S05-SH04;S05-Z2;SHELF;HAIR;Hair care shelf 2;Gondole capillaire 2;31,6;9;0;6;2;2;600;units
+S05-SH05;S05-Z2;SHELF;BODY;Body care shelf 1;Gondole soin du corps 1;40,8;9;0;6;2;2;600;units
+S05-SH06;S05-Z2;SHELF;BODY;Body care shelf 2;Gondole soin du corps 2;50;9;0;6;2;2;600;units
+S05-SH07;S05-Z2;SHELF;MAKEUP;Make-up shelf 1;Gondole maquillage 1;4;21;0;6;2;2;600;units
+S05-SH08;S05-Z2;SHELF;MAKEUP;Make-up shelf 2;Gondole maquillage 2;13,2;21;0;6;2;2;600;units
+S05-SH09;S05-Z2;SHELF;FRAG;Fragrance shelf 1;Gondole parfum 1;22,4;21;0;6;2;2;600;units
+S05-SH10;S05-Z2;SHELF;FRAG;Fragrance shelf 2;Gondole parfum 2;31,6;21;0;6;2;2;600;units
+S05-SH11;S05-Z2;SHELF;HOME;Home care shelf 1;Gondole entretien maison 1;40,8;21;0;6;2;2;600;units
+S05-SH12;S05-Z2;SHELF;HOME;Home care shelf 2;Gondole entretien maison 2;50;21;0;6;2;2;600;units
+S05-CHK;S05-Z3;CHECKOUT;;Checkout counters;Ligne de caisses;4;34;0;22;3;1,2;8;counters
+S05-BR1;S05-Z4;STOCKRACK;;Back-room rack;Rack de réserve;33;34;0;24;3;3;3000;units
+S06-DOOR;S06-Z1;DOOR;;Main entrance;Entrée principale;26;1;0;8;2;3;0;
+S06-SH01;S06-Z2;SHELF;SKIN;Skin care shelf 1;Gondole soin du visage 1;4;9;0;6;2;2;600;units
+S06-SH02;S06-Z2;SHELF;SKIN;Skin care shelf 2;Gondole soin du visage 2;13,2;9;0;6;2;2;600;units
+S06-SH03;S06-Z2;SHELF;HAIR;Hair care shelf 1;Gondole capillaire 1;22,4;9;0;6;2;2;600;units
+S06-SH04;S06-Z2;SHELF;HAIR;Hair care shelf 2;Gondole capillaire 2;31,6;9;0;6;2;2;600;units
+S06-SH05;S06-Z2;SHELF;BODY;Body care shelf 1;Gondole soin du corps 1;40,8;9;0;6;2;2;600;units
+S06-SH06;S06-Z2;SHELF;BODY;Body care shelf 2;Gondole soin du corps 2;50;9;0;6;2;2;600;units
+S06-SH07;S06-Z2;SHELF;MAKEUP;Make-up shelf 1;Gondole maquillage 1;4;21;0;6;2;2;600;units
+S06-SH08;S06-Z2;SHELF;MAKEUP;Make-up shelf 2;Gondole maquillage 2;13,2;21;0;6;2;2;600;units
+S06-SH09;S06-Z2;SHELF;FRAG;Fragrance shelf 1;Gondole parfum 1;22,4;21;0;6;2;2;600;units
+S06-SH10;S06-Z2;SHELF;FRAG;Fragrance shelf 2;Gondole parfum 2;31,6;21;0;6;2;2;600;units
+S06-SH11;S06-Z2;SHELF;HOME;Home care shelf 1;Gondole entretien maison 1;40,8;21;0;6;2;2;600;units
+S06-SH12;S06-Z2;SHELF;HOME;Home care shelf 2;Gondole entretien maison 2;50;21;0;6;2;2;600;units
+S06-CHK;S06-Z3;CHECKOUT;;Checkout counters;Ligne de caisses;4;34;0;22;3;1,2;8;counters
+S06-BR1;S06-Z4;STOCKRACK;;Back-room rack;Rack de réserve;33;34;0;24;3;3;3000;units
+S07-DOOR;S07-Z1;DOOR;;Main entrance;Entrée principale;26;1;0;8;2;3;0;
+S07-SH01;S07-Z2;SHELF;SKIN;Skin care shelf 1;Gondole soin du visage 1;4;9;0;6;2;2;600;units
+S07-SH02;S07-Z2;SHELF;SKIN;Skin care shelf 2;Gondole soin du visage 2;13,2;9;0;6;2;2;600;units
+S07-SH03;S07-Z2;SHELF;HAIR;Hair care shelf 1;Gondole capillaire 1;22,4;9;0;6;2;2;600;units
+S07-SH04;S07-Z2;SHELF;HAIR;Hair care shelf 2;Gondole capillaire 2;31,6;9;0;6;2;2;600;units
+S07-SH05;S07-Z2;SHELF;BODY;Body care shelf 1;Gondole soin du corps 1;40,8;9;0;6;2;2;600;units
+S07-SH06;S07-Z2;SHELF;BODY;Body care shelf 2;Gondole soin du corps 2;50;9;0;6;2;2;600;units
+S07-SH07;S07-Z2;SHELF;MAKEUP;Make-up shelf 1;Gondole maquillage 1;4;21;0;6;2;2;600;units
+S07-SH08;S07-Z2;SHELF;MAKEUP;Make-up shelf 2;Gondole maquillage 2;13,2;21;0;6;2;2;600;units
+S07-SH09;S07-Z2;SHELF;FRAG;Fragrance shelf 1;Gondole parfum 1;22,4;21;0;6;2;2;600;units
+S07-SH10;S07-Z2;SHELF;FRAG;Fragrance shelf 2;Gondole parfum 2;31,6;21;0;6;2;2;600;units
+S07-SH11;S07-Z2;SHELF;HOME;Home care shelf 1;Gondole entretien maison 1;40,8;21;0;6;2;2;600;units
+S07-SH12;S07-Z2;SHELF;HOME;Home care shelf 2;Gondole entretien maison 2;50;21;0;6;2;2;600;units
+S07-CHK;S07-Z3;CHECKOUT;;Checkout counters;Ligne de caisses;4;34;0;22;3;1,2;8;counters
+S07-BR1;S07-Z4;STOCKRACK;;Back-room rack;Rack de réserve;33;34;0;24;3;3;3000;units
+S08-DOOR;S08-Z1;DOOR;;Main entrance;Entrée principale;26;1;0;8;2;3;0;
+S08-SH01;S08-Z2;SHELF;SKIN;Skin care shelf 1;Gondole soin du visage 1;4;9;0;6;2;2;600;units
+S08-SH02;S08-Z2;SHELF;SKIN;Skin care shelf 2;Gondole soin du visage 2;13,2;9;0;6;2;2;600;units
+S08-SH03;S08-Z2;SHELF;HAIR;Hair care shelf 1;Gondole capillaire 1;22,4;9;0;6;2;2;600;units
+S08-SH04;S08-Z2;SHELF;HAIR;Hair care shelf 2;Gondole capillaire 2;31,6;9;0;6;2;2;600;units
+S08-SH05;S08-Z2;SHELF;BODY;Body care shelf 1;Gondole soin du corps 1;40,8;9;0;6;2;2;600;units
+S08-SH06;S08-Z2;SHELF;BODY;Body care shelf 2;Gondole soin du corps 2;50;9;0;6;2;2;600;units
+S08-SH07;S08-Z2;SHELF;MAKEUP;Make-up shelf 1;Gondole maquillage 1;4;21;0;6;2;2;600;units
+S08-SH08;S08-Z2;SHELF;MAKEUP;Make-up shelf 2;Gondole maquillage 2;13,2;21;0;6;2;2;600;units
+S08-SH09;S08-Z2;SHELF;FRAG;Fragrance shelf 1;Gondole parfum 1;22,4;21;0;6;2;2;600;units
+S08-SH10;S08-Z2;SHELF;FRAG;Fragrance shelf 2;Gondole parfum 2;31,6;21;0;6;2;2;600;units
+S08-SH11;S08-Z2;SHELF;HOME;Home care shelf 1;Gondole entretien maison 1;40,8;21;0;6;2;2;600;units
+S08-SH12;S08-Z2;SHELF;HOME;Home care shelf 2;Gondole entretien maison 2;50;21;0;6;2;2;600;units
+S08-CHK;S08-Z3;CHECKOUT;;Checkout counters;Ligne de caisses;4;34;0;22;3;1,2;8;counters
+S08-BR1;S08-Z4;STOCKRACK;;Back-room rack;Rack de réserve;33;34;0;24;3;3;3000;units
+S09-DOOR;S09-Z1;DOOR;;Main entrance;Entrée principale;26;1;0;8;2;3;0;
+S09-SH01;S09-Z2;SHELF;SKIN;Skin care shelf 1;Gondole soin du visage 1;4;9;0;6;2;2;600;units
+S09-SH02;S09-Z2;SHELF;SKIN;Skin care shelf 2;Gondole soin du visage 2;13,2;9;0;6;2;2;600;units
+S09-SH03;S09-Z2;SHELF;HAIR;Hair care shelf 1;Gondole capillaire 1;22,4;9;0;6;2;2;600;units
+S09-SH04;S09-Z2;SHELF;HAIR;Hair care shelf 2;Gondole capillaire 2;31,6;9;0;6;2;2;600;units
+S09-SH05;S09-Z2;SHELF;BODY;Body care shelf 1;Gondole soin du corps 1;40,8;9;0;6;2;2;600;units
+S09-SH06;S09-Z2;SHELF;BODY;Body care shelf 2;Gondole soin du corps 2;50;9;0;6;2;2;600;units
+S09-SH07;S09-Z2;SHELF;MAKEUP;Make-up shelf 1;Gondole maquillage 1;4;21;0;6;2;2;600;units
+S09-SH08;S09-Z2;SHELF;MAKEUP;Make-up shelf 2;Gondole maquillage 2;13,2;21;0;6;2;2;600;units
+S09-SH09;S09-Z2;SHELF;FRAG;Fragrance shelf 1;Gondole parfum 1;22,4;21;0;6;2;2;600;units
+S09-SH10;S09-Z2;SHELF;FRAG;Fragrance shelf 2;Gondole parfum 2;31,6;21;0;6;2;2;600;units
+S09-SH11;S09-Z2;SHELF;HOME;Home care shelf 1;Gondole entretien maison 1;40,8;21;0;6;2;2;600;units
+S09-SH12;S09-Z2;SHELF;HOME;Home care shelf 2;Gondole entretien maison 2;50;21;0;6;2;2;600;units
+S09-CHK;S09-Z3;CHECKOUT;;Checkout counters;Ligne de caisses;4;34;0;22;3;1,2;8;counters
+S09-BR1;S09-Z4;STOCKRACK;;Back-room rack;Rack de réserve;33;34;0;24;3;3;3000;units
+S10-DOOR;S10-Z1;DOOR;;Main entrance;Entrée principale;26;1;0;8;2;3;0;
+S10-SH01;S10-Z2;SHELF;SKIN;Skin care shelf 1;Gondole soin du visage 1;4;9;0;6;2;2;600;units
+S10-SH02;S10-Z2;SHELF;SKIN;Skin care shelf 2;Gondole soin du visage 2;13,2;9;0;6;2;2;600;units
+S10-SH03;S10-Z2;SHELF;HAIR;Hair care shelf 1;Gondole capillaire 1;22,4;9;0;6;2;2;600;units
+S10-SH04;S10-Z2;SHELF;HAIR;Hair care shelf 2;Gondole capillaire 2;31,6;9;0;6;2;2;600;units
+S10-SH05;S10-Z2;SHELF;BODY;Body care shelf 1;Gondole soin du corps 1;40,8;9;0;6;2;2;600;units
+S10-SH06;S10-Z2;SHELF;BODY;Body care shelf 2;Gondole soin du corps 2;50;9;0;6;2;2;600;units
+S10-SH07;S10-Z2;SHELF;MAKEUP;Make-up shelf 1;Gondole maquillage 1;4;21;0;6;2;2;600;units
+S10-SH08;S10-Z2;SHELF;MAKEUP;Make-up shelf 2;Gondole maquillage 2;13,2;21;0;6;2;2;600;units
+S10-SH09;S10-Z2;SHELF;FRAG;Fragrance shelf 1;Gondole parfum 1;22,4;21;0;6;2;2;600;units
+S10-SH10;S10-Z2;SHELF;FRAG;Fragrance shelf 2;Gondole parfum 2;31,6;21;0;6;2;2;600;units
+S10-SH11;S10-Z2;SHELF;HOME;Home care shelf 1;Gondole entretien maison 1;40,8;21;0;6;2;2;600;units
+S10-SH12;S10-Z2;SHELF;HOME;Home care shelf 2;Gondole entretien maison 2;50;21;0;6;2;2;600;units
+S10-CHK;S10-Z3;CHECKOUT;;Checkout counters;Ligne de caisses;4;34;0;22;3;1,2;8;counters
+S10-BR1;S10-Z4;STOCKRACK;;Back-room rack;Rack de réserve;33;34;0;24;3;3;3000;units
+S11-DOOR;S11-Z1;DOOR;;Main entrance;Entrée principale;26;1;0;8;2;3;0;
+S11-SH01;S11-Z2;SHELF;SKIN;Skin care shelf 1;Gondole soin du visage 1;4;9;0;6;2;2;600;units
+S11-SH02;S11-Z2;SHELF;SKIN;Skin care shelf 2;Gondole soin du visage 2;13,2;9;0;6;2;2;600;units
+S11-SH03;S11-Z2;SHELF;HAIR;Hair care shelf 1;Gondole capillaire 1;22,4;9;0;6;2;2;600;units
+S11-SH04;S11-Z2;SHELF;HAIR;Hair care shelf 2;Gondole capillaire 2;31,6;9;0;6;2;2;600;units
+S11-SH05;S11-Z2;SHELF;BODY;Body care shelf 1;Gondole soin du corps 1;40,8;9;0;6;2;2;600;units
+S11-SH06;S11-Z2;SHELF;BODY;Body care shelf 2;Gondole soin du corps 2;50;9;0;6;2;2;600;units
+S11-SH07;S11-Z2;SHELF;MAKEUP;Make-up shelf 1;Gondole maquillage 1;4;21;0;6;2;2;600;units
+S11-SH08;S11-Z2;SHELF;MAKEUP;Make-up shelf 2;Gondole maquillage 2;13,2;21;0;6;2;2;600;units
+S11-SH09;S11-Z2;SHELF;FRAG;Fragrance shelf 1;Gondole parfum 1;22,4;21;0;6;2;2;600;units
+S11-SH10;S11-Z2;SHELF;FRAG;Fragrance shelf 2;Gondole parfum 2;31,6;21;0;6;2;2;600;units
+S11-SH11;S11-Z2;SHELF;HOME;Home care shelf 1;Gondole entretien maison 1;40,8;21;0;6;2;2;600;units
+S11-SH12;S11-Z2;SHELF;HOME;Home care shelf 2;Gondole entretien maison 2;50;21;0;6;2;2;600;units
+S11-CHK;S11-Z3;CHECKOUT;;Checkout counters;Ligne de caisses;4;34;0;22;3;1,2;8;counters
+S11-BR1;S11-Z4;STOCKRACK;;Back-room rack;Rack de réserve;33;34;0;24;3;3;3000;units
+S12-DOOR;S12-Z1;DOOR;;Main entrance;Entrée principale;26;1;0;8;2;3;0;
+S12-SH01;S12-Z2;SHELF;SKIN;Skin care shelf 1;Gondole soin du visage 1;4;9;0;6;2;2;600;units
+S12-SH02;S12-Z2;SHELF;SKIN;Skin care shelf 2;Gondole soin du visage 2;13,2;9;0;6;2;2;600;units
+S12-SH03;S12-Z2;SHELF;HAIR;Hair care shelf 1;Gondole capillaire 1;22,4;9;0;6;2;2;600;units
+S12-SH04;S12-Z2;SHELF;HAIR;Hair care shelf 2;Gondole capillaire 2;31,6;9;0;6;2;2;600;units
+S12-SH05;S12-Z2;SHELF;BODY;Body care shelf 1;Gondole soin du corps 1;40,8;9;0;6;2;2;600;units
+S12-SH06;S12-Z2;SHELF;BODY;Body care shelf 2;Gondole soin du corps 2;50;9;0;6;2;2;600;units
+S12-SH07;S12-Z2;SHELF;MAKEUP;Make-up shelf 1;Gondole maquillage 1;4;21;0;6;2;2;600;units
+S12-SH08;S12-Z2;SHELF;MAKEUP;Make-up shelf 2;Gondole maquillage 2;13,2;21;0;6;2;2;600;units
+S12-SH09;S12-Z2;SHELF;FRAG;Fragrance shelf 1;Gondole parfum 1;22,4;21;0;6;2;2;600;units
+S12-SH10;S12-Z2;SHELF;FRAG;Fragrance shelf 2;Gondole parfum 2;31,6;21;0;6;2;2;600;units
+S12-SH11;S12-Z2;SHELF;HOME;Home care shelf 1;Gondole entretien maison 1;40,8;21;0;6;2;2;600;units
+S12-SH12;S12-Z2;SHELF;HOME;Home care shelf 2;Gondole entretien maison 2;50;21;0;6;2;2;600;units
+S12-CHK;S12-Z3;CHECKOUT;;Checkout counters;Ligne de caisses;4;34;0;22;3;1,2;8;counters
+S12-BR1;S12-Z4;STOCKRACK;;Back-room rack;Rack de réserve;33;34;0;24;3;3;3000;units
+S13-DOOR;S13-Z1;DOOR;;Main entrance;Entrée principale;26;1;0;8;2;3;0;
+S13-SH01;S13-Z2;SHELF;SKIN;Skin care shelf 1;Gondole soin du visage 1;4;9;0;6;2;2;600;units
+S13-SH02;S13-Z2;SHELF;SKIN;Skin care shelf 2;Gondole soin du visage 2;13,2;9;0;6;2;2;600;units
+S13-SH03;S13-Z2;SHELF;HAIR;Hair care shelf 1;Gondole capillaire 1;22,4;9;0;6;2;2;600;units
+S13-SH04;S13-Z2;SHELF;HAIR;Hair care shelf 2;Gondole capillaire 2;31,6;9;0;6;2;2;600;units
+S13-SH05;S13-Z2;SHELF;BODY;Body care shelf 1;Gondole soin du corps 1;40,8;9;0;6;2;2;600;units
+S13-SH06;S13-Z2;SHELF;BODY;Body care shelf 2;Gondole soin du corps 2;50;9;0;6;2;2;600;units
+S13-SH07;S13-Z2;SHELF;MAKEUP;Make-up shelf 1;Gondole maquillage 1;4;21;0;6;2;2;600;units
+S13-SH08;S13-Z2;SHELF;MAKEUP;Make-up shelf 2;Gondole maquillage 2;13,2;21;0;6;2;2;600;units
+S13-SH09;S13-Z2;SHELF;FRAG;Fragrance shelf 1;Gondole parfum 1;22,4;21;0;6;2;2;600;units
+S13-SH10;S13-Z2;SHELF;FRAG;Fragrance shelf 2;Gondole parfum 2;31,6;21;0;6;2;2;600;units
+S13-SH11;S13-Z2;SHELF;HOME;Home care shelf 1;Gondole entretien maison 1;40,8;21;0;6;2;2;600;units
+S13-SH12;S13-Z2;SHELF;HOME;Home care shelf 2;Gondole entretien maison 2;50;21;0;6;2;2;600;units
+S13-CHK;S13-Z3;CHECKOUT;;Checkout counters;Ligne de caisses;4;34;0;22;3;1,2;8;counters
+S13-BR1;S13-Z4;STOCKRACK;;Back-room rack;Rack de réserve;33;34;0;24;3;3;3000;units
+S14-DOOR;S14-Z1;DOOR;;Main entrance;Entrée principale;26;1;0;8;2;3;0;
+S14-SH01;S14-Z2;SHELF;SKIN;Skin care shelf 1;Gondole soin du visage 1;4;9;0;6;2;2;600;units
+S14-SH02;S14-Z2;SHELF;SKIN;Skin care shelf 2;Gondole soin du visage 2;13,2;9;0;6;2;2;600;units
+S14-SH03;S14-Z2;SHELF;HAIR;Hair care shelf 1;Gondole capillaire 1;22,4;9;0;6;2;2;600;units
+S14-SH04;S14-Z2;SHELF;HAIR;Hair care shelf 2;Gondole capillaire 2;31,6;9;0;6;2;2;600;units
+S14-SH05;S14-Z2;SHELF;BODY;Body care shelf 1;Gondole soin du corps 1;40,8;9;0;6;2;2;600;units
+S14-SH06;S14-Z2;SHELF;BODY;Body care shelf 2;Gondole soin du corps 2;50;9;0;6;2;2;600;units
+S14-SH07;S14-Z2;SHELF;MAKEUP;Make-up shelf 1;Gondole maquillage 1;4;21;0;6;2;2;600;units
+S14-SH08;S14-Z2;SHELF;MAKEUP;Make-up shelf 2;Gondole maquillage 2;13,2;21;0;6;2;2;600;units
+S14-SH09;S14-Z2;SHELF;FRAG;Fragrance shelf 1;Gondole parfum 1;22,4;21;0;6;2;2;600;units
+S14-SH10;S14-Z2;SHELF;FRAG;Fragrance shelf 2;Gondole parfum 2;31,6;21;0;6;2;2;600;units
+S14-SH11;S14-Z2;SHELF;HOME;Home care shelf 1;Gondole entretien maison 1;40,8;21;0;6;2;2;600;units
+S14-SH12;S14-Z2;SHELF;HOME;Home care shelf 2;Gondole entretien maison 2;50;21;0;6;2;2;600;units
+S14-CHK;S14-Z3;CHECKOUT;;Checkout counters;Ligne de caisses;4;34;0;22;3;1,2;8;counters
+S14-BR1;S14-Z4;STOCKRACK;;Back-room rack;Rack de réserve;33;34;0;24;3;3;3000;units
+P01-DK1;P01-Z1;DOCK;;Receiving dock;Quai de réception;40;2;0;20;8;4;40;pallets/day
+P01-L1;P01-Z2;LINE;SKIN;Skin care line 1;Ligne soin du visage 1;8;18;0;64;6;3,5;12000;units/month
+P01-L2;P01-Z2;LINE;SKIN;Skin care line 2;Ligne soin du visage 2;8;33,5;0;64;6;3,5;12000;units/month
+P01-L3;P01-Z2;LINE;MAKEUP;Make-up line 1;Ligne maquillage 1;8;49;0;64;6;3,5;12000;units/month
+P01-L4;P01-Z2;LINE;MAKEUP;Make-up line 2;Ligne maquillage 2;8;64,5;0;64;6;3,5;12000;units/month
+P01-RK1;P01-Z3;RACK;;Finished goods rack 1;Rack produits finis 1;84;18;0;32;4;8;400;pallets
+P01-RK2;P01-Z3;RACK;;Finished goods rack 2;Rack produits finis 2;84;34;0;32;4;8;400;pallets
+P01-DK2;P01-Z4;DOCK;;Shipping dock;Quai d'expédition;90;70;0;20;8;4;60;pallets/day
+P02-DK1;P02-Z1;DOCK;;Receiving dock;Quai de réception;40;2;0;20;8;4;40;pallets/day
+P02-L1;P02-Z2;LINE;HAIR;Hair care line 1;Ligne capillaire 1;8;18;0;64;6;3,5;12000;units/month
+P02-L2;P02-Z2;LINE;HAIR;Hair care line 2;Ligne capillaire 2;8;33,5;0;64;6;3,5;12000;units/month
+P02-L3;P02-Z2;LINE;BODY;Body care line 1;Ligne soin du corps 1;8;49;0;64;6;3,5;12000;units/month
+P02-L4;P02-Z2;LINE;BODY;Body care line 2;Ligne soin du corps 2;8;64,5;0;64;6;3,5;12000;units/month
+P02-RK1;P02-Z3;RACK;;Finished goods rack 1;Rack produits finis 1;84;18;0;32;4;8;400;pallets
+P02-RK2;P02-Z3;RACK;;Finished goods rack 2;Rack produits finis 2;84;34;0;32;4;8;400;pallets
+P02-DK2;P02-Z4;DOCK;;Shipping dock;Quai d'expédition;90;70;0;20;8;4;60;pallets/day
+P03-DK1;P03-Z1;DOCK;;Receiving dock;Quai de réception;40;2;0;20;8;4;40;pallets/day
+P03-L1;P03-Z2;LINE;FRAG;Fragrance line 1;Ligne parfum 1;8;18;0;64;6;3,5;12000;units/month
+P03-L2;P03-Z2;LINE;FRAG;Fragrance line 2;Ligne parfum 2;8;33,5;0;64;6;3,5;12000;units/month
+P03-L3;P03-Z2;LINE;SKIN;Skin care line 1;Ligne soin du visage 1;8;49;0;64;6;3,5;12000;units/month
+P03-L4;P03-Z2;LINE;SKIN;Skin care line 2;Ligne soin du visage 2;8;64,5;0;64;6;3,5;12000;units/month
+P03-RK1;P03-Z3;RACK;;Finished goods rack 1;Rack produits finis 1;84;18;0;32;4;8;400;pallets
+P03-RK2;P03-Z3;RACK;;Finished goods rack 2;Rack produits finis 2;84;34;0;32;4;8;400;pallets
+P03-DK2;P03-Z4;DOCK;;Shipping dock;Quai d'expédition;90;70;0;20;8;4;60;pallets/day
+P04-DK1;P04-Z1;DOCK;;Receiving dock;Quai de réception;40;2;0;20;8;4;40;pallets/day
+P04-L1;P04-Z2;LINE;HOME;Home care line 1;Ligne entretien maison 1;8;18;0;64;6;3,5;12000;units/month
+P04-L2;P04-Z2;LINE;HOME;Home care line 2;Ligne entretien maison 2;8;33,5;0;64;6;3,5;12000;units/month
+P04-L3;P04-Z2;LINE;BODY;Body care line 1;Ligne soin du corps 1;8;49;0;64;6;3,5;12000;units/month
+P04-L4;P04-Z2;LINE;BODY;Body care line 2;Ligne soin du corps 2;8;64,5;0;64;6;3,5;12000;units/month
+P04-RK1;P04-Z3;RACK;;Finished goods rack 1;Rack produits finis 1;84;18;0;32;4;8;400;pallets
+P04-RK2;P04-Z3;RACK;;Finished goods rack 2;Rack produits finis 2;84;34;0;32;4;8;400;pallets
+P04-DK2;P04-Z4;DOCK;;Shipping dock;Quai d'expédition;90;70;0;20;8;4;60;pallets/day
+W01-DI1;W01-Z1;DOCK;;Inbound dock 1;Quai de réception 1;20;2;0;30;9;5;120;pallets/day
+W01-DI2;W01-Z1;DOCK;;Inbound dock 2;Quai de réception 2;90;2;0;30;9;5;120;pallets/day
+W01-R1;W01-Z2;RACK;SKIN;Reserve rack 1;Rack de réserve 1;6;18;0;18;32;10;900;pallets
+W01-R2;W01-Z2;RACK;HAIR;Reserve rack 2;Rack de réserve 2;28,5;18;0;18;32;10;900;pallets
+W01-R3;W01-Z2;RACK;BODY;Reserve rack 3;Rack de réserve 3;51;18;0;18;32;10;900;pallets
+W01-R4;W01-Z2;RACK;MAKEUP;Reserve rack 4;Rack de réserve 4;73,5;18;0;18;32;10;900;pallets
+W01-R5;W01-Z2;RACK;FRAG;Reserve rack 5;Rack de réserve 5;96;18;0;18;32;10;900;pallets
+W01-R6;W01-Z2;RACK;HOME;Reserve rack 6;Rack de réserve 6;118,5;18;0;18;32;10;900;pallets
+W01-PK1;W01-Z3;RACK;BODY;Picking rack 1;Rack de préparation 1;8;58;0;26;14;5;300;pallets
+W01-PK2;W01-Z3;RACK;MAKEUP;Picking rack 2;Rack de préparation 2;41;58;0;26;14;5;300;pallets
+W01-PK3;W01-Z3;RACK;FRAG;Picking rack 3;Rack de préparation 3;74;58;0;26;14;5;300;pallets
+W01-PK4;W01-Z3;RACK;HOME;Picking rack 4;Rack de préparation 4;107;58;0;26;14;5;300;pallets
+W01-DO1;W01-Z4;DOCK;;Outbound dock 1;Quai d'expédition 1;20;79;0;30;9;5;150;pallets/day
+W01-DO2;W01-Z4;DOCK;;Outbound dock 2;Quai d'expédition 2;90;79;0;30;9;5;150;pallets/day
+W02-DI1;W02-Z1;DOCK;;Inbound dock 1;Quai de réception 1;20;2;0;30;9;5;120;pallets/day
+W02-DI2;W02-Z1;DOCK;;Inbound dock 2;Quai de réception 2;90;2;0;30;9;5;120;pallets/day
+W02-R1;W02-Z2;RACK;SKIN;Reserve rack 1;Rack de réserve 1;6;18;0;18;32;10;900;pallets
+W02-R2;W02-Z2;RACK;HAIR;Reserve rack 2;Rack de réserve 2;28,5;18;0;18;32;10;900;pallets
+W02-R3;W02-Z2;RACK;BODY;Reserve rack 3;Rack de réserve 3;51;18;0;18;32;10;900;pallets
+W02-R4;W02-Z2;RACK;MAKEUP;Reserve rack 4;Rack de réserve 4;73,5;18;0;18;32;10;900;pallets
+W02-R5;W02-Z2;RACK;FRAG;Reserve rack 5;Rack de réserve 5;96;18;0;18;32;10;900;pallets
+W02-R6;W02-Z2;RACK;HOME;Reserve rack 6;Rack de réserve 6;118,5;18;0;18;32;10;900;pallets
+W02-PK1;W02-Z3;RACK;BODY;Picking rack 1;Rack de préparation 1;8;58;0;26;14;5;300;pallets
+W02-PK2;W02-Z3;RACK;MAKEUP;Picking rack 2;Rack de préparation 2;41;58;0;26;14;5;300;pallets
+W02-PK3;W02-Z3;RACK;FRAG;Picking rack 3;Rack de préparation 3;74;58;0;26;14;5;300;pallets
+W02-PK4;W02-Z3;RACK;HOME;Picking rack 4;Rack de préparation 4;107;58;0;26;14;5;300;pallets
+W02-DO1;W02-Z4;DOCK;;Outbound dock 1;Quai d'expédition 1;20;79;0;30;9;5;150;pallets/day
+W02-DO2;W02-Z4;DOCK;;Outbound dock 2;Quai d'expédition 2;90;79;0;30;9;5;150;pallets/day
+W03-DI1;W03-Z1;DOCK;;Inbound dock 1;Quai de réception 1;20;2;0;30;9;5;120;pallets/day
+W03-DI2;W03-Z1;DOCK;;Inbound dock 2;Quai de réception 2;90;2;0;30;9;5;120;pallets/day
+W03-R1;W03-Z2;RACK;SKIN;Reserve rack 1;Rack de réserve 1;6;18;0;18;32;10;900;pallets
+W03-R2;W03-Z2;RACK;HAIR;Reserve rack 2;Rack de réserve 2;28,5;18;0;18;32;10;900;pallets
+W03-R3;W03-Z2;RACK;BODY;Reserve rack 3;Rack de réserve 3;51;18;0;18;32;10;900;pallets
+W03-R4;W03-Z2;RACK;MAKEUP;Reserve rack 4;Rack de réserve 4;73,5;18;0;18;32;10;900;pallets
+W03-R5;W03-Z2;RACK;FRAG;Reserve rack 5;Rack de réserve 5;96;18;0;18;32;10;900;pallets
+W03-R6;W03-Z2;RACK;HOME;Reserve rack 6;Rack de réserve 6;118,5;18;0;18;32;10;900;pallets
+W03-PK1;W03-Z3;RACK;BODY;Picking rack 1;Rack de préparation 1;8;58;0;26;14;5;300;pallets
+W03-PK2;W03-Z3;RACK;MAKEUP;Picking rack 2;Rack de préparation 2;41;58;0;26;14;5;300;pallets
+W03-PK3;W03-Z3;RACK;FRAG;Picking rack 3;Rack de préparation 3;74;58;0;26;14;5;300;pallets
+W03-PK4;W03-Z3;RACK;HOME;Picking rack 4;Rack de préparation 4;107;58;0;26;14;5;300;pallets
+W03-DO1;W03-Z4;DOCK;;Outbound dock 1;Quai d'expédition 1;20;79;0;30;9;5;150;pallets/day
+W03-DO2;W03-Z4;DOCK;;Outbound dock 2;Quai d'expédition 2;90;79;0;30;9;5;150;pallets/day
+W04-DI1;W04-Z1;DOCK;;Inbound dock 1;Quai de réception 1;20;2;0;30;9;5;120;pallets/day
+W04-DI2;W04-Z1;DOCK;;Inbound dock 2;Quai de réception 2;90;2;0;30;9;5;120;pallets/day
+W04-R1;W04-Z2;RACK;SKIN;Reserve rack 1;Rack de réserve 1;6;18;0;18;32;10;900;pallets
+W04-R2;W04-Z2;RACK;HAIR;Reserve rack 2;Rack de réserve 2;28,5;18;0;18;32;10;900;pallets
+W04-R3;W04-Z2;RACK;BODY;Reserve rack 3;Rack de réserve 3;51;18;0;18;32;10;900;pallets
+W04-R4;W04-Z2;RACK;MAKEUP;Reserve rack 4;Rack de réserve 4;73,5;18;0;18;32;10;900;pallets
+W04-R5;W04-Z2;RACK;FRAG;Reserve rack 5;Rack de réserve 5;96;18;0;18;32;10;900;pallets
+W04-R6;W04-Z2;RACK;HOME;Reserve rack 6;Rack de réserve 6;118,5;18;0;18;32;10;900;pallets
+W04-PK1;W04-Z3;RACK;BODY;Picking rack 1;Rack de préparation 1;8;58;0;26;14;5;300;pallets
+W04-PK2;W04-Z3;RACK;MAKEUP;Picking rack 2;Rack de préparation 2;41;58;0;26;14;5;300;pallets
+W04-PK3;W04-Z3;RACK;FRAG;Picking rack 3;Rack de préparation 3;74;58;0;26;14;5;300;pallets
+W04-PK4;W04-Z3;RACK;HOME;Picking rack 4;Rack de préparation 4;107;58;0;26;14;5;300;pallets
+W04-DO1;W04-Z4;DOCK;;Outbound dock 1;Quai d'expédition 1;20;79;0;30;9;5;150;pallets/day
+W04-DO2;W04-Z4;DOCK;;Outbound dock 2;Quai d'expédition 2;90;79;0;30;9;5;150;pallets/day
+W05-DI1;W05-Z1;DOCK;;Inbound dock 1;Quai de réception 1;20;2;0;30;9;5;120;pallets/day
+W05-DI2;W05-Z1;DOCK;;Inbound dock 2;Quai de réception 2;90;2;0;30;9;5;120;pallets/day
+W05-R1;W05-Z2;RACK;SKIN;Reserve rack 1;Rack de réserve 1;6;18;0;18;32;10;900;pallets
+W05-R2;W05-Z2;RACK;HAIR;Reserve rack 2;Rack de réserve 2;28,5;18;0;18;32;10;900;pallets
+W05-R3;W05-Z2;RACK;BODY;Reserve rack 3;Rack de réserve 3;51;18;0;18;32;10;900;pallets
+W05-R4;W05-Z2;RACK;MAKEUP;Reserve rack 4;Rack de réserve 4;73,5;18;0;18;32;10;900;pallets
+W05-R5;W05-Z2;RACK;FRAG;Reserve rack 5;Rack de réserve 5;96;18;0;18;32;10;900;pallets
+W05-R6;W05-Z2;RACK;HOME;Reserve rack 6;Rack de réserve 6;118,5;18;0;18;32;10;900;pallets
+W05-PK1;W05-Z3;RACK;BODY;Picking rack 1;Rack de préparation 1;8;58;0;26;14;5;300;pallets
+W05-PK2;W05-Z3;RACK;MAKEUP;Picking rack 2;Rack de préparation 2;41;58;0;26;14;5;300;pallets
+W05-PK3;W05-Z3;RACK;FRAG;Picking rack 3;Rack de préparation 3;74;58;0;26;14;5;300;pallets
+W05-PK4;W05-Z3;RACK;HOME;Picking rack 4;Rack de préparation 4;107;58;0;26;14;5;300;pallets
+W05-DO1;W05-Z4;DOCK;;Outbound dock 1;Quai d'expédition 1;20;79;0;30;9;5;150;pallets/day
+W05-DO2;W05-Z4;DOCK;;Outbound dock 2;Quai d'expédition 2;90;79;0;30;9;5;150;pallets/day
+W06-DI1;W06-Z1;DOCK;;Inbound dock 1;Quai de réception 1;20;2;0;30;9;5;120;pallets/day
+W06-DI2;W06-Z1;DOCK;;Inbound dock 2;Quai de réception 2;90;2;0;30;9;5;120;pallets/day
+W06-R1;W06-Z2;RACK;SKIN;Reserve rack 1;Rack de réserve 1;6;18;0;18;32;10;900;pallets
+W06-R2;W06-Z2;RACK;HAIR;Reserve rack 2;Rack de réserve 2;28,5;18;0;18;32;10;900;pallets
+W06-R3;W06-Z2;RACK;BODY;Reserve rack 3;Rack de réserve 3;51;18;0;18;32;10;900;pallets
+W06-R4;W06-Z2;RACK;MAKEUP;Reserve rack 4;Rack de réserve 4;73,5;18;0;18;32;10;900;pallets
+W06-R5;W06-Z2;RACK;FRAG;Reserve rack 5;Rack de réserve 5;96;18;0;18;32;10;900;pallets
+W06-R6;W06-Z2;RACK;HOME;Reserve rack 6;Rack de réserve 6;118,5;18;0;18;32;10;900;pallets
+W06-PK1;W06-Z3;RACK;BODY;Picking rack 1;Rack de préparation 1;8;58;0;26;14;5;300;pallets
+W06-PK2;W06-Z3;RACK;MAKEUP;Picking rack 2;Rack de préparation 2;41;58;0;26;14;5;300;pallets
+W06-PK3;W06-Z3;RACK;FRAG;Picking rack 3;Rack de préparation 3;74;58;0;26;14;5;300;pallets
+W06-PK4;W06-Z3;RACK;HOME;Picking rack 4;Rack de préparation 4;107;58;0;26;14;5;300;pallets
+W06-DO1;W06-Z4;DOCK;;Outbound dock 1;Quai d'expédition 1;20;79;0;30;9;5;150;pallets/day
+W06-DO2;W06-Z4;DOCK;;Outbound dock 2;Quai d'expédition 2;90;79;0;30;9;5;150;pallets/day

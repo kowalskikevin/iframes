@@ -1,0 +1,25 @@
+Site;SiteType;City;LegalEntity;Description_EN;Description_FR;Surface_m2;Width_m;Depth_m
+S01;STORE;PAR;LE_FR;Paris Opéra;Paris Opéra;2400;60;40
+S02;STORE;PAR;LE_FR;Paris La Défense;Paris La Défense;2400;60;40
+S03;STORE;LYS;LE_FR;Lyon Part-Dieu;Lyon Part-Dieu;2400;60;40
+S04;STORE;LIL;LE_FR;Lille Euralille;Lille Euralille;2400;60;40
+S05;STORE;MRS;LE_FR;Marseille Vieux-Port;Marseille Vieux-Port;2400;60;40
+S06;STORE;BER;LE_DE;Berlin Mitte;Berlin Mitte;2400;60;40
+S07;STORE;HAM;LE_DE;Hamburg Jungfernstieg;Hamburg Jungfernstieg;2400;60;40
+S08;STORE;MUC;LE_DE;München Marienplatz;München Marienplatz;2400;60;40
+S09;STORE;MAD;LE_ES;Madrid Gran Vía;Madrid Gran Vía;2400;60;40
+S10;STORE;BCN;LE_ES;Barcelona Diagonal;Barcelona Diagonal;2400;60;40
+S11;STORE;MIL;LE_IT;Milano Duomo;Milano Duomo;2400;60;40
+S12;STORE;ROM;LE_IT;Roma Termini;Roma Termini;2400;60;40
+S13;STORE;BRU;LE_BE;Bruxelles Louise;Bruxelles Louise;2400;60;40
+S14;STORE;LON;LE_GB;London Oxford Street;London Oxford Street;2400;60;40
+P01;PLANT;LIL;LE_FR;Lille plant;Usine de Lille;9600;120;80
+P02;PLANT;POZ;LE_PL;Poznań plant;Usine de Poznań;9600;120;80
+P03;PLANT;BCN;LE_ES;Barcelona plant;Usine de Barcelona;9600;120;80
+P04;PLANT;MAN;LE_GB;Manchester plant;Usine de Manchester;9600;120;80
+W01;WAREHOUSE;PAR;LE_FR;Paris warehouse;Entrepôt de Paris;12600;140;90
+W02;WAREHOUSE;RTM;LE_NL;Rotterdam warehouse;Entrepôt de Rotterdam;12600;140;90
+W03;WAREHOUSE;HAM;LE_DE;Hamburg warehouse;Entrepôt de Hamburg;12600;140;90
+W04;WAREHOUSE;MAD;LE_ES;Madrid warehouse;Entrepôt de Madrid;12600;140;90
+W05;WAREHOUSE;MIL;LE_IT;Milan warehouse;Entrepôt de Milan;12600;140;90
+W06;WAREHOUSE;WAW;LE_PL;Warsaw warehouse;Entrepôt de Warsaw;12600;140;90

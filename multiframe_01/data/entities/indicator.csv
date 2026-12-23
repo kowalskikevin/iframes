@@ -1,0 +1,14 @@
+Indicator;Domain;Unit;Aggregation;Description_EN;Description_FR
+FILL_RATE;OPS;%;AVG;Shelf fill rate;Taux de remplissage des gondoles
+FOOTFALL;OPS;visitors;SUM;Footfall;Fréquentation
+TRANSACTIONS;OPS;tickets;SUM;Transactions;Tickets de caisse
+OUTPUT;OPS;units;SUM;Output;Production
+OEE;OPS;%;AVG;Overall equipment effectiveness;Taux de rendement synthétique (TRS)
+DOWNTIME_H;OPS;h;SUM;Downtime;Arrêts
+OCCUPANCY;OPS;%;AVG;Occupancy;Taux d'occupation
+THROUGHPUT;OPS;pallets;SUM;Throughput;Palettes traitées
+ENERGY_MWH;ESG;MWh;SUM;Energy consumption;Consommation d'énergie
+SCOPE1_T;ESG;tCO2e;SUM;Scope 1 emissions;Émissions scope 1
+SCOPE2_T;ESG;tCO2e;SUM;Scope 2 emissions;Émissions scope 2
+WATER_M3;ESG;m3;SUM;Water consumption;Consommation d'eau
+WASTE_T;ESG;t;SUM;Waste;Déchets

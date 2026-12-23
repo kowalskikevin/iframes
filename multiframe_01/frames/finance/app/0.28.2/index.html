@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self' data: blob:">
+<meta name="board-framy" content="frame=finance; version=0.28.2">
+<title>Board Framy · Finance · v0.28.2</title><style>:root{--b:#2a5bd7;--ink:#1d2433;--mut:#6b7488;--line:#e3e7ef;--bg:#f6f7fb;--pos:#1f8f57;--neg:#c8423b;font:13px/1.4 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink)}*{box-sizing:border-box}body{margin:0;background:var(--bg)}header{display:flex;align-items:center;gap:16px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.brand{display:flex;flex-direction:column;min-width:150px}.brand b{font-size:11px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.04em}.brand span{font-size:16px;font-weight:650}nav{display:flex;gap:4px;flex:1;flex-wrap:wrap}nav button{border:0;background:none;padding:7px 12px;border-radius:6px;font:inherit;font-weight:600;color:var(--mut);cursor:pointer}nav button:hover{background:#eef2fb}nav button.on{background:#e6edfc;color:var(--b)}.tools{display:flex;gap:6px}.tools button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 10px;font:inherit;cursor:pointer}.tools button.pri{background:var(--b);color:#fff;border-color:var(--b)}.tools button:disabled{opacity:.6}.bar{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--line);background:#fbfcfe}.ctl{display:flex;gap:10px;flex-wrap:wrap}.ctl label,label.inl{display:flex;flex-direction:column;font-size:11px;color:var(--mut);gap:2px}label.inl{flex-direction:row;align-items:center;gap:6px;font-size:12px}select{font:inherit;padding:4px 6px;border:1px solid var(--line);border-radius:5px;background:#fff;max-width:230px}.info{display:flex;gap:10px;align-items:center;color:var(--mut);font-size:11px;flex-wrap:wrap}.chip{background:#eef2fb;color:var(--b);padding:3px 8px;border-radius:10px;font-weight:600}main{padding:12px 14px}.loading,.err,.empty{padding:30px;text-align:center;color:var(--mut)}.err{color:var(--neg)}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:12px}.kpi{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}.kpi span{font-size:11px;color:var(--mut)}.kpi b{font-size:20px;font-weight:650}.kpi small{color:var(--mut);font-size:11px}em{font-style:normal;font-weight:600;font-size:12px}em.up{color:var(--pos)}em.down{color:var(--neg)}.panel{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:12px;min-width:0}.panel h3{margin:0 0 8px;font-size:13px}.ph{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}.ph h3{margin:0}.grid{display:grid;gap:12px}.g21{grid-template-columns:2fr 1fr}.g12{grid-template-columns:1fr 2fr}.g31{grid-template-columns:3fr 1fr}.g11{grid-template-columns:1fr 1fr}@media(max-width:1000px){.g21,.g12,.g31,.g11{grid-template-columns:1fr}}.tw{overflow:auto;max-height:560px}table{border-collapse:collapse;width:100%;font-size:12px}th,td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}thead th{position:sticky;top:0;background:#f3f5fa;cursor:pointer;font-weight:600;color:#3b4459}th.asc:after{content:" \25b2";font-size:9px}th.desc:after{content:" \25bc";font-size:9px}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}tfoot td{font-weight:650;background:#f8f9fc}tr.click{cursor:pointer}tr.click:hover td{background:#f1f5fe}td.pos{color:var(--pos)}td.neg{color:var(--neg)}tr.l1 td{font-weight:600}tr.sub td{font-weight:700;background:#f3f6fd}tr.l2 td{color:#3b4459}.pre{white-space:pre}td.empty{text-align:center;color:var(--mut)}table.kv th{color:var(--mut);font-weight:500;cursor:default;background:none;position:static}table.kv td{text-align:right}.bars{display:flex;flex-direction:column;gap:5px}.br{display:grid;grid-template-columns:140px 1fr 120px;gap:8px;align-items:center}.bl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bt{position:relative;height:14px;background:#f0f2f7;border-radius:3px}.bt i{position:absolute;left:0;top:0;bottom:0;border-radius:3px}.bt u{position:absolute;top:-3px;bottom:-3px;width:2px;background:#1d2433}.bv{text-align:right;font-variant-numeric:tabular-nums}.chart{width:100%;height:auto}.chart .g{stroke:#edf0f5}.chart .ax{font-size:10px;fill:var(--mut)}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--mut);margin-top:4px}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}.chips{display:flex;gap:4px;flex-wrap:wrap}.chips button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:3px 10px;font:inherit;font-size:12px;cursor:pointer}.chips button.on{background:var(--b);border-color:var(--b);color:#fff}.map{width:100%;height:auto;max-height:640px;display:block}.map .land{fill:#eceff4;stroke:#fff;stroke-width:.6}.map .own{fill:#d9e1ef;stroke:#fff;stroke-width:.8}.map .pt{stroke:#fff;stroke-width:1.2;opacity:.9;cursor:pointer}.map .pt.sel{stroke:#1d2433;stroke-width:2.5}.v3{height:520px;position:relative;border-radius:6px;overflow:hidden}.v3 canvas{display:block}.tip3{position:absolute;display:none;pointer-events:none;background:#1d2433eb;color:#fff;padding:6px 8px;border-radius:5px;font-size:12px;max-width:220px;z-index:2}.muted,.note{color:var(--mut)}.note{font-size:11px;margin:4px 0 8px}h4.sec{margin:4px 0 6px;font-size:11px;text-transform:uppercase;color:var(--mut);letter-spacing:.04em}button.x{border:0;background:#eee;border-radius:9px;cursor:pointer}#toast{position:fixed;right:14px;bottom:14px;max-width:520px;background:#1d2433;color:#fff;padding:10px 14px;border-radius:8px;font-size:12px;opacity:0;transform:translateY(10px);transition:.2s;pointer-events:none;z-index:9}#toast.show{opacity:1;transform:none;pointer-events:auto}#toast.ok{background:#1f6f4a}#toast.bad{background:#9b2f2a}#toast.warn{background:#8a5a00}
+</style></head>
+<body><div id="app"></div><script>
+/* Board Framy multi-frame runtime v0.28.2 - common to the 8 frames (data, context, navigation, refresh, extract) */
+'use strict';
+const BF = (() => {
+  const VERSION = '0.28.2', SAS_KEYS = ["sv","ss","srt","sp","se","st","spr","sig","sr","si","sip","skoid","sktid","skt","ske","sks","skv","sdd","ses"], FRAME = {id:"finance",en:"Finance",fr:"Finance",screens:[["pnl","Income statement","Compte de r\xE9sultat"],["trend","Trend","\xC9volution"],["entities","Entities","Entit\xE9s"]],siteType:null,controls:["month","scenario","compare","period","currency","scope"]}, CONTRACT_FALLBACK = ["entities/month.csv","entities/scenario.csv","entities/currency.csv","entities/region.csv","entities/country.csv","entities/city.csv","entities/legal_entity.csv","entities/site_type.csv","entities/site.csv","entities/pnl_line.csv","entities/account.csv","facts/finance.csv","facts/fx_rate.csv"];
+  const qs = new URLSearchParams(location.search);
+  const sas = [...qs].filter(([k]) => SAS_KEYS.includes(k)).map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&');
+  const P = Object.fromEntries([...qs].filter(([k]) => !SAS_KEYS.includes(k)));
+  const ROOT = P.root ? new URL(P.root.replace(/\/?$/, '/'), location.href).href : new URL('../../../../', location.href).href;
+  const withSas = (u, q) => u + (q || sas ? '?' + [q, sas].filter(Boolean).join('&') : '');
+  const url = (rel, q) => withSas(ROOT + rel.split('/').map(encodeURIComponent).join('/'), q);
+  const $ = (s, el = document) => el.querySelector(s);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  // ---------- i18n ----------
+  const I18N = {
+    fr: { refresh: 'Rafraîchir', extract: 'Extraire CSV', month: 'Mois', scenario: 'Scénario', compare: 'Comparer à', period: 'Période', scope: 'Périmètre', site: 'Site', currency: 'Devise',
+      none: 'Aucune', all: 'Tout le périmètre', M: 'Mois', YTD: 'Cumul annuel', PY: 'Réel N-1', LC: 'Devise locale', boardScope: 'Périmètre Board', group: 'Groupe', closed: 'clos jusqu\'à',
+      loading: 'Chargement des données…', noData: 'Aucune donnée pour cette sélection.', var: 'Écart', varPct: 'Écart %', total: 'Total', regions: 'Régions', countries: 'Pays', sites: 'Sites',
+      upToDate: 'Aucun nouveau fichier dans data/incoming/ : données relues.', refreshed: 'fichier(s) chargé(s) et archivé(s).', refused: 'Chargement refusé, fichiers archivés avec le rapport',
+      busy: 'Un chargement est déjà en cours (data/refresh.lock).', noWrite: 'Rafraîchir : écriture impossible sur cet hébergement', extracted: 'Fichier écrit dans', downloaded: 'Écriture impossible, fichier téléchargé',
+      nothingToExtract: 'Cet écran n\'a pas de table à extraire.', loadError: 'Impossible de charger les données', outside: 'hors du périmètre Board, ignoré', unknownParam: 'Valeur d\'URL inconnue ignorée',
+      ignored: 'ignoré(s)', of: 'sur', staticHost: 'Données relues. Sur cet hébergement elles sont figées : aucun nouveau chargement depuis Board.', downloadedOk: 'Fichier téléchargé :', multiMonth: 'Plusieurs mois reçus, dernier mois clos de la sélection affiché :', multiScenario: 'Plusieurs scénarios reçus, un seul affiché :', countOnly: 'Board a envoyé un nombre de membres et non leurs codes', actual: 'Réel', budget: 'Budget', forecast: 'Prévision' },
+    en: { refresh: 'Refresh', extract: 'Extract CSV', month: 'Month', scenario: 'Scenario', compare: 'Compare to', period: 'Period', scope: 'Scope', site: 'Site', currency: 'Currency',
+      none: 'None', all: 'Whole scope', M: 'Month', YTD: 'Year to date', PY: 'Prior year actual', LC: 'Local currency', boardScope: 'Board scope', group: 'Group', closed: 'closed through',
+      loading: 'Loading data…', noData: 'No data for this selection.', var: 'Variance', varPct: 'Var. %', total: 'Total', regions: 'Regions', countries: 'Countries', sites: 'Sites',
+      upToDate: 'No new file in data/incoming/: data reloaded.', refreshed: 'file(s) loaded and archived.', refused: 'Load refused, files archived with the report',
+      busy: 'A load is already running (data/refresh.lock).', noWrite: 'Refresh: this host does not accept writes', extracted: 'File written to', downloaded: 'Write failed, file downloaded',
+      nothingToExtract: 'This screen has no table to extract.', loadError: 'Data could not be loaded', outside: 'outside the Board scope, ignored', unknownParam: 'Unknown URL value ignored',
+      ignored: 'ignored', of: 'of', staticHost: 'Data reloaded. On this host the data is frozen: no new load from Board.', downloadedOk: 'File downloaded:', multiMonth: 'Several months received, last closed month of the selection shown:', multiScenario: 'Several scenarios received, only one shown:', countOnly: 'Board sent a number of members, not their codes', actual: 'Actual', budget: 'Budget', forecast: 'Forecast' },
+  };
+  let lang = P.lang === 'en' ? 'en' : 'fr';
+  let DICT = {};
+  const t = k => (DICT[lang] && DICT[lang][k]) ?? I18N[lang][k] ?? k;
+
+  // ---------- CSV ----------
+  const NUMT = new Set(['num', 'int']);
+  function decode(buf) {
+    let s = new TextDecoder('utf-8').decode(buf);
+    if (s.includes('\uFFFD')) s = new TextDecoder('windows-1252').decode(buf);
+    return s.replace(/^\uFEFF/, '');
+  }
+  function splitLine(line, sep) {
+    if (!line.includes('"')) return line.split(sep);
+    const out = []; let cur = '', q = false;
+    for (let i = 0; i < line.length; i++) {
+      const c = line[i];
+      if (q) { if (c === '"') { if (line[i + 1] === '"') { cur += '"'; i++; } else q = false; } else cur += c; }
+      else if (c === '"') q = true; else if (c === sep) { out.push(cur); cur = ''; } else cur += c;
+    }
+    out.push(cur); return out;
+  }
+  function parseCSV(text) {
+    const lines = text.split(/\r?\n/).filter(l => l.trim() !== '');
+    if (!lines.length) return { header: [], rows: [] };
+    const h = lines[0], sep = [';', '\t', '|', ','].map(s => [s, h.split(s).length]).sort((a, b) => b[1] - a[1])[0][0];
+    return { sep, header: splitLine(h, sep).map(x => x.trim()), rows: lines.slice(1).map(l => splitLine(l, sep)) };
+  }
+  const toNum = s => { s = String(s).trim().replace(/[\s\u00a0\u202f']/g, ''); if (s === '') return null; if (s.includes(',') && s.includes('.')) s = s.lastIndexOf(',') > s.lastIndexOf('.') ? s.replace(/\./g, '').replace(',', '.') : s.replace(/,/g, ''); else s = s.replace(',', '.'); const n = Number(s); return Number.isFinite(n) ? n : NaN; };
+  const toMonth = s => { s = String(s).trim(); let m; if (/^\d{6}$/.test(s)) return s; if ((m = s.match(/^(\d{4})[-/.](\d{1,2})$/))) return m[1] + m[2].padStart(2, '0'); if ((m = s.match(/^(\d{1,2})[/.-](\d{4})$/))) return m[2] + m[1].padStart(2, '0'); return null; };
+  // Typed rows from a parsed CSV, following the contract. strict = refresh mode (collects errors)
+  function typed(file, parsed, spec, strict) {
+    const errors = [], cols = spec.columns, idx = [];
+    const H = parsed.header.map(x => x.toLowerCase());
+    for (const c of cols) { const i = H.indexOf(c.name.toLowerCase()); if (i < 0) errors.push(`${file}: colonne manquante / missing column ${c.name}`); idx.push(i); }
+    if (errors.length) return { rows: [], errors };
+    const rows = new Array(parsed.rows.length);
+    for (let r = 0; r < parsed.rows.length; r++) {
+      const src = parsed.rows[r], o = {};
+      for (let j = 0; j < cols.length; j++) {
+        const c = cols[j], raw = (src[idx[j]] ?? '').trim();
+        let v = raw;
+        if (NUMT.has(c.type)) { v = toNum(raw); if (v === null && c.required) v = null; if (Number.isNaN(v) || (c.type === 'int' && v !== null && !Number.isInteger(v))) { if (strict && errors.length < 30) errors.push(`${file} l.${r + 2} ${c.name}: "${raw}" n'est pas un nombre / not a number`); v = null; } }
+        else if (c.type === 'ref:month.csv' || (c.type === 'key' && file === 'month.csv')) { v = toMonth(raw); if (!v && strict && errors.length < 30) errors.push(`${file} l.${r + 2} ${c.name}: "${raw}" n'est pas un mois AAAAMM / not a YYYYMM month`); }
+        else if ((c.type === 'key' || c.type.startsWith('ref:')) && c.required && raw === '' && strict && errors.length < 30) errors.push(`${file} l.${r + 2} ${c.name}: code vide / empty code`);
+        o[c.name] = v;
+      }
+      rows[r] = o;
+    }
+    if (strict) {
+      const seen = new Set();
+      for (let r = 0; r < rows.length && errors.length < 30; r++) { const k = spec.key.map(c => rows[r][c]).join('|'); if (seen.has(k)) errors.push(`${file} l.${r + 2}: clé en double / duplicate key ${k}`); seen.add(k); }
+    }
+    return { rows, errors };
+  }
+  const fmtCell = (v, type) => v == null ? '' : NUMT.has(type) ? String(v).replace('.', ',') : String(v).includes(';') || String(v).includes('"') ? `"${String(v).replace(/"/g, '""')}"` : String(v);
+  const toCSV = (spec, rows) => [spec.columns.map(c => c.name).join(';'), ...rows.map(r => spec.columns.map(c => fmtCell(r[c.name], c.type)).join(';'))].join('\r\n') + '\r\n';
+
+  // ---------- HTTP / Azure Files REST ----------
+  async function get(rel, asText = true) {
+    const res = await fetch(url(rel), { cache: 'no-store' });
+    if (!res.ok) { const e = new Error(`HTTP ${res.status} ${rel}`); e.status = res.status; throw e; }
+    return asText ? decode(await res.arrayBuffer()) : res;
+  }
+  const AZ_H = { 'x-ms-version': '2021-12-02' };
+  async function az(method, rel, q, headers = {}, body) {
+    const res = await fetch(url(rel, q), { method, headers: { ...AZ_H, ...headers }, body, cache: 'no-store' });
+    return res;
+  }
+  async function azList(dir) {
+    const res = await az('GET', dir, 'restype=directory&comp=list');
+    if (res.status === 404) return { files: [], dirs: [] };
+    if (!res.ok) { const e = new Error(`HTTP ${res.status}`); e.status = res.status; throw e; }
+    const xml = new DOMParser().parseFromString(await res.text(), 'application/xml');
+    const names = tag => [...xml.getElementsByTagName(tag)].map(n => n.getElementsByTagName('Name')[0]?.textContent).filter(Boolean);
+    return { files: names('File'), dirs: names('Directory') };
+  }
+  async function azMkdirs(dir) {
+    const parts = dir.split('/').filter(Boolean); let cur = '';
+    for (const p of parts) { cur += (cur ? '/' : '') + p; const r = await az('PUT', cur, 'restype=directory'); if (!r.ok && r.status !== 409) throw new Error(`Create Directory ${cur}: HTTP ${r.status}`); }
+  }
+  async function azPut(rel, data) {
+    const bytes = typeof data === 'string' ? new TextEncoder().encode(data) : new Uint8Array(data);
+    let r = await az('PUT', rel, '', { 'x-ms-type': 'file', 'x-ms-content-length': String(bytes.length) });
+    if (r.status === 404) { await azMkdirs(rel.split('/').slice(0, -1).join('/')); r = await az('PUT', rel, '', { 'x-ms-type': 'file', 'x-ms-content-length': String(bytes.length) }); }
+    if (!r.ok) { const e = new Error(`Create File ${rel}: HTTP ${r.status}`); e.status = r.status; throw e; }
+    const CH = 4 * 1024 * 1024;
+    for (let o = 0; o < bytes.length; o += CH) {
+      const part = bytes.subarray(o, Math.min(bytes.length, o + CH));
+      const w = await az('PUT', rel, 'comp=range', { 'x-ms-range': `bytes=${o}-${o + part.length - 1}`, 'x-ms-write': 'update' }, part);
+      if (!w.ok) throw new Error(`Put Range ${rel}: HTTP ${w.status}`);
+    }
+  }
+  async function azDel(rel) { const r = await az('DELETE', rel); if (!r.ok && r.status !== 404) throw new Error(`Delete File ${rel}: HTTP ${r.status}`); }
+  const parisStamp = () => { const p = Object.fromEntries(new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false }).formatToParts(new Date()).map(x => [x.type, x.value])); return `${p.year}${p.month}${p.day}-${p.hour}${p.minute}${p.second}`; };
+
+  // ---------- data ----------
+  const DB = { t: {}, idx: {}, manifest: null, contract: null, catalog: null };
+  async function loadMeta() {
+    const [manifest, contract, catalog] = await Promise.all(['metadata/manifest.json', 'metadata/data-contract.json', 'metadata/catalog.json'].map(f => get('data/' + f).then(JSON.parse)));
+    DB.manifest = manifest; DB.contract = contract; DB.catalog = catalog;
+  }
+  async function loadFiles(list) {
+    const texts = await Promise.all(list.map(f => get('data/' + f)));
+    list.forEach((f, i) => { const name = f.split('/').pop(), spec = DB.contract.files[name]; const { rows, errors } = typed(name, parseCSV(texts[i]), spec, false); if (errors.length) throw new Error(errors[0]); DB.t[name] = rows; });
+    DB.idx = {};
+  }
+  async function loadAll() {
+    await loadMeta();
+    const files = (DB.catalog.frames[FRAME.id] || { files: CONTRACT_FALLBACK }).files;
+    await loadFiles(files);
+  }
+  const T = name => DB.t[name] || [];
+  // Index of an entity file by its key
+  function E(file) { if (!DB.idx[file]) { const k = DB.contract.files[file].key[0]; DB.idx[file] = new Map(T(file).map(r => [r[k], r])); } return DB.idx[file]; }
+  const label = (file, code) => { const r = E(file).get(code); return r ? (r['Description_' + lang.toUpperCase()] || r.Description_EN || code) : code; };
+
+  // ---------- context (Board selection = maximum scope) ----------
+  const S = { screen: null, month: null, scenario: 'ACT', compare: 'BUD', period: 'M', currency: 'EUR', scope: '', site: '', shipment: '' };
+  const warnings = [];
+  const LEVELS = ['Group', 'Region', 'Country', 'City', 'LegalEntity', 'SiteType', 'Site'];
+  function siteInfo(s) {
+    const r = E('site.csv').get(s); if (!r) return null;
+    const city = E('city.csv').get(r.City) || {}, country = E('country.csv').get(city.Country) || {}, le = E('legal_entity.csv').get(r.LegalEntity) || {};
+    return { Site: s, SiteType: r.SiteType, City: r.City, Country: city.Country, Region: country.Region, LegalEntity: r.LegalEntity, Currency: le.Currency, lat: city.Latitude, lon: city.Longitude, row: r };
+  }
+  const inLevel = (info, lv, code) => lv === 'Group' || (info && info[lv] === code);
+  // Board sends the selection as text: "FR", "FR, DE", "All" (every member) or a ratio such as "12/84" (display limit exceeded).
+  let perimeter = ['Group', []];
+  const LEVEL_FILE = { Region: 'region.csv', Country: 'country.csv', City: 'city.csv', LegalEntity: 'legal_entity.csv', SiteType: 'site_type.csv', Site: 'site.csv' };
+  const isAll = v => /^all$/i.test(v.trim());
+  const isCount = v => /^\s*\d+\s*\/\s*\d+\s*$/.test(v);
+  const warnParam = (k, v) => warnings.push((isCount(v) ? t('countOnly') : t('unknownParam')) + ' : ' + k + '=' + v);
+  const list = v => v.split(',').map(x => x.trim()).filter(Boolean);
+  // Members of an entity file found in a Board value: codes first, then EN/FR labels (whole value first: a label may contain a comma)
+  function members(file, value) {
+    const ix = E(file), find = x => ix.has(x) ? x : [...ix].find(([, r]) => r.Description_EN === x || r.Description_FR === x)?.[0];
+    const whole = find(value.trim()); if (whole) return { codes: [whole], unknown: [] };
+    const codes = [], unknown = [];
+    for (const x of list(value)) { const c = find(x); if (!c) unknown.push(x); else if (!codes.includes(c)) codes.push(c); }
+    if (!codes.length && !unknown.length) unknown.push(value);
+    return { codes, unknown };
+  }
+  const MON = ['jan', 'f[eé]v|feb', 'mar', 'a[vp]r', 'ma[iy]', 'juin|jun', 'juil|jul', 'ao[uû]|aug', 'sep', 'oct', 'nov', 'd[eé]c'].map(x => new RegExp('^(' + x + ')', 'i'));
+  function ctxMonth(x) {
+    const c = toMonth(x); if (c) return c;
+    const m = x.trim().match(/^([a-zéèûô]+)\.?[\s./-]*(\d{4}|\d{2})$/i); if (!m) return null;
+    const i = MON.findIndex(r => r.test(m[1])); return i < 0 ? null : (m[2].length === 2 ? '20' + m[2] : m[2]) + String(i + 1).padStart(2, '0');
+  }
+  function initContext() {
+    const ms = T('month.csv').map(r => r.Month), closed = DB.manifest.closedThrough;
+    S.month = ms.includes(closed) ? closed : ms.at(-1);
+    if (P.month && !isAll(P.month)) {
+      const parts = list(P.month), good = parts.map(ctxMonth).filter(m => ms.includes(m)).sort();
+      if (good.length) S.month = good.filter(m => m <= closed).at(-1) || good.at(-1);
+      if (good.length > 1) warnings.push(t('multiMonth') + ' ' + monthLabel(S.month));
+      if (good.length < parts.length || !parts.length) warnParam('month', parts.filter(x => !ms.includes(ctxMonth(x))).join(', ') || P.month);
+    }
+    if (P.scenario && !isAll(P.scenario)) {
+      const { codes, unknown } = members('scenario.csv', P.scenario);
+      if (codes.length) S.scenario = codes.includes('ACT') ? 'ACT' : codes[0];
+      if (codes.length > 1) warnings.push(t('multiScenario') + ' ' + label('scenario.csv', S.scenario));
+      if (unknown.length) warnParam('scenario', unknown.join(', '));
+    }
+    if (P.compare) { if (['BUD', 'PY', 'none'].includes(P.compare)) S.compare = P.compare; else warnParam('compare', P.compare); }
+    if (P.period) S.period = P.period === 'YTD' ? 'YTD' : 'M';
+    if (P.currency) S.currency = P.currency === 'LC' ? 'LC' : 'EUR';
+    if (P.perimeter) {
+      const i = P.perimeter.indexOf(':'), lv = (i < 0 ? P.perimeter : P.perimeter.slice(0, i)).trim(), val = i < 0 ? '' : P.perimeter.slice(i + 1);
+      if (lv !== 'Group' && !LEVEL_FILE[lv]) warnParam('perimeter', P.perimeter);
+      else if (lv !== 'Group' && !isAll(val)) {
+        const { codes, unknown } = members(LEVEL_FILE[lv], val), used = codes.filter(c => T('site.csv').some(r => inLevel(siteInfo(r.Site), lv, c)));
+        if (used.length) perimeter = [lv, used];
+        const bad = [...unknown, ...codes.filter(c => !used.includes(c))].join(', ');
+        if (bad) warnParam('perimeter', isCount(bad) ? bad : lv + ':' + bad);
+      }
+    }
+    S.screen = FRAME.screens.some(s => s[0] === P.screen) ? P.screen : FRAME.screens[0][0];
+    if (P.screen && P.screen !== S.screen) warnParam('screen', P.screen);
+    const sites = allowedSites(FRAME.siteType);
+    if (P.site && !isAll(P.site)) {
+      const { codes, unknown } = members('site.csv', P.site), out = [...codes.filter(c => !sites.includes(c)), ...unknown].join(', ');
+      S.site = codes.find(c => sites.includes(c)) || '';
+      if (isCount(P.site)) warnParam('site', P.site); else if (out) warnings.push('site=' + out + ' : ' + t('outside'));
+    }
+    if (FRAME.siteType && !S.site) S.site = sites[0] || '';
+    if (P.shipment && !isAll(P.shipment) && !P.shipment.includes(',')) S.shipment = P.shipment;
+  }
+  const inPerimeter = info => perimeter[0] === 'Group' || perimeter[1].some(c => inLevel(info, perimeter[0], c));
+  // Sites allowed by the Board perimeter (optionally of one type), then by the in-frame scope
+  function allowedSites(type) { return T('site.csv').filter(r => (!type || r.SiteType === type) && inPerimeter(siteInfo(r.Site))).map(r => r.Site); }
+  function scopeSites(type) {
+    let s = allowedSites(type);
+    if (S.scope) { const [lv, code] = S.scope.split(':'); s = s.filter(x => inLevel(siteInfo(x), lv, code)); }
+    return s;
+  }
+  function scopeOptions() {
+    const sites = allowedSites().map(siteInfo), o = [['', t('all')]];
+    const uniq = k => [...new Set(sites.map(s => s[k]))];
+    const regions = uniq('Region'), countries = uniq('Country');
+    if (regions.length > 1) regions.forEach(r => o.push([`Region:${r}`, '◦ ' + label('region.csv', r)]));
+    if (countries.length > 1) countries.forEach(c => o.push([`Country:${c}`, '· ' + label('country.csv', c)]));
+    if (sites.length > 1) sites.forEach(s => o.push([`Site:${s.Site}`, '  ' + label('site.csv', s.Site)]));
+    return o;
+  }
+  const perimeterLabel = () => perimeter[0] === 'Group' ? t('group') : perimeter[0] + ' : ' + perimeter[1].map(c => label(LEVEL_FILE[perimeter[0]], c)).join(', ');
+  // Months of the selected period
+  const monthsOf = (m = S.month, period = S.period) => period === 'YTD' ? T('month.csv').map(r => r.Month).filter(x => x.slice(0, 4) === m.slice(0, 4) && x <= m) : [m];
+  const prevYear = m => `${+m.slice(0, 4) - 1}${m.slice(4)}`;
+  // Comparison spec for the current selection: {scenario, months} or null
+  function cmpSpec(months = monthsOf()) {
+    if (S.compare === 'BUD') return { scenario: 'BUD', months };
+    if (S.compare === 'PY') return { scenario: 'ACT', months: months.map(prevYear) };
+    return null;
+  }
+  const monthLabel = m => { const d = new Date(+m.slice(0, 4), +m.slice(4) - 1, 1); return d.toLocaleDateString(lang === 'fr' ? 'fr-FR' : 'en-GB', { month: 'short', year: 'numeric' }); };
+  const monthShort = m => new Date(+m.slice(0, 4), +m.slice(4) - 1, 1).toLocaleDateString(lang === 'fr' ? 'fr-FR' : 'en-GB', { month: 'short' });
+
+  // Sum a measure over rows matching a filter
+  function sum(file, measure, f) { let s = 0, n = 0; for (const r of T(file)) if (f(r)) { const v = r[measure]; if (v != null) { s += v; n++; } } return n ? s : null; }
+  function group(file, by, measure, f) { const m = new Map(); for (const r of T(file)) if (f(r)) { const k = typeof by === 'function' ? by(r) : r[by]; const v = r[measure]; if (v == null) continue; const o = m.get(k) || { s: 0, n: 0 }; o.s += v; o.n++; m.set(k, o); } return m; }
+  // FX: units of currency for 1 EUR
+  function fx(scenario, month, cur) { if (cur === 'EUR') return 1; if (!DB.idx.fx) { DB.idx.fx = new Map(T('fx_rate.csv').map(r => [`${r.Scenario}|${r.Month}|${r.Currency}`, r.Rate])); } return DB.idx.fx.get(`${scenario}|${month}|${cur}`) || DB.idx.fx.get(`BUD|${month}|${cur}`) || null; }
+
+  // ---------- formatting ----------
+  const nf = (d = 0) => new Intl.NumberFormat(lang === 'fr' ? 'fr-FR' : 'en-GB', { maximumFractionDigits: d, minimumFractionDigits: d });
+  const fmt = (v, d = 0) => v == null || Number.isNaN(v) ? '–' : nf(d).format(v);
+  const fmtK = v => v == null ? '–' : Math.abs(v) >= 1e6 ? nf(1).format(v / 1e6) + ' M' : Math.abs(v) >= 1e4 ? nf(0).format(v / 1e3) + ' k' : nf(0).format(v);
+  const pct = (a, b) => (a == null || b == null || b === 0) ? null : (a - b) / Math.abs(b) * 100;
+  const fmtPct = (v, d = 1) => v == null ? '–' : (v > 0 ? '+' : '') + nf(d).format(v) + ' %';
+
+  // ---------- shell ----------
+  let current = { table: null, cleanup: null };
+  const screens = {};
+  function controls() {
+    const c = FRAME.controls, opt = (v, l, sel) => `<option value="${esc(v)}"${v === sel ? ' selected' : ''}>${esc(l)}</option>`;
+    const sel = (k, list, val) => `<label>${t(k)}<select data-k="${k}">${list.map(([v, l]) => opt(v, l, val)).join('')}</select></label>`;
+    let h = '';
+    if (c.includes('month')) h += sel('month', T('month.csv').map(r => [r.Month, monthLabel(r.Month)]).reverse(), S.month);
+    if (c.includes('scenario')) h += sel('scenario', T('scenario.csv').map(r => [r.Scenario, label('scenario.csv', r.Scenario)]), S.scenario);
+    if (c.includes('compare')) h += sel('compare', [['BUD', t('budget')], ['PY', t('PY')], ['none', t('none')]], S.compare);
+    if (c.includes('period')) h += sel('period', [['M', t('M')], ['YTD', t('YTD')]], S.period);
+    if (c.includes('currency')) h += sel('currency', [['EUR', 'EUR'], ['LC', t('LC')]], S.currency);
+    if (c.includes('scope')) h += sel('scope', scopeOptions(), S.scope);
+    if (c.includes('site')) h += sel('site', allowedSites(FRAME.siteType).map(s => [s, label('site.csv', s)]), S.site);
+    return h;
+  }
+  function renderShell() {
+    document.documentElement.lang = lang;
+    $('#app').innerHTML = `<header><div class="brand"><b>Board International</b><span>${esc(FRAME[lang])}</span></div>
+      <nav>${FRAME.screens.map(([id, en, fr]) => `<button data-screen="${id}" class="${id === S.screen ? 'on' : ''}">${esc(lang === 'fr' ? fr : en)}</button>`).join('')}</nav>
+      <div class="tools"><button class="lang" data-lang="${lang === 'fr' ? 'en' : 'fr'}" title="Language">${lang === 'fr' ? 'EN' : 'FR'}</button>
+      <button id="bx" title="${t('extract')}">${t('extract')}</button><button id="br" class="pri" title="${t('refresh')}">${t('refresh')}</button></div></header>
+      <div class="bar"><div class="ctl">${controls()}</div><div class="info"><span class="chip">${t('boardScope')} : ${esc(perimeterLabel())}</span><span>${esc(DB.manifest.dataset)} · ${t('closed')} ${monthLabel(DB.manifest.closedThrough)} · v${VERSION}</span></div></div>
+      <main id="view"></main><div id="toast"></div>`;
+    $('header nav').onclick = e => { const b = e.target.closest('button[data-screen]'); if (b) { S.screen = b.dataset.screen; renderShell(); } };
+    $('.bar .ctl').onchange = e => { const k = e.target.dataset.k; if (k) { S[k] = e.target.value; if (k === 'scope') S.site = ''; renderShell(); } };
+    $('button.lang').onclick = e => { lang = e.target.dataset.lang; renderShell(); };
+    $('#br').onclick = refresh; $('#bx').onclick = extract;
+    syncUrl(); renderScreen();
+  }
+  function syncUrl() {
+    const p = new URLSearchParams(location.search);
+    const set = (k, v, def) => { if (v && v !== def) p.set(k, v); else p.delete(k); };
+    set('screen', S.screen); set('lang', lang); set('month', S.month); set('scenario', S.scenario); set('compare', S.compare, 'BUD'); set('period', S.period, 'M'); set('currency', S.currency, 'EUR');
+    set('site', S.site); set('shipment', S.shipment);
+    try { history.replaceState(null, '', location.pathname + '?' + p.toString()); } catch (e) { /* sandboxed */ }
+  }
+  function renderScreen() {
+    if (current.cleanup) { try { current.cleanup(); } catch (e) { } }
+    current = { table: null, cleanup: null };
+    const el = $('#view'); el.innerHTML = '';
+    try { screens[S.screen](el, api); } catch (e) { console.error(e); el.innerHTML = `<div class="err">${esc(e.message)}</div>`; }
+  }
+  let toastTimer;
+  function toast(msg, kind = '') { const el = $('#toast'); if (!el) return; el.className = 'show ' + kind; el.innerHTML = esc(msg).replace(/\n/g, '<br>'); clearTimeout(toastTimer); toastTimer = setTimeout(() => { el.className = ''; }, kind === 'bad' ? 12000 : 5000); }
+
+  // ---------- refresh from data/incoming/ (replace whole files) ----------
+  async function refresh() {
+    const btn = $('#br'); btn.disabled = true; btn.textContent = '…';
+    let locked = false;
+    try {
+      if (!sas) { await loadAll(); renderShell(); toast(t('staticHost'), 'ok'); return; } // static host such as GitHub Pages
+      let list;
+      try { list = await azList('data/incoming'); } catch (e) {
+        await loadAll(); renderShell(); toast(`${t('noWrite')} (${e.message}). ${t('upToDate')}`, 'warn'); return;
+      }
+      const known = Object.keys(DB.contract.files);
+      const drop = list.files.filter(f => known.includes(f) || f === 'manifest.json');
+      const ignored = list.files.filter(f => !drop.includes(f));
+      if (!drop.length) { await loadAll(); renderShell(); toast(t('upToDate') + (ignored.length ? ` ${ignored.length} ${t('ignored')} : ${ignored.join(', ')}` : '')); return; }
+      // lock
+      try { const l = JSON.parse(await get('data/refresh.lock')); if (Date.now() - Date.parse(l.at) < 10 * 60 * 1000) { toast(t('busy'), 'warn'); return; } } catch (e) { /* no lock */ }
+      await azPut('data/refresh.lock', JSON.stringify({ at: new Date().toISOString(), frame: FRAME.id })); locked = true;
+      const stamp = parisStamp();
+      // full current data set + dropped files
+      await loadMeta();
+      const all = {}, raw = {}, errors = [], report = { stamp, frame: FRAME.id, appVersion: VERSION, files: [], ignored, errors };
+      await Promise.all(known.map(async f => { all[f] = typed(f, parseCSV(await get(`data/${DB.contract.files[f].folder}/${f}`)), DB.contract.files[f], false).rows; }));
+      let newManifest = null;
+      for (const f of drop) {
+        const res = await az('GET', 'data/incoming/' + f); if (!res.ok) { errors.push(`${f}: HTTP ${res.status}`); continue; }
+        const buf = await res.arrayBuffer(); raw[f] = buf;
+        if (f === 'manifest.json') { try { newManifest = JSON.parse(decode(buf)); if (!/^\d{6}$/.test(newManifest.closedThrough || '')) errors.push('manifest.json: closedThrough AAAAMM requis / required'); } catch (e) { errors.push('manifest.json: JSON invalide / invalid JSON'); } report.files.push({ file: f }); continue; }
+        const parsed = parseCSV(decode(buf)), spec = DB.contract.files[f];
+        const r = typed(f, parsed, spec, true);
+        errors.push(...r.errors);
+        if (!r.rows.length && !r.errors.length) errors.push(`${f}: fichier vide / empty file`);
+        if (r.rows.length) all[f] = r.rows; report.files.push({ file: f, rows: r.rows.length, columnsReceived: parsed.header, separator: parsed.sep });
+      }
+      // referential integrity over the resulting data set (a file whose columns are wrong keeps its current rows here)
+      {
+        const keys = {}; for (const f of known) { const s = DB.contract.files[f]; if (s.folder === 'entities' || f === 'shipment.csv') keys[f] = new Set(all[f].map(r => r[s.key[0]])); }
+        for (const f of known) for (const c of DB.contract.files[f].columns) {
+          if (!c.type.startsWith('ref:')) continue;
+          const ref = c.type.slice(4), set = keys[ref]; if (!set) continue;
+          let n = 0; all[f].forEach((r, i) => { const v = r[c.name]; if ((v === '' || v == null) && !c.required) return; if (!set.has(v) && n++ < 5 && errors.length < 40) errors.push(`${f} l.${i + 2} ${c.name}: code inconnu / unknown code "${v}" (${ref})`); });
+        }
+      }
+      const dir = `data/archive/${stamp}${errors.length ? '_REFUSE' : ''}`;
+      if (!errors.length) {
+        for (const f of drop) { if (f === 'manifest.json') await azPut('data/metadata/manifest.json', JSON.stringify(newManifest, null, 1)); else await azPut(`data/${DB.contract.files[f].folder}/${f}`, toCSV(DB.contract.files[f], all[f])); }
+      }
+      for (const f of drop) if (raw[f]) await azPut(`${dir}/${f}`, raw[f]);
+      report.status = errors.length ? 'refused' : 'accepted';
+      await azPut(`${dir}/refresh-report.json`, JSON.stringify(report, null, 1));
+      for (const f of drop) await azDel('data/incoming/' + f);
+      await azDel('data/refresh.lock'); locked = false;
+      await loadAll(); renderShell();
+      if (errors.length) toast(`${t('refused')} (${dir}) :\n` + errors.slice(0, 5).join('\n'), 'bad');
+      else toast(`${drop.length} ${t('refreshed')} ${drop.join(', ')} → ${dir}` + (ignored.length ? ` · ${ignored.length} ${t('ignored')}` : ''), 'ok');
+    } catch (e) {
+      console.error(e); toast(`${t('refresh')} : ${e.message}`, 'bad');
+    } finally {
+      if (locked) { try { await azDel('data/refresh.lock'); } catch (e) { } }
+      const b = $('#br'); if (b) { b.disabled = false; b.textContent = t('refresh'); }
+    }
+  }
+  // ---------- extract current table ----------
+  async function extract() {
+    const tb = current.table;
+    if (!tb || !tb.rows.length) { toast(t('nothingToExtract'), 'warn'); return; }
+    const head = tb.cols.map(c => c.k).join(';');
+    const body = tb.rows.map(r => tb.cols.map(c => { const v = r[c.k]; return typeof v === 'number' ? String(Math.round(v * 100) / 100).replace('.', ',') : String(v ?? '').replace(/;/g, ','); }).join(';')).join('\r\n');
+    const csv = '\uFEFF' + head + '\r\n' + body + '\r\n';
+    const name = `${FRAME.id}_${tb.name}_${S.scope ? S.scope.replace(':', '-') : [perimeter[0], ...perimeter[1]].join('-')}_${S.month}_${S.scenario}_${parisStamp()}.csv`;
+    const rel = `extract/${FRAME.id}/${name}`;
+    const download = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' })); a.download = name; a.click(); };
+    if (!sas) { download(); toast(t('downloadedOk') + ' ' + name, 'ok'); return; }
+    try { await azPut(rel, csv); toast(`${t('extracted')} ${rel}`, 'ok'); }
+    catch (e) { download(); toast(`${t('downloaded')} (${e.message})`, 'warn'); }
+  }
+
+  // ---------- boot ----------
+  async function boot(def) {
+    Object.assign(screens, def.screens); DICT = def.i18n || {};
+    $('#app').innerHTML = `<div class="loading">${t('loading')}</div>`;
+    try { await loadAll(); } catch (e) { console.error(e); $('#app').innerHTML = `<div class="err"><b>${t('loadError')}</b><br>${esc(e.message)}<br><small>${esc(ROOT)}data/</small></div>`; return; }
+    initContext(); renderShell();
+    if (warnings.length) toast(warnings.join('\n'), 'warn');
+    window.parent !== window && window.parent.postMessage({ type: 'board-frame/ready', v: 1, frame: FRAME.id, version: VERSION, screen: S.screen }, '*');
+  }
+  const api = {
+    VERSION, FRAME, DB, S, T, E, P, t, lang: () => lang, label, esc, $, siteInfo, allowedSites, scopeSites, monthsOf, prevYear, cmpSpec, monthLabel, monthShort, sum, group, fx,
+    fmt, fmtK, pct, fmtPct, nf, toast, go: (screen, patch = {}) => { Object.assign(S, patch); S.screen = screen; renderShell(); },
+    setTable: tb => { current.table = tb; }, onCleanup: fn => { current.cleanup = fn; }, rerender: () => renderShell(),
+    _test: { parseCSV, typed, toNum, toMonth, toCSV, url, ROOT },
+  };
+  return { boot, api };
+})();
+
+/* Shared UI components: KPI cards, sortable table, bars, column/line chart, Europe map */
+const UI = (() => {
+  const A = BF.api, esc = A.esc;
+  const COLORS = { STORE: '#2a9d8f', PLANT: '#e76f51', WAREHOUSE: '#6c5ce7', SKIN: '#e9a6b0', HAIR: '#8ab17d', BODY: '#62a8c9', MAKEUP: '#c76b98', FRAG: '#e9c46a', HOME: '#7f8fa6',
+    ACT: '#2a5bd7', BUD: '#9aa5b8', FC: '#f4a261', PY: '#b9c2d3', ROAD: '#2a5bd7', RAIL: '#2a9d8f', SEA: '#6c5ce7' };
+  const rag = (v, lo, hi, invert) => { if (v == null) return '#c9d0dc'; let x = (v - lo) / (hi - lo); x = Math.max(0, Math.min(1, invert ? 1 - x : x)); const c = x < 0.5 ? [[214, 69, 65], [244, 196, 74]] : [[244, 196, 74], [46, 160, 103]]; const k = x < 0.5 ? x * 2 : (x - 0.5) * 2; return `rgb(${c[0].map((a, i) => Math.round(a + (c[1][i] - a) * k)).join(',')})`; };
+  const delta = (a, b, goodUp = true) => { const p = A.pct(a, b); if (p == null) return ''; const good = goodUp ? p >= 0 : p <= 0; return `<em class="${good ? 'up' : 'down'}">${A.fmtPct(p)}</em>`; };
+  function kpis(items) {
+    return `<div class="kpis">${items.map(k => `<div class="kpi"><span>${esc(k.label)}</span><b>${k.value}</b>${k.cmp != null ? delta(k.raw, k.cmp, k.goodUp !== false) + `<small>${esc(k.cmpLabel || '')} ${k.cmpValue ?? ''}</small>` : (k.sub ? `<small>${esc(k.sub)}</small>` : '')}</div>`).join('')}</div>`;
+  }
+  const panel = (title, body, cls = '') => `<section class="panel ${cls}"><h3>${esc(title)}</h3>${body}</section>`;
+  // Sortable table. spec: {name, cols:[{k,label,num,fmt,w}], rows, total, onRow, extract(default true), max}
+  function table(el, spec) {
+    let sortK = spec.sort || null, dir = spec.dir || -1;
+    const draw = () => {
+      const rows = spec.rows.slice();
+      if (sortK) rows.sort((a, b) => { const x = a[sortK], y = b[sortK]; return (typeof x === 'number' || typeof y === 'number') ? ((x ?? -Infinity) - (y ?? -Infinity)) * dir : String(x ?? '').localeCompare(String(y ?? '')) * dir; });
+      const cell = (c, r) => { const v = r[c.k]; const s = c.fmt ? c.fmt(v, r) : (typeof v === 'number' ? A.fmt(v, c.d || 0) : esc(v ?? '')); return `<td class="${c.num || typeof v === 'number' ? 'n' : ''} ${c.cls ? c.cls(v, r) : ''}">${s}</td>`; };
+      const shown = spec.max ? rows.slice(0, spec.max) : rows;
+      el.innerHTML = `<div class="tw"><table><thead><tr>${spec.cols.map(c => `<th data-k="${c.k}" class="${c.num ? 'n' : ''}${sortK === c.k ? (dir > 0 ? ' asc' : ' desc') : ''}">${esc(c.label)}</th>`).join('')}</tr></thead>
+        <tbody>${shown.map((r, i) => `<tr data-i="${i}" class="${spec.onRow ? 'click' : ''} ${r._cls || ''}">${spec.cols.map(c => cell(c, r)).join('')}</tr>`).join('') || `<tr><td colspan="${spec.cols.length}" class="empty">${A.t('noData')}</td></tr>`}</tbody>
+        ${spec.total ? `<tfoot><tr>${spec.cols.map(c => cell(c, spec.total)).join('')}</tr></tfoot>` : ''}</table></div>`;
+      el.querySelector('thead').onclick = e => { const th = e.target.closest('th'); if (!th) return; const k = th.dataset.k; dir = sortK === k ? -dir : (spec.rows.some(r => typeof r[k] === 'number') ? -1 : 1); sortK = k; draw(); };
+      if (spec.onRow) el.querySelector('tbody').onclick = e => { const tr = e.target.closest('tr[data-i]'); if (tr) spec.onRow(shown[+tr.dataset.i]); };
+    };
+    draw();
+    if (spec.extract !== false) A.setTable({ name: spec.name, cols: spec.cols.filter(c => !c.noExtract).map(c => ({ k: c.k })), rows: spec.rows });
+  }
+  // Horizontal bars. items: [{label, v, cmp, color}]
+  function bars(items, o = {}) {
+    if (!items.length) return `<div class="empty">${A.t('noData')}</div>`;
+    const max = Math.max(...items.map(i => Math.max(Math.abs(i.v || 0), Math.abs(i.cmp || 0)))) || 1;
+    return `<div class="bars">${items.map(i => `<div class="br"${i.id ? ` data-id="${esc(i.id)}"` : ''}><span class="bl" title="${esc(i.label)}">${esc(i.label)}</span><span class="bt"><i style="width:${Math.abs(i.v || 0) / max * 100}%;background:${i.color || COLORS.ACT}"></i>${i.cmp != null ? `<u style="left:${Math.abs(i.cmp) / max * 100}%"></u>` : ''}</span><span class="bv">${(o.fmt || A.fmtK)(i.v)}${i.cmp != null && o.delta !== false ? ' ' + delta(i.v, i.cmp, o.goodUp !== false) : ''}</span></div>`).join('')}</div>`;
+  }
+  // Column + line chart (SVG). spec: {labels, series:[{name, values, type:'col'|'line', color, dash, stack}], fmt, h}
+  function chart(spec) {
+    const W = 760, H = spec.h || 260, L = 56, R = 12, TP = 14, B = 30, n = spec.labels.length;
+    const stacks = {}; spec.series.filter(s => s.type === 'col').forEach(s => { const g = s.stack || s.name; (stacks[g] ||= []).push(s); });
+    const groups = Object.keys(stacks);
+    let max = 0, min = 0;
+    for (let i = 0; i < n; i++) { for (const g of groups) { const v = stacks[g].reduce((a, s) => a + (s.values[i] || 0), 0); max = Math.max(max, v); min = Math.min(min, v); } for (const s of spec.series) if (s.type === 'line' && s.values[i] != null) { max = Math.max(max, s.values[i]); min = Math.min(min, s.values[i]); } }
+    if (max === min) max = min + 1; max *= 1.08;
+    const y = v => TP + (max - v) / (max - min) * (H - TP - B), cw = (W - L - R) / n, bw = Math.min(28, cw * 0.7 / Math.max(1, groups.length));
+    const ticks = 4, f = spec.fmt || A.fmtK;
+    let s = `<svg viewBox="0 0 ${W} ${H}" class="chart" role="img">`;
+    for (let k = 0; k <= ticks; k++) { const v = min + (max - min) * k / ticks; s += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" class="g"/><text x="${L - 6}" y="${y(v) + 4}" class="ax" text-anchor="end">${esc(f(v))}</text>`; }
+    spec.labels.forEach((l, i) => { s += `<text x="${L + cw * (i + 0.5)}" y="${H - 10}" class="ax" text-anchor="middle">${esc(l)}</text>`; });
+    groups.forEach((g, gi) => { for (let i = 0; i < n; i++) { let base = 0; for (const se of stacks[g]) { const v = se.values[i]; if (v == null) continue; const x = L + cw * i + cw / 2 - bw * groups.length / 2 + gi * bw; s += `<rect x="${x}" y="${Math.min(y(base + v), y(base))}" width="${bw - 2}" height="${Math.abs(y(base + v) - y(base))}" fill="${se.color}"><title>${esc(se.name)} ${esc(spec.labels[i])} : ${esc(f(v))}</title></rect>`; base += v; } } });
+    for (const se of spec.series.filter(x => x.type === 'line')) {
+      let d = '', pen = false; se.values.forEach((v, i) => { if (v == null) { pen = false; return; } d += `${pen ? 'L' : 'M'}${L + cw * (i + 0.5)},${y(v)}`; pen = true; });
+      s += `<path d="${d}" fill="none" stroke="${se.color}" stroke-width="2.2" ${se.dash ? 'stroke-dasharray="5 4"' : ''}/>`;
+      se.values.forEach((v, i) => { if (v != null) s += `<circle cx="${L + cw * (i + 0.5)}" cy="${y(v)}" r="3" fill="${se.color}"><title>${esc(se.name)} ${esc(spec.labels[i])} : ${esc(f(v))}</title></circle>`; });
+    }
+    s += '</svg>';
+    return s + legend(spec.series.map(x => [x.name, x.color, x.type === 'line' && x.dash]));
+  }
+  const legend = items => `<div class="legend">${items.map(([n, c, dash]) => `<span><i style="background:${c}${dash ? ';opacity:.6' : ''}"></i>${esc(n)}</span>`).join('')}</div>`;
+  // Europe map. spec: {points:[{id,lat,lon,r,color,tip}], lines:[{a:[lat,lon], b:[lat,lon], w, color, tip}], onClick(id), sel}
+  function map(el, spec) {
+    const M = window.EUMAP; if (!M) { el.innerHTML = ''; return; }
+    const [x0, y0] = [0, 0];
+    const pr = (lat, lon) => [(lon - M.lon0) * M.k * M.c, (M.lat1 - lat) * M.k];
+    let s = `<svg viewBox="0 0 ${M.w} ${M.h}" class="map">`;
+    s += M.paths.map(p => `<path d="${p.d}" class="${p.own ? 'own' : 'land'}"/>`).join('');
+    for (const l of spec.lines || []) { const [ax, ay] = pr(...l.a), [bx, by] = pr(...l.b); const mx = (ax + bx) / 2, my = (ay + by) / 2 - Math.hypot(bx - ax, by - ay) * 0.18; s += `<path d="M${ax},${ay} Q${mx},${my} ${bx},${by}" fill="none" stroke="${l.color}" stroke-width="${l.w}" stroke-linecap="round" opacity=".75" ${l.dash ? 'stroke-dasharray="6 5"' : ''}><title>${esc(l.tip || '')}</title></path>`; }
+    const pts = (spec.points || []).slice().sort((a, b) => b.r - a.r);
+    // spread points of the same city
+    const seen = {};
+    for (const p of pts) { const k = `${p.lat},${p.lon}`; const n = seen[k] = (seen[k] || 0) + 1; let [x, y] = pr(p.lat, p.lon); if (n > 1) { x += (n % 2 ? 1 : -1) * 9 * Math.ceil((n - 1) / 2); y += 6; } s += `<circle cx="${x}" cy="${y}" r="${p.r}" fill="${p.color}" class="pt${spec.sel === p.id ? ' sel' : ''}" data-id="${esc(p.id)}"><title>${esc(p.tip || '')}</title></circle>`; }
+    s += '</svg>';
+    el.innerHTML = s;
+    if (spec.onClick) el.querySelector('svg').onclick = e => { const c = e.target.closest('[data-id]'); if (c) spec.onClick(c.dataset.id); };
+  }
+  const sel = (id, opts, val, lbl) => `<label class="inl">${esc(lbl || '')}<select id="${id}">${opts.map(([v, l]) => `<option value="${esc(v)}"${v === val ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></label>`;
+  const chips = (id, opts, val) => `<div class="chips" id="${id}">${opts.map(([v, l]) => `<button data-v="${esc(v)}" class="${v === val ? 'on' : ''}">${esc(l)}</button>`).join('')}</div>`;
+  // Operations helpers (frames Operations, Store, Plant, Warehouse)
+  const assetSite = a => { const r = A.E('asset.csv').get(a); return r ? (A.E('zone.csv').get(r.Zone) || {}).Site : null; };
+  // Map asset -> {indicator: value} over months; SUM indicators are added, AVG indicators averaged over months
+  function ops(scenario, months, assets) {
+    const ms = new Set(months), aggr = new Map(A.T('indicator.csv').map(r => [r.Indicator, r.Aggregation])), out = new Map(), n = new Map();
+    for (const r of A.T('operations.csv')) {
+      if (r.Scenario !== scenario || !ms.has(r.Month) || (assets && !assets.has(r.Asset))) continue;
+      const o = out.get(r.Asset) || {}; o[r.Indicator] = (o[r.Indicator] || 0) + r.Value; out.set(r.Asset, o);
+      const k = r.Asset + '|' + r.Indicator; n.set(k, (n.get(k) || 0) + 1);
+    }
+    for (const [a, o] of out) for (const i in o) if (aggr.get(i) === 'AVG') o[i] /= n.get(a + '|' + i);
+    return out;
+  }
+  // Roll asset values up: SUM or AVG (simple average of assets)
+  function roll(map, assets, ind) { const aggr = (A.E('indicator.csv').get(ind) || {}).Aggregation; let s = 0, k = 0; for (const a of assets) { const v = (map.get(a) || {})[ind]; if (v != null) { s += v; k++; } } return k ? (aggr === 'AVG' ? s / k : s) : null; }
+  function stock(month, assets) { const out = new Map(); for (const r of A.T('inventory.csv')) { if (r.Month !== month || r.Scenario !== 'ACT' || (assets && !assets.has(r.Asset))) continue; const o = out.get(r.Asset) || { _t: 0 }; o[r.Product] = (o[r.Product] || 0) + r.Qty; o._t += r.Qty; out.set(r.Asset, o); } return out; }
+  const assetsOf = (sites, type) => { const ss = new Set(sites); return A.T('asset.csv').filter(a => ss.has(assetSite(a.Asset)) && (!type || [].concat(type).includes(a.AssetType))).map(a => a.Asset); };
+  const ZCOL = { ENTRANCE: '#dbe7f6', SALES: '#eef2f7', CHECKOUT: '#f6eadb', BACKROOM: '#e6e1f3', RECEIVING: '#dbe7f6', PRODUCTION: '#eef2f7', STORAGE: '#e6e1f3', SHIPPING: '#f6eadb', INBOUND: '#dbe7f6', RESERVE: '#eef2f7', PICKING: '#e8f3e6', OUTBOUND: '#f6eadb' };
+  // Floor tiles of the zones of a site, for the 3D scenes
+  const zoneTiles = site => A.T('zone.csv').filter(z => z.Site === site).map(z => ({ x: z.X_m, y: z.Y_m, w: z.Width_m, d: z.Depth_m, h: 0.04, color: ZCOL[z.ZoneType] || '#eef2f7', edge: true, id: 'Z:' + z.Zone, tip: `<b>${esc(A.label('zone.csv', z.Zone))}</b>` }));
+  return { COLORS, rag, delta, kpis, panel, table, bars, chart, legend, map, sel, chips, assetSite, ops, roll, stock, assetsOf, zoneTiles };
+})();
+
+/* Frame Finance: income statement, trend, entities */
+(() => {
+  const A = BF.api, U = UI;
+  const I = { fr: { line: 'Ligne', gm: 'Marge brute', ebitda: 'EBITDA', ebit: 'EBIT', revenue: 'Chiffre d\'affaires', gmPct: 'Taux de marge brute', mixed: 'Devises multiples dans le périmètre : montants affichés en EUR.', byLE: 'Par entité', bySite: 'Par site', entity: 'Entité', cur: 'Devise', revLC: 'CA devise locale', margin: 'Marge EBITDA %', trend: 'Chiffre d\'affaires et EBITDA', revBud: 'CA budget', amounts: 'Montants', monthCol: 'Mois', cmp: 'Comparaison' },
+    en: { line: 'Line', gm: 'Gross margin', ebitda: 'EBITDA', ebit: 'EBIT', revenue: 'Revenue', gmPct: 'Gross margin rate', mixed: 'Several currencies in scope: amounts shown in EUR.', byLE: 'By entity', bySite: 'By site', entity: 'Entity', cur: 'Currency', revLC: 'Revenue local currency', margin: 'EBITDA margin %', trend: 'Revenue and EBITDA', revBud: 'Revenue budget', amounts: 'Amounts', monthCol: 'Month', cmp: 'Comparison' } };
+  let byKey = 'LegalEntity';
+  // Currency actually used for display
+  function dispCur(sites) { if (A.S.currency !== 'LC') return 'EUR'; const c = [...new Set(sites.map(s => A.siteInfo(s).Currency))]; return c.length === 1 ? c[0] : 'EUR'; }
+  // amounts by account (and optionally by a key) in display currency
+  function agg(scenario, months, sites, cur, key) {
+    const set = new Set(sites), ms = new Set(months), out = new Map(), cache = {};
+    for (const r of A.T('finance.csv')) {
+      if (r.Scenario !== scenario || !ms.has(r.Month) || !set.has(r.Site)) continue;
+      const si = cache[r.Site] ||= A.siteInfo(r.Site);
+      const v = cur === 'EUR' ? r.Amount_LC / (A.fx(r.Scenario, r.Month, si.Currency) || 1) : r.Amount_LC;
+      const k = key ? key(r, si) + '|' + r.Account : r.Account; out.set(k, (out.get(k) || 0) + v);
+    }
+    return out;
+  }
+  const LINES = () => A.T('pnl_line.csv').slice().sort((a, b) => a.Order - b.Order);
+  const ACC = () => A.T('account.csv');
+  function pnlRows(m, mc) {
+    const rows = [], sub = { cur: 0, cmp: 0 };
+    const add = (label, cur, cmp, cls) => rows.push({ line: label, cur, cmp, var: cmp == null ? null : cur - cmp, varPct: cmp == null ? null : A.pct(cur, cmp), _cls: cls });
+    for (const l of LINES()) {
+      const accs = ACC().filter(a => a.PnlLine === l.PnlLine);
+      const lc = accs.reduce((s, a) => s + (m.get(a.Account) || 0), 0), lp = mc ? accs.reduce((s, a) => s + (mc.get(a.Account) || 0), 0) : null;
+      add(A.label('pnl_line.csv', l.PnlLine), lc, lp, 'l1');
+      accs.forEach(a => add('   ' + A.label('account.csv', a.Account), m.get(a.Account) || 0, mc ? (mc.get(a.Account) || 0) : null, 'l2'));
+      sub.cur += lc; if (mc) sub.cmp += lp;
+      const name = { COGS: 'gm', OPEX: 'ebitda', DA: 'ebit' }[l.PnlLine];
+      if (name) add(A.t(name), sub.cur, mc ? sub.cmp : null, 'sub');
+    }
+    return rows;
+  }
+  const lineTotal = (m, line, prefix = '') => ACC().filter(a => line === '*' ? true : line === 'EBITDA' ? a.PnlLine !== 'DA' : a.PnlLine === line).reduce((s, a) => s + (m.get(prefix + a.Account) || 0), 0);
+  const cmpLbl = () => A.S.compare === 'BUD' ? A.t('budget') : A.S.compare === 'PY' ? A.t('PY') : '';
+  const note = (sites, cur) => A.S.currency === 'LC' && cur === 'EUR' ? `<p class="note">${A.t('mixed')}</p>` : '';
+  BF.boot({ i18n: I, screens: {
+    pnl(el) {
+      const S = A.S, t = A.t, sites = A.scopeSites(), cur = dispCur(sites), months = A.monthsOf(), c = A.cmpSpec();
+      const m = agg(S.scenario, months, sites, cur), mc = c ? agg(c.scenario, c.months, sites, cur) : null;
+      const rows = pnlRows(m, mc);
+      const rev = lineTotal(m, 'REV'), gm = rev + lineTotal(m, 'COGS'), eb = lineTotal(m, 'EBITDA'), ebit = lineTotal(m, '*');
+      const k = (l, v, raw, cv) => ({ label: `${l} (${cur})`, value: A.fmtK(v), raw, cmp: mc ? cv : null, cmpLabel: cmpLbl(), cmpValue: A.fmtK(cv) });
+      el.innerHTML = note(sites, cur) + U.kpis([k(t('revenue'), rev, rev, mc && lineTotal(mc, 'REV')), { label: t('gmPct'), value: rev ? A.fmt(gm / rev * 100, 1) + ' %' : '–', sub: A.fmtK(gm) + ' ' + cur },
+        k(t('ebitda'), eb, eb, mc && lineTotal(mc, 'EBITDA')), k(t('ebit'), ebit, ebit, mc && lineTotal(mc, '*'))]) + `<section class="panel"><h3>${t('amounts')} (${cur}) · ${A.label('scenario.csv', S.scenario)} · ${S.period === 'YTD' ? t('YTD') : A.monthLabel(S.month)}</h3><div id="tb"></div></section>`;
+      U.table(A.$('#tb', el), { name: 'pnl', rows, sort: null, cols: [{ k: 'line', label: t('line'), fmt: v => `<span class="pre">${A.esc(v)}</span>` }, { k: 'cur', label: A.label('scenario.csv', S.scenario) }, { k: 'cmp', label: cmpLbl() || t('cmp') }, { k: 'var', label: t('var') }, { k: 'varPct', label: t('varPct'), fmt: v => A.fmtPct(v), cls: (v, r) => r.var == null ? '' : r.var >= 0 ? 'pos' : 'neg' }] });
+    },
+    trend(el) {
+      const S = A.S, t = A.t, sites = A.scopeSites(), cur = dispCur(sites), year = S.month.slice(0, 4), closed = A.DB.manifest.closedThrough;
+      const months = A.T('month.csv').map(r => r.Month).filter(m => m.slice(0, 4) === year);
+      const act = agg('ACT', months, sites, cur, r => r.Month), fc = agg('FC', months, sites, cur, r => r.Month), bud = agg('BUD', months, sites, cur, r => r.Month);
+      const v = (map, m, line) => { const x = lineTotal(map, line, m + '|'); return x || null; };
+      const rows = months.map(m => { const src = m <= closed ? act : fc; return { month: m, scenario: m <= closed ? 'ACT' : 'FC', rev: v(src, m, 'REV'), ebitda: v(src, m, 'EBITDA'), revBud: v(bud, m, 'REV') }; });
+      rows.forEach(r => { r.varPct = A.pct(r.rev, r.revBud); });
+      el.innerHTML = note(sites, cur) + `<section class="panel"><h3>${t('trend')} ${year} (${cur})</h3>${U.chart({ labels: months.map(A.monthShort), series: [
+        { name: `${t('revenue')} ${t('actual')}`, type: 'col', stack: 'r', color: U.COLORS.ACT, values: rows.map(r => r.scenario === 'ACT' ? r.rev : null) },
+        { name: `${t('revenue')} ${t('forecast')}`, type: 'col', stack: 'r', color: U.COLORS.FC, values: rows.map(r => r.scenario === 'FC' ? r.rev : null) },
+        { name: t('revBud'), type: 'line', dash: true, color: '#5c6680', values: rows.map(r => r.revBud) },
+        { name: t('ebitda'), type: 'line', color: '#2e9f67', values: rows.map(r => r.ebitda) }] })}</section><section class="panel"><div id="tb"></div></section>`;
+      U.table(A.$('#tb', el), { name: 'trend', rows, sort: null, cols: [{ k: 'month', label: t('monthCol'), fmt: m => A.monthLabel(m) }, { k: 'scenario', label: t('scenario') }, { k: 'rev', label: t('revenue') }, { k: 'revBud', label: t('revBud') }, { k: 'varPct', label: t('varPct'), fmt: v => A.fmtPct(v), cls: v => v == null ? '' : v >= 0 ? 'pos' : 'neg' }, { k: 'ebitda', label: t('ebitda') }] });
+    },
+    entities(el) {
+      const S = A.S, t = A.t, sites = A.scopeSites(), months = A.monthsOf(), c = A.cmpSpec();
+      const keyF = (r, si) => byKey === 'Site' ? r.Site : si.LegalEntity;
+      const m = agg(S.scenario, months, sites, 'EUR', keyF), mc = c ? agg(c.scenario, c.months, sites, 'EUR', keyF) : new Map(), lc = agg(S.scenario, months, sites, 'LC', keyF);
+      const keys = [...new Set(sites.map(s => byKey === 'Site' ? s : A.siteInfo(s).LegalEntity))];
+      const rows = keys.map(k => { const pre = k + '|', rev = lineTotal(m, 'REV', pre), eb = lineTotal(m, 'EBITDA', pre), revC = lineTotal(mc, 'REV', pre);
+        const curr = byKey === 'Site' ? A.siteInfo(k).Currency : A.E('legal_entity.csv').get(k).Currency;
+        return { code: k, entity: A.label(byKey === 'Site' ? 'site.csv' : 'legal_entity.csv', k), cur: curr, revLC: lineTotal(lc, 'REV', pre), rev, revC: c ? revC : null, varPct: c ? A.pct(rev, revC) : null, ebitda: eb, margin: rev ? eb / rev * 100 : null, ebit: lineTotal(m, '*', pre) }; });
+      el.innerHTML = `<section class="panel"><div class="ph"><h3>${t('amounts')} (EUR)</h3>${U.chips('bk', [['LegalEntity', t('byLE')], ['Site', t('bySite')]], byKey)}</div><div id="tb"></div></section>`;
+      A.$('#bk', el).onclick = e => { const b = e.target.closest('button'); if (b) { byKey = b.dataset.v; A.rerender(); } };
+      U.table(A.$('#tb', el), { name: 'entities', rows, sort: 'rev', onRow: r => A.go('pnl', { scope: byKey === 'Site' ? `Site:${r.code}` : `Country:${A.E('legal_entity.csv').get(r.code).Country}` }), cols: [
+        { k: 'code', label: 'Code' }, { k: 'entity', label: t('entity') }, { k: 'cur', label: t('cur') }, { k: 'revLC', label: t('revLC'), fmt: A.fmtK }, { k: 'rev', label: t('revenue'), fmt: A.fmtK }, { k: 'revC', label: cmpLbl() || t('cmp'), fmt: A.fmtK },
+        { k: 'varPct', label: t('varPct'), fmt: v => A.fmtPct(v), cls: v => v == null ? '' : v >= 0 ? 'pos' : 'neg' }, { k: 'ebitda', label: t('ebitda'), fmt: A.fmtK }, { k: 'margin', label: t('margin'), fmt: v => A.fmt(v, 1) }, { k: 'ebit', label: t('ebit'), fmt: A.fmtK }] });
+    },
+  } });
+})();
+
+</script></body></html>

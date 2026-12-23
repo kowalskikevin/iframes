@@ -1,0 +1,5 @@
+PnlLine;Description_EN;Description_FR;Order
+REV;Revenue;Chiffre d'affaires;1
+COGS;Cost of goods sold;Coût des ventes;2
+OPEX;Operating expenses;Charges d'exploitation;3
+DA;Depreciation and amortisation;Dotations aux amortissements;4

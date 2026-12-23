@@ -1,0 +1,1132 @@
+{
+ "contract": "board-framy/multiframe-contract@1",
+ "version": "0.28.1",
+ "csv": {
+  "separator": ";",
+  "decimal": ",",
+  "encoding": "UTF-8",
+  "header": true,
+  "monthFormat": "YYYYMM",
+  "acceptedOnRefresh": "separator ; , tab or |, decimal comma or point, UTF-8 or Windows-1252"
+ },
+ "files": {
+  "month.csv": {
+   "folder": "entities",
+   "entity": "Month",
+   "key": [
+    "Month"
+   ],
+   "columns": [
+    {
+     "name": "Month",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Quarter",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Year",
+     "type": "text",
+     "required": true
+    }
+   ],
+   "referenceRows": 24
+  },
+  "scenario.csv": {
+   "folder": "entities",
+   "entity": "Scenario",
+   "key": [
+    "Scenario"
+   ],
+   "columns": [
+    {
+     "name": "Scenario",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    }
+   ],
+   "referenceRows": 3
+  },
+  "currency.csv": {
+   "folder": "entities",
+   "entity": "Currency",
+   "key": [
+    "Currency"
+   ],
+   "columns": [
+    {
+     "name": "Currency",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    }
+   ],
+   "referenceRows": 3
+  },
+  "region.csv": {
+   "folder": "entities",
+   "entity": "Region",
+   "key": [
+    "Region"
+   ],
+   "columns": [
+    {
+     "name": "Region",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    }
+   ],
+   "referenceRows": 3
+  },
+  "country.csv": {
+   "folder": "entities",
+   "entity": "Country",
+   "key": [
+    "Country"
+   ],
+   "columns": [
+    {
+     "name": "Country",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Region",
+     "type": "ref:region.csv",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    }
+   ],
+   "referenceRows": 8
+  },
+  "city.csv": {
+   "folder": "entities",
+   "entity": "City",
+   "key": [
+    "City"
+   ],
+   "columns": [
+    {
+     "name": "City",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Country",
+     "type": "ref:country.csv",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Latitude",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Longitude",
+     "type": "num",
+     "required": true
+    }
+   ],
+   "referenceRows": 17
+  },
+  "legal_entity.csv": {
+   "folder": "entities",
+   "entity": "LegalEntity",
+   "key": [
+    "LegalEntity"
+   ],
+   "columns": [
+    {
+     "name": "LegalEntity",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Country",
+     "type": "ref:country.csv",
+     "required": true
+    },
+    {
+     "name": "Currency",
+     "type": "ref:currency.csv",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    }
+   ],
+   "referenceRows": 8
+  },
+  "site_type.csv": {
+   "folder": "entities",
+   "entity": "SiteType",
+   "key": [
+    "SiteType"
+   ],
+   "columns": [
+    {
+     "name": "SiteType",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    }
+   ],
+   "referenceRows": 3
+  },
+  "site.csv": {
+   "folder": "entities",
+   "entity": "Site",
+   "key": [
+    "Site"
+   ],
+   "columns": [
+    {
+     "name": "Site",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "SiteType",
+     "type": "ref:site_type.csv",
+     "required": true
+    },
+    {
+     "name": "City",
+     "type": "ref:city.csv",
+     "required": true
+    },
+    {
+     "name": "LegalEntity",
+     "type": "ref:legal_entity.csv",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Surface_m2",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Width_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Depth_m",
+     "type": "num",
+     "required": true
+    }
+   ],
+   "referenceRows": 24
+  },
+  "zone_type.csv": {
+   "folder": "entities",
+   "entity": "ZoneType",
+   "key": [
+    "ZoneType"
+   ],
+   "columns": [
+    {
+     "name": "ZoneType",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    }
+   ],
+   "referenceRows": 12
+  },
+  "zone.csv": {
+   "folder": "entities",
+   "entity": "Zone",
+   "key": [
+    "Zone"
+   ],
+   "columns": [
+    {
+     "name": "Zone",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Site",
+     "type": "ref:site.csv",
+     "required": true
+    },
+    {
+     "name": "ZoneType",
+     "type": "ref:zone_type.csv",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "X_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Y_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Width_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Depth_m",
+     "type": "num",
+     "required": true
+    }
+   ],
+   "referenceRows": 96
+  },
+  "asset_type.csv": {
+   "folder": "entities",
+   "entity": "AssetType",
+   "key": [
+    "AssetType"
+   ],
+   "columns": [
+    {
+     "name": "AssetType",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    }
+   ],
+   "referenceRows": 7
+  },
+  "category.csv": {
+   "folder": "entities",
+   "entity": "Category",
+   "key": [
+    "Category"
+   ],
+   "columns": [
+    {
+     "name": "Category",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    }
+   ],
+   "referenceRows": 6
+  },
+  "asset.csv": {
+   "folder": "entities",
+   "entity": "Asset",
+   "key": [
+    "Asset"
+   ],
+   "columns": [
+    {
+     "name": "Asset",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Zone",
+     "type": "ref:zone.csv",
+     "required": true
+    },
+    {
+     "name": "AssetType",
+     "type": "ref:asset_type.csv",
+     "required": true
+    },
+    {
+     "name": "Category",
+     "type": "ref:category.csv",
+     "required": false
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "X_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Y_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Z_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Width_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Depth_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Height_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Capacity",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "CapacityUnit",
+     "type": "text",
+     "required": true
+    }
+   ],
+   "referenceRows": 326
+  },
+  "product.csv": {
+   "folder": "entities",
+   "entity": "Product",
+   "key": [
+    "Product"
+   ],
+   "columns": [
+    {
+     "name": "Product",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Category",
+     "type": "ref:category.csv",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "UnitWeight_kg",
+     "type": "num",
+     "required": true
+    }
+   ],
+   "referenceRows": 18
+  },
+  "pnl_line.csv": {
+   "folder": "entities",
+   "entity": "PnlLine",
+   "key": [
+    "PnlLine"
+   ],
+   "columns": [
+    {
+     "name": "PnlLine",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Order",
+     "type": "int",
+     "required": true
+    }
+   ],
+   "referenceRows": 4
+  },
+  "account.csv": {
+   "folder": "entities",
+   "entity": "Account",
+   "key": [
+    "Account"
+   ],
+   "columns": [
+    {
+     "name": "Account",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "PnlLine",
+     "type": "ref:pnl_line.csv",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    }
+   ],
+   "referenceRows": 9
+  },
+  "indicator.csv": {
+   "folder": "entities",
+   "entity": "Indicator",
+   "key": [
+    "Indicator"
+   ],
+   "columns": [
+    {
+     "name": "Indicator",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Domain",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Unit",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Aggregation",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    }
+   ],
+   "referenceRows": 13
+  },
+  "lane.csv": {
+   "folder": "entities",
+   "entity": "Lane",
+   "key": [
+    "Lane"
+   ],
+   "columns": [
+    {
+     "name": "Lane",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "OriginSite",
+     "type": "ref:site.csv",
+     "required": true
+    },
+    {
+     "name": "DestinationSite",
+     "type": "ref:site.csv",
+     "required": true
+    },
+    {
+     "name": "Mode",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Distance_km",
+     "type": "num",
+     "required": true
+    }
+   ],
+   "referenceRows": 22
+  },
+  "carrier.csv": {
+   "folder": "entities",
+   "entity": "Carrier",
+   "key": [
+    "Carrier"
+   ],
+   "columns": [
+    {
+     "name": "Carrier",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    }
+   ],
+   "referenceRows": 5
+  },
+  "vehicle.csv": {
+   "folder": "entities",
+   "entity": "Vehicle",
+   "key": [
+    "Vehicle"
+   ],
+   "columns": [
+    {
+     "name": "Vehicle",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Mode",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Length_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Width_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Height_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "MaxPayload_kg",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "MaxPallets",
+     "type": "int",
+     "required": true
+    }
+   ],
+   "referenceRows": 4
+  },
+  "load_unit.csv": {
+   "folder": "entities",
+   "entity": "LoadUnit",
+   "key": [
+    "LoadUnit"
+   ],
+   "columns": [
+    {
+     "name": "LoadUnit",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Description_EN",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Description_FR",
+     "type": "text",
+     "required": true
+    },
+    {
+     "name": "Length_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Width_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Height_m",
+     "type": "num",
+     "required": true
+    }
+   ],
+   "referenceRows": 3
+  },
+  "finance.csv": {
+   "folder": "facts",
+   "entity": null,
+   "key": [
+    "Month",
+    "Scenario",
+    "Site",
+    "Account"
+   ],
+   "columns": [
+    {
+     "name": "Month",
+     "type": "ref:month.csv",
+     "required": true
+    },
+    {
+     "name": "Scenario",
+     "type": "ref:scenario.csv",
+     "required": true
+    },
+    {
+     "name": "Site",
+     "type": "ref:site.csv",
+     "required": true
+    },
+    {
+     "name": "Account",
+     "type": "ref:account.csv",
+     "required": true
+    },
+    {
+     "name": "Amount_LC",
+     "type": "num",
+     "required": true
+    }
+   ],
+   "referenceRows": 8256
+  },
+  "fx_rate.csv": {
+   "folder": "facts",
+   "entity": null,
+   "key": [
+    "Month",
+    "Scenario",
+    "Currency"
+   ],
+   "columns": [
+    {
+     "name": "Month",
+     "type": "ref:month.csv",
+     "required": true
+    },
+    {
+     "name": "Scenario",
+     "type": "ref:scenario.csv",
+     "required": true
+    },
+    {
+     "name": "Currency",
+     "type": "ref:currency.csv",
+     "required": true
+    },
+    {
+     "name": "Rate",
+     "type": "num",
+     "required": true
+    }
+   ],
+   "referenceRows": 144
+  },
+  "sales.csv": {
+   "folder": "facts",
+   "entity": null,
+   "key": [
+    "Month",
+    "Scenario",
+    "Site",
+    "Product"
+   ],
+   "columns": [
+    {
+     "name": "Month",
+     "type": "ref:month.csv",
+     "required": true
+    },
+    {
+     "name": "Scenario",
+     "type": "ref:scenario.csv",
+     "required": true
+    },
+    {
+     "name": "Site",
+     "type": "ref:site.csv",
+     "required": true
+    },
+    {
+     "name": "Product",
+     "type": "ref:product.csv",
+     "required": true
+    },
+    {
+     "name": "Volume",
+     "type": "num",
+     "required": true
+    }
+   ],
+   "referenceRows": 12096
+  },
+  "operations.csv": {
+   "folder": "facts",
+   "entity": null,
+   "key": [
+    "Month",
+    "Scenario",
+    "Asset",
+    "Indicator"
+   ],
+   "columns": [
+    {
+     "name": "Month",
+     "type": "ref:month.csv",
+     "required": true
+    },
+    {
+     "name": "Scenario",
+     "type": "ref:scenario.csv",
+     "required": true
+    },
+    {
+     "name": "Asset",
+     "type": "ref:asset.csv",
+     "required": true
+    },
+    {
+     "name": "Indicator",
+     "type": "ref:indicator.csv",
+     "required": true
+    },
+    {
+     "name": "Value",
+     "type": "num",
+     "required": true
+    }
+   ],
+   "referenceRows": 15480
+  },
+  "inventory.csv": {
+   "folder": "facts",
+   "entity": null,
+   "key": [
+    "Month",
+    "Scenario",
+    "Asset",
+    "Product"
+   ],
+   "columns": [
+    {
+     "name": "Month",
+     "type": "ref:month.csv",
+     "required": true
+    },
+    {
+     "name": "Scenario",
+     "type": "ref:scenario.csv",
+     "required": true
+    },
+    {
+     "name": "Asset",
+     "type": "ref:asset.csv",
+     "required": true
+    },
+    {
+     "name": "Product",
+     "type": "ref:product.csv",
+     "required": true
+    },
+    {
+     "name": "Qty",
+     "type": "num",
+     "required": true
+    }
+   ],
+   "referenceRows": 15372
+  },
+  "esg.csv": {
+   "folder": "facts",
+   "entity": null,
+   "key": [
+    "Month",
+    "Scenario",
+    "Site",
+    "Indicator"
+   ],
+   "columns": [
+    {
+     "name": "Month",
+     "type": "ref:month.csv",
+     "required": true
+    },
+    {
+     "name": "Scenario",
+     "type": "ref:scenario.csv",
+     "required": true
+    },
+    {
+     "name": "Site",
+     "type": "ref:site.csv",
+     "required": true
+    },
+    {
+     "name": "Indicator",
+     "type": "ref:indicator.csv",
+     "required": true
+    },
+    {
+     "name": "Value",
+     "type": "num",
+     "required": true
+    }
+   ],
+   "referenceRows": 5760
+  },
+  "shipment.csv": {
+   "folder": "facts",
+   "entity": null,
+   "key": [
+    "Shipment"
+   ],
+   "columns": [
+    {
+     "name": "Shipment",
+     "type": "key",
+     "required": true
+    },
+    {
+     "name": "Month",
+     "type": "ref:month.csv",
+     "required": true
+    },
+    {
+     "name": "Scenario",
+     "type": "ref:scenario.csv",
+     "required": true
+    },
+    {
+     "name": "Lane",
+     "type": "ref:lane.csv",
+     "required": true
+    },
+    {
+     "name": "Carrier",
+     "type": "ref:carrier.csv",
+     "required": true
+    },
+    {
+     "name": "Vehicle",
+     "type": "ref:vehicle.csv",
+     "required": true
+    },
+    {
+     "name": "Pallets",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "Weight_kg",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Volume_m3",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "CO2_kg",
+     "type": "num",
+     "required": true
+    }
+   ],
+   "referenceRows": 1092
+  },
+  "load_plan.csv": {
+   "folder": "facts",
+   "entity": null,
+   "key": [
+    "Shipment",
+    "Position"
+   ],
+   "columns": [
+    {
+     "name": "Shipment",
+     "type": "ref:shipment.csv",
+     "required": true
+    },
+    {
+     "name": "Position",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "LoadUnit",
+     "type": "ref:load_unit.csv",
+     "required": true
+    },
+    {
+     "name": "Product",
+     "type": "ref:product.csv",
+     "required": true
+    },
+    {
+     "name": "X_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Y_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Z_m",
+     "type": "num",
+     "required": true
+    },
+    {
+     "name": "Weight_kg",
+     "type": "num",
+     "required": true
+    }
+   ],
+   "referenceRows": 994
+  }
+ }
+}

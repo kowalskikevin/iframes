@@ -1,0 +1,13 @@
+ZoneType;Description_EN;Description_FR
+ENTRANCE;Entrance;Entrée
+SALES;Sales floor;Surface de vente
+CHECKOUT;Checkout;Caisses
+BACKROOM;Back room;Réserve magasin
+RECEIVING;Receiving;Réception
+PRODUCTION;Production;Production
+STORAGE;Storage;Stockage
+SHIPPING;Shipping;Expédition
+INBOUND;Inbound;Quais de réception
+RESERVE;Reserve;Réserve
+PICKING;Picking;Préparation
+OUTBOUND;Outbound;Quais d'expédition
