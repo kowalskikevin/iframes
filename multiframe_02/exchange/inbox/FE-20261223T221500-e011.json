@@ -1,0 +1,15 @@
+{
+ "entry": "FE-20261223T221500-e011",
+ "comment": "Test error: Closed month Nov.26, retest",
+ "rows": [
+  {
+   "store": "OSL",
+   "family": "HOME",
+   "month": "202611",
+   "scenario": "BU",
+   "salesLC": 1000.0,
+   "units": 10,
+   "costLC": 500.0
+  }
+ ]
+}
