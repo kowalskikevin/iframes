@@ -9478,7 +9478,9 @@ function bsySet(sc,s,f,mi,lc,u,cl){
   Object.keys(D.T).forEach(function(L){if(L==='Magasin')return;var c=L==='Format'?st.format:lvlCode(st,L),T=D.T[L]&&D.T[L][c]&&D.T[L][c][sc];if(!T)return;var k=mi-T.m0;if(k<0||k>=T.ca.length||T.ca[k]==null)return;
     T.ca[k]+=dca;T.u[k]+=du;T.mg[k]+=dca-dco;if(T.lc&&T.lc[k]!=null){T.lc[k]+=dlc;T.mlc[k]+=dml;}});
   return true;}
-function bsyApply(j){var n=0;(j&&j.rows||[]).forEach(function(r){var s=SIDX[r[0]],f=FIDX[r[1]],mi=mIndex(r[2]);if(s==null||f==null||mi<0||['BU','FC_CUSTOM'].indexOf(r[3])<0||!isNum(r[4])||!isNum(r[5])||!isNum(r[6]))return;if(bsySet(r[3],s,f,mi,r[4],r[5],r[6]))n++;});
+/* l'API Board renvoie les montants en texte ('11048.00') : conversion explicite, sinon la valeur est ignorée */
+function bsyNum(x){return typeof x==='string'&&x.trim()!==''?Number(x):x;}
+function bsyApply(j){var n=0;(j&&j.rows||[]).forEach(function(r){var s=SIDX[r[0]],f=FIDX[r[1]],mi=mIndex(r[2]),v=[r[4],r[5],r[6]].map(bsyNum);if(s==null||f==null||mi<0||['BU','FC_CUSTOM'].indexOf(r[3])<0||!v.every(isNum))return;if(bsySet(r[3],s,f,mi,v[0],v[1],v[2]))n++;});
   BSY.cells=n;BSY.liveAt=j&&j.updatedAt||null;if(n){plCacheReset();rebuildSim();}return n;}
 function bsyRefresh(fresh){return Promise.all([(fresh?bsyRead:bsyRaw)('live.json'),(fresh?bsyRead:bsyRaw)('status.json')]).then(function(a){bsyApply(a[0]);BSY.st=a[1];return a;});}
 /* à l'ouverture : API GitHub (valeurs fraîches), sinon fichier brut (jusqu'à 5 minutes de cache) si la limite horaire est atteinte */
