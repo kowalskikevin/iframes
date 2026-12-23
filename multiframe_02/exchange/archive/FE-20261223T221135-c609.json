@@ -1,0 +1,72 @@
+{
+ "entry": "FE-20261223T221135-c609",
+ "comment": "Benguela Centro, Feb 2027, Budget, +321 EUR",
+ "rows": [
+  {
+   "store": "BEN",
+   "family": "HOME",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 3435938.45,
+   "units": 1130,
+   "costLC": 2254793.74
+  },
+  {
+   "store": "BEN",
+   "family": "LESS",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 2210704.99,
+   "units": 781,
+   "costLC": 1560902.05
+  },
+  {
+   "store": "BEN",
+   "family": "PAP",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 952706.51,
+   "units": 629,
+   "costLC": 711389.79
+  },
+  {
+   "store": "BEN",
+   "family": "SKIN",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 2145724.99,
+   "units": 936,
+   "costLC": 1273472.89
+  },
+  {
+   "store": "BEN",
+   "family": "HAIR",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 1434624.45,
+   "units": 684,
+   "costLC": 859086.57
+  },
+  {
+   "store": "BEN",
+   "family": "DEO",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 1786067.72,
+   "units": 851,
+   "costLC": 1214343.48
+  },
+  {
+   "store": "BEN",
+   "family": "BAIN",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 1268314.13,
+   "units": 670,
+   "costLC": 847766.68
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "1f929454046f9a9c0704e44012dca7f56f1356dc",
+ "status": "Loaded"
+}
