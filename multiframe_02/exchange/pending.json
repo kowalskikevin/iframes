@@ -1,13 +1,13 @@
 [
  {
-  "entry": "FE-20261223T220800-e008",
+  "entry": "FE-20261223T220900-e009",
   "user": "kowalskikevin",
   "enteredAt": "2026-12-23 21:46:53",
   "source": "Board Framy frame (GitHub)",
-  "comment": "Test error: Unknown store",
+  "comment": "Test error: Unknown family",
   "commit": "c4a292024105e146a51721eff5a4c6ebcdd0b47b",
-  "store": "ZZZ",
-  "family": "HOME",
+  "store": "OSL",
+  "family": "ZZZ",
   "month": "202705",
   "scenario": "BU",
   "salesLC": 1000,
@@ -17,11 +17,11 @@
   "rows": 2
  },
  {
-  "entry": "FE-20261223T220800-e008",
+  "entry": "FE-20261223T220900-e009",
   "user": "kowalskikevin",
   "enteredAt": "2026-12-23 21:46:53",
   "source": "Board Framy frame (GitHub)",
-  "comment": "Test error: Unknown store",
+  "comment": "Test error: Unknown family",
   "commit": "c4a292024105e146a51721eff5a4c6ebcdd0b47b",
   "store": "OSL",
   "family": "HOME",
