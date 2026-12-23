@@ -75,6 +75,7 @@ jobs:
           };
           const query = async q => { const j = await board('GET', '/query/' + q), c = (j.columns || []).map(x => String(x).trim()); return (j.data || []).map(d => Array.isArray(d) ? Object.fromEntries(c.map((k, i) => [k, d[i]])) : d); };
           const get = (o, k) => { const f = Object.keys(o).find(x => x.toLowerCase().replace(/[ _]/g, '') === k.toLowerCase().replace(/[ _]/g, '')); return f == null ? null : o[f]; };
+          const num = v => v == null || v === '' ? null : Number(v); // the Board API returns numbers as text
           const run = async () => {
             const { sessionId } = await board('POST', '/procedure/Execute/' + encodeURIComponent(PROC));
             await wait(10);
@@ -117,7 +118,7 @@ jobs:
             console.log(id, res.status); put(res);
           }
           try {
-            const rows = (await query('Frame_Live_Values')).map(r => [get(r, 'Store'), get(r, 'Family'), String(get(r, 'Month')), get(r, 'Scenario'), get(r, 'salesLC'), get(r, 'units'), get(r, 'costLC')]);
+            const rows = (await query('Frame_Live_Values')).map(r => [get(r, 'Store'), get(r, 'Family'), String(get(r, 'Month')), get(r, 'Scenario'), num(get(r, 'salesLC')), num(get(r, 'units')), num(get(r, 'costLC'))]);
             await write('live.json', { updatedAt: now(), columns: ['store', 'family', 'month', 'scenario', 'salesLC', 'units', 'costLC'], rows }, 'Exchange: live values');
             console.log('live values', rows.length); st.liveAt = now();
             // Entries typed in Board: listed for the frame without the name of the user (public repository); the name stays in the Board audit.
