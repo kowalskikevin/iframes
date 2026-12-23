@@ -13,25 +13,44 @@ function addCheck(title, value, state) {
   document.getElementById("checks").append(dt, dd);
 }
 
-// Une valeur reçue mais inconnue n'élargit jamais le périmètre : aucune donnée n'est affichée.
+// Board envoie la sélection sous forme de texte : "FR", "FR, DE", "All" si tous les membres
+// sont sélectionnés, ou un ratio comme "12/84" si la limite d'affichage de la formule est dépassée.
+// Une valeur inconnue n'élargit jamais le périmètre.
 function applyFilter(rows, filter, received) {
   if (received === null) {
     addCheck(filter.title, "Aucun paramètre : tous les membres du fichier");
     return rows;
   }
   const value = received.trim();
-  const byCode = rows.filter(r => r[filter.code] === value);
-  if (byCode.length) {
-    addCheck(filter.title, value + " (code reconnu)", "ok");
-    return byCode;
+  if (value.toLowerCase() === "all") {
+    addCheck(filter.title, value + " (tous les membres du fichier)", "ok");
+    return rows;
   }
-  const byLabel = filter.label ? rows.filter(r => r[filter.label] === value) : [];
-  if (byLabel.length) {
-    addCheck(filter.title, value + " (libellé reconnu, code " + byLabel[0][filter.code] + ")", "ok");
-    return byLabel;
+  if (/^\d+\s*\/\s*\d+$/.test(value)) {
+    addCheck(filter.title, value + " (Board envoie un nombre de membres et non leurs codes, aucune donnée affichée)", "ko");
+    return [];
   }
-  addCheck(filter.title, (value || "valeur vide") + " (inconnu, aucune donnée affichée)", "ko");
-  return [];
+  const match = item => {
+    const byCode = rows.filter(r => r[filter.code] === item);
+    return byCode.length || !filter.label ? byCode : rows.filter(r => r[filter.label] === item);
+  };
+  // La valeur entière est essayée d'abord, au cas où un libellé contiendrait une virgule.
+  const items = match(value).length ? [value] : [...new Set(value.split(",").map(v => v.trim()).filter(Boolean))];
+  const found = [], codes = [], unknown = [];
+  for (const item of items) {
+    const matched = match(item);
+    if (!matched.length) { unknown.push(item); continue; }
+    found.push(...matched);
+    codes.push(matched[0][filter.code] === item ? item : item + " = " + matched[0][filter.code]);
+  }
+  if (!codes.length) {
+    addCheck(filter.title, (value || "valeur vide") + " (inconnu, aucune donnée affichée)", "ko");
+  } else if (unknown.length) {
+    addCheck(filter.title, codes.join(", ") + " (reconnu) ; sans donnée dans le fichier : " + unknown.join(", "), "ko");
+  } else {
+    addCheck(filter.title, codes.join(", ") + (codes.length > 1 ? " (" + codes.length + " membres reconnus)" : " (reconnu)"), "ok");
+  }
+  return found;
 }
 
 function showRows(rows) {
