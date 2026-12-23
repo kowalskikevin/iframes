@@ -1,0 +1,18 @@
+{
+ "entry": "FE-20261223T222200-e012",
+ "comment": "Test error: Closed month Nov.26, second retest",
+ "rows": [
+  {
+   "store": "OSL",
+   "family": "HOME",
+   "month": "202611",
+   "scenario": "BU",
+   "salesLC": 1000,
+   "units": 10,
+   "costLC": 500
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "c7081c2819c2879b948aacabc5a6934bbf579dab",
+ "status": "Rejected: missing or closed"
+}
