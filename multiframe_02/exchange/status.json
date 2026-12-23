@@ -1,6 +1,51 @@
 {
- "updatedAt": "2026-12-23T22:11:07Z",
+ "updatedAt": "2026-12-23T22:15:23Z",
  "entries": [
+  {
+   "entry": "FE-20261223T221500-e011",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51450467919",
+   "user": "kowalskikevin",
+   "commit": "1f929454046f9a9c0704e44012dca7f56f1356dc",
+   "enteredAt": "2026-12-23 22:12:15",
+   "comment": "Test error: Closed month Nov.26, retest",
+   "status": "Error: Board did not return the entry"
+  },
+  {
+   "entry": "FE-20261223T221138-7ruz",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51450467919",
+   "user": "kowalskikevin",
+   "commit": "1f929454046f9a9c0704e44012dca7f56f1356dc",
+   "enteredAt": "2026-12-23 22:12:15",
+   "comment": "Albuquerque Nob Hill, Jan 2027, Budget, +4000 EUR",
+   "status": "Loaded",
+   "loadedAt": "23/12/2026 23:13:17",
+   "rowsSent": "7",
+   "rowsLoaded": "7"
+  },
+  {
+   "entry": "FE-20261223T221137-hg26",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51450467919",
+   "user": "kowalskikevin",
+   "commit": "1f929454046f9a9c0704e44012dca7f56f1356dc",
+   "enteredAt": "2026-12-23 22:12:15",
+   "comment": "Cayenne Centre, Apr 2027, Budget, -21 EUR",
+   "status": "Loaded",
+   "loadedAt": "23/12/2026 23:13:03",
+   "rowsSent": "7",
+   "rowsLoaded": "7"
+  },
+  {
+   "entry": "FE-20261223T221135-c609",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51450467919",
+   "user": "kowalskikevin",
+   "commit": "1f929454046f9a9c0704e44012dca7f56f1356dc",
+   "enteredAt": "2026-12-23 22:12:15",
+   "comment": "Benguela Centro, Feb 2027, Budget, +321 EUR",
+   "status": "Loaded",
+   "loadedAt": "23/12/2026 23:12:48",
+   "rowsSent": "7",
+   "rowsLoaded": "7"
+  },
   {
    "entry": "BE-23122026-231047",
    "user": "Board user",
@@ -884,5 +929,5 @@
    "rowsLoaded": "7"
   }
  ],
- "liveAt": "2026-12-23T22:11:06Z"
+ "liveAt": "2026-12-23T22:15:25Z"
 }
