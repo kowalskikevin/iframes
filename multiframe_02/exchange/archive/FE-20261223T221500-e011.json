@@ -1,0 +1,18 @@
+{
+ "entry": "FE-20261223T221500-e011",
+ "comment": "Test error: Closed month Nov.26, retest",
+ "rows": [
+  {
+   "store": "OSL",
+   "family": "HOME",
+   "month": "202611",
+   "scenario": "BU",
+   "salesLC": 1000,
+   "units": 10,
+   "costLC": 500
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "1f929454046f9a9c0704e44012dca7f56f1356dc",
+ "status": "Error: Board did not return the entry"
+}
