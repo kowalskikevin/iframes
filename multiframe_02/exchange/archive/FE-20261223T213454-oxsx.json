@@ -1,0 +1,81 @@
+{
+ "entry": "FE-20261223T213454-oxsx",
+ "comment": "Stockholm Drottninggatan, Jul 2027, Budget, +100 EUR",
+ "rows": [
+  {
+   "store": "STO",
+   "family": "HOME",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 435169.32,
+   "units": 5503,
+   "costLC": 297591.05
+  },
+  {
+   "store": "STO",
+   "family": "LESS",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 260772.48,
+   "units": 3482,
+   "costLC": 182340.99
+  },
+  {
+   "store": "STO",
+   "family": "PAP",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 170162.84,
+   "units": 4547,
+   "costLC": 128584.09
+  },
+  {
+   "store": "STO",
+   "family": "SKIN",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 196031.28,
+   "units": 3498,
+   "costLC": 120682.51
+  },
+  {
+   "store": "STO",
+   "family": "HAIR",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 134065.96,
+   "units": 2578,
+   "costLC": 81694.74
+  },
+  {
+   "store": "STO",
+   "family": "DEO",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 184246.28,
+   "units": 3421,
+   "costLC": 124156.51
+  },
+  {
+   "store": "STO",
+   "family": "BAIN",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 131216.52,
+   "units": 2713,
+   "costLC": 85988.98
+  },
+  {
+   "store": "STO",
+   "family": "RAS",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 55515.32,
+   "units": 901,
+   "costLC": 34400.27
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "8c64d228f764f0205d1881ccc5cebd80bd2412dc",
+ "status": "Loaded"
+}
