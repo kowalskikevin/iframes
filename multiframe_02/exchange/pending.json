@@ -1,14 +1,14 @@
 [
  {
-  "entry": "FE-20261223T220900-e009",
+  "entry": "FE-20261223T221000-e010",
   "user": "kowalskikevin",
   "enteredAt": "2026-12-23 21:46:53",
   "source": "Board Framy frame (GitHub)",
-  "comment": "Test error: Unknown family",
+  "comment": "Test error: Month outside the Data Model",
   "commit": "c4a292024105e146a51721eff5a4c6ebcdd0b47b",
   "store": "OSL",
-  "family": "ZZZ",
-  "month": "202705",
+  "family": "HOME",
+  "month": "203105",
   "scenario": "BU",
   "salesLC": 1000,
   "units": 10,
@@ -17,11 +17,11 @@
   "rows": 2
  },
  {
-  "entry": "FE-20261223T220900-e009",
+  "entry": "FE-20261223T221000-e010",
   "user": "kowalskikevin",
   "enteredAt": "2026-12-23 21:46:53",
   "source": "Board Framy frame (GitHub)",
-  "comment": "Test error: Unknown family",
+  "comment": "Test error: Month outside the Data Model",
   "commit": "c4a292024105e146a51721eff5a4c6ebcdd0b47b",
   "store": "OSL",
   "family": "HOME",
