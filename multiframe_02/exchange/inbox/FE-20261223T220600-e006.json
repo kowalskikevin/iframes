@@ -1,0 +1,15 @@
+{
+ "entry": "FE-20261223T220600-e006",
+ "comment": "Test error: Month 13",
+ "rows": [
+  {
+   "store": "OSL",
+   "family": "HOME",
+   "month": "202713",
+   "scenario": "BU",
+   "salesLC": 1000.0,
+   "units": 10,
+   "costLC": 500.0
+  }
+ ]
+}

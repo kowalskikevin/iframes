@@ -1,0 +1,15 @@
+{
+ "entry": "FE-20261223T220100-e001",
+ "comment": "Test error: Entry on Actual",
+ "rows": [
+  {
+   "store": "OSL",
+   "family": "HOME",
+   "month": "202705",
+   "scenario": "AC",
+   "salesLC": 1000.0,
+   "units": 10,
+   "costLC": 500.0
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "entry": "FE-20261223T225900-zzzz",
+ "comment": "Test error: Entry code different from the file name",
+ "rows": [
+  {
+   "store": "OSL",
+   "family": "HOME",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 1000.0,
+   "units": 10,
+   "costLC": 500.0
+  }
+ ]
+}

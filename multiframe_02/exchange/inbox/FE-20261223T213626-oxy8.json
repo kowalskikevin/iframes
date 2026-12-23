@@ -1,0 +1,33 @@
+{
+ "entry": "FE-20261223T213626-oxy8",
+ "comment": "Rotterdam Zuid, May 2027, Budget, -3 EUR",
+ "rows": [
+  {
+   "store": "RTM",
+   "family": "HOME",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 17209,
+   "units": 2815,
+   "costLC": 11515
+  },
+  {
+   "store": "RTM",
+   "family": "LESS",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 13080,
+   "units": 2306,
+   "costLC": 8941
+  },
+  {
+   "store": "RTM",
+   "family": "SKIN",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 8342,
+   "units": 1842,
+   "costLC": 5001
+  }
+ ]
+}
