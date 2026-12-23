@@ -1,0 +1,15 @@
+:root { --ink: #1d2733; --muted: #5a6675; --line: #d5dbe2; --ok: #1c6b45; --ko: #a32020; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px; font: 15px/1.45 "Segoe UI", system-ui, sans-serif; color: var(--ink); background: #fff; }
+h1 { font-size: 20px; margin: 0; }
+h2 { font-size: 16px; margin: 24px 0 8px; }
+header p { margin: 2px 0 0; color: var(--muted); }
+dl { display: grid; grid-template-columns: minmax(130px, 220px) 1fr; gap: 6px 16px; margin: 0; }
+dt { color: var(--muted); }
+dd { margin: 0; overflow-wrap: anywhere; }
+.ok { color: var(--ok); }
+.ko { color: var(--ko); }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; max-width: 720px; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--line); }
+.num { text-align: right; font-variant-numeric: tabular-nums; }

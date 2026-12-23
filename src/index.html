@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page de test Web Viewer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Page de test Web Viewer</h1>
+  <p>Données entièrement fictives. Version 0.1.0</p>
+</header>
+<main>
+  <section aria-labelledby="t-checks">
+    <h2 id="t-checks">Contrôles</h2>
+    <dl id="checks"></dl>
+  </section>
+  <section aria-labelledby="t-data">
+    <h2 id="t-data">Ventes par marché et scénario, en EUR</h2>
+    <p id="message" role="status">Chargement du CSV</p>
+    <div class="scroll"><table id="table" hidden>
+      <thead><tr><th scope="col">Marché</th><th scope="col">Mois</th><th scope="col">Scénario</th><th scope="col" class="num">Ventes</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+</main>
+<script src="adapter.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
