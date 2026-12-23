@@ -1,0 +1,69 @@
+{
+ "entry": "FE-20261223T212529-lqf7",
+ "comment": "Aarhus Strøget, Jan 2027, Budget, +100000 EUR, Test humain par KKOW",
+ "rows": [
+  {
+   "store": "AAR",
+   "family": "HOME",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 284618.86,
+   "units": 5419,
+   "costLC": 190186.66
+  },
+  {
+   "store": "AAR",
+   "family": "LESS",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 181679.38,
+   "units": 3593,
+   "costLC": 126475.29
+  },
+  {
+   "store": "AAR",
+   "family": "PAP",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 59696.29,
+   "units": 2319,
+   "costLC": 43234.35
+  },
+  {
+   "store": "AAR",
+   "family": "SKIN",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 130526.76,
+   "units": 3262,
+   "costLC": 74266.73
+  },
+  {
+   "store": "AAR",
+   "family": "HAIR",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 110766.44,
+   "units": 3010,
+   "costLC": 70456.1
+  },
+  {
+   "store": "AAR",
+   "family": "DEO",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 119788.43,
+   "units": 3323,
+   "costLC": 76666.34
+  },
+  {
+   "store": "AAR",
+   "family": "BAIN",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 86339.44,
+   "units": 2693,
+   "costLC": 57111.57
+  }
+ ]
+}
