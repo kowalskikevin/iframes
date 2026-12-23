@@ -1,0 +1,873 @@
+{
+ "entry": "FE-20261223T213437-tkpm",
+ "comment": "Hà Nội Hoàn Kiếm, Year 2027, Budget, +1200 EUR",
+ "rows": [
+  {
+   "store": "HAN",
+   "family": "HOME",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 151193466.38,
+   "units": 2519,
+   "costLC": 98770112.59
+  },
+  {
+   "store": "HAN",
+   "family": "LESS",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 121666707.71,
+   "units": 2178,
+   "costLC": 87265283.66
+  },
+  {
+   "store": "HAN",
+   "family": "PAP",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 82237964.16,
+   "units": 2938,
+   "costLC": 59206593.1
+  },
+  {
+   "store": "HAN",
+   "family": "SKIN",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 73311665.22,
+   "units": 1683,
+   "costLC": 41704545.64
+  },
+  {
+   "store": "HAN",
+   "family": "HAIR",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 58023493.42,
+   "units": 1519,
+   "costLC": 35817286.67
+  },
+  {
+   "store": "HAN",
+   "family": "DEO",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 52963664.42,
+   "units": 1331,
+   "costLC": 34119933.79
+  },
+  {
+   "store": "HAN",
+   "family": "BAIN",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 48509144.48,
+   "units": 1350,
+   "costLC": 31908540.12
+  },
+  {
+   "store": "HAN",
+   "family": "RAS",
+   "month": "202701",
+   "scenario": "BU",
+   "salesLC": 22845546.74,
+   "units": 517,
+   "costLC": 13680852.58
+  },
+  {
+   "store": "HAN",
+   "family": "HOME",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 151253967.38,
+   "units": 2594,
+   "costLC": 100568701.05
+  },
+  {
+   "store": "HAN",
+   "family": "LESS",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 121116896.71,
+   "units": 2178,
+   "costLC": 86332037.24
+  },
+  {
+   "store": "HAN",
+   "family": "PAP",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 80916996.16,
+   "units": 2856,
+   "costLC": 58978012.59
+  },
+  {
+   "store": "HAN",
+   "family": "SKIN",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 73984627.22,
+   "units": 1700,
+   "costLC": 41876613.42
+  },
+  {
+   "store": "HAN",
+   "family": "HAIR",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 58048964.42,
+   "units": 1458,
+   "costLC": 35107975.11
+  },
+  {
+   "store": "HAN",
+   "family": "DEO",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 52351856.48,
+   "units": 1277,
+   "costLC": 33494802.61
+  },
+  {
+   "store": "HAN",
+   "family": "BAIN",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 48700653.48,
+   "units": 1420,
+   "costLC": 32319345.84
+  },
+  {
+   "store": "HAN",
+   "family": "RAS",
+   "month": "202702",
+   "scenario": "BU",
+   "salesLC": 22946625.74,
+   "units": 501,
+   "costLC": 13375024.78
+  },
+  {
+   "store": "HAN",
+   "family": "HOME",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 178945671.12,
+   "units": 3093,
+   "costLC": 125369122.41
+  },
+  {
+   "store": "HAN",
+   "family": "LESS",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 114362412.77,
+   "units": 2100,
+   "costLC": 80698327.09
+  },
+  {
+   "store": "HAN",
+   "family": "PAP",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 77638694.16,
+   "units": 2651,
+   "costLC": 56379590.92
+  },
+  {
+   "store": "HAN",
+   "family": "SKIN",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 73822045.22,
+   "units": 1682,
+   "costLC": 42480599.29
+  },
+  {
+   "store": "HAN",
+   "family": "HAIR",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 58518014.42,
+   "units": 1513,
+   "costLC": 35832215.53
+  },
+  {
+   "store": "HAN",
+   "family": "DEO",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 52989599.42,
+   "units": 1313,
+   "costLC": 33854394.04
+  },
+  {
+   "store": "HAN",
+   "family": "BAIN",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 48890062.48,
+   "units": 1409,
+   "costLC": 32184067.03
+  },
+  {
+   "store": "HAN",
+   "family": "RAS",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 22914388.74,
+   "units": 527,
+   "costLC": 13421111.58
+  },
+  {
+   "store": "HAN",
+   "family": "HOME",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 178910403.12,
+   "units": 2981,
+   "costLC": 123995426.08
+  },
+  {
+   "store": "HAN",
+   "family": "LESS",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 113931119.84,
+   "units": 2042,
+   "costLC": 80880357.17
+  },
+  {
+   "store": "HAN",
+   "family": "PAP",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 78378235.16,
+   "units": 2771,
+   "costLC": 57584210.52
+  },
+  {
+   "store": "HAN",
+   "family": "SKIN",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 73775424.22,
+   "units": 1716,
+   "costLC": 41714218.94
+  },
+  {
+   "store": "HAN",
+   "family": "HAIR",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 57822435.42,
+   "units": 1442,
+   "costLC": 35048412.23
+  },
+  {
+   "store": "HAN",
+   "family": "DEO",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 52255289.48,
+   "units": 1341,
+   "costLC": 33845523.61
+  },
+  {
+   "store": "HAN",
+   "family": "BAIN",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 48903959.48,
+   "units": 1369,
+   "costLC": 32670533.36
+  },
+  {
+   "store": "HAN",
+   "family": "RAS",
+   "month": "202704",
+   "scenario": "BU",
+   "salesLC": 22863093.74,
+   "units": 526,
+   "costLC": 13359489.52
+  },
+  {
+   "store": "HAN",
+   "family": "HOME",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 151049703.45,
+   "units": 2514,
+   "costLC": 98592358.76
+  },
+  {
+   "store": "HAN",
+   "family": "LESS",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 114246736.77,
+   "units": 2158,
+   "costLC": 81720090
+  },
+  {
+   "store": "HAN",
+   "family": "PAP",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 78496573.16,
+   "units": 2726,
+   "costLC": 56816482.57
+  },
+  {
+   "store": "HAN",
+   "family": "SKIN",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 73391875.22,
+   "units": 1741,
+   "costLC": 41723710.99
+  },
+  {
+   "store": "HAN",
+   "family": "HAIR",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 58468149.42,
+   "units": 1489,
+   "costLC": 35321988.53
+  },
+  {
+   "store": "HAN",
+   "family": "DEO",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 52897287.42,
+   "units": 1291,
+   "costLC": 33966717.75
+  },
+  {
+   "store": "HAN",
+   "family": "BAIN",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 48794695.48,
+   "units": 1395,
+   "costLC": 32275731.12
+  },
+  {
+   "store": "HAN",
+   "family": "RAS",
+   "month": "202705",
+   "scenario": "BU",
+   "salesLC": 22873036.74,
+   "units": 499,
+   "costLC": 13678849.54
+  },
+  {
+   "store": "HAN",
+   "family": "HOME",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 142797359.51,
+   "units": 2484,
+   "costLC": 94517091.73
+  },
+  {
+   "store": "HAN",
+   "family": "LESS",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 112171812.84,
+   "units": 2081,
+   "costLC": 80144430.73
+  },
+  {
+   "store": "HAN",
+   "family": "PAP",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 72531305.22,
+   "units": 2478,
+   "costLC": 52909856.74
+  },
+  {
+   "store": "HAN",
+   "family": "SKIN",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 87195318.09,
+   "units": 1996,
+   "costLC": 53121082.62
+  },
+  {
+   "store": "HAN",
+   "family": "HAIR",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 64863763.35,
+   "units": 1619,
+   "costLC": 39738698.68
+  },
+  {
+   "store": "HAN",
+   "family": "DEO",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 65957073.29,
+   "units": 1694,
+   "costLC": 44572361.39
+  },
+  {
+   "store": "HAN",
+   "family": "BAIN",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 52710811.42,
+   "units": 1474,
+   "costLC": 35026841.27
+  },
+  {
+   "store": "HAN",
+   "family": "RAS",
+   "month": "202706",
+   "scenario": "BU",
+   "salesLC": 27884490.74,
+   "units": 622,
+   "costLC": 16465959.89
+  },
+  {
+   "store": "HAN",
+   "family": "HOME",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 141773853.51,
+   "units": 2415,
+   "costLC": 94081163.34
+  },
+  {
+   "store": "HAN",
+   "family": "LESS",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 112917773.84,
+   "units": 2024,
+   "costLC": 80951337.39
+  },
+  {
+   "store": "HAN",
+   "family": "PAP",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 73785855.22,
+   "units": 2620,
+   "costLC": 53879545
+  },
+  {
+   "store": "HAN",
+   "family": "SKIN",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 86353343.09,
+   "units": 1982,
+   "costLC": 52705637.41
+  },
+  {
+   "store": "HAN",
+   "family": "HAIR",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 65711250.29,
+   "units": 1699,
+   "costLC": 40457779.33
+  },
+  {
+   "store": "HAN",
+   "family": "DEO",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 65356676.29,
+   "units": 1688,
+   "costLC": 44132366.6
+  },
+  {
+   "store": "HAN",
+   "family": "BAIN",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 53365226.42,
+   "units": 1505,
+   "costLC": 35102272.94
+  },
+  {
+   "store": "HAN",
+   "family": "RAS",
+   "month": "202707",
+   "scenario": "BU",
+   "salesLC": 21270522.81,
+   "units": 490,
+   "costLC": 12402052.01
+  },
+  {
+   "store": "HAN",
+   "family": "HOME",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 142144690.51,
+   "units": 2502,
+   "costLC": 93643076.36
+  },
+  {
+   "store": "HAN",
+   "family": "LESS",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 111462273.84,
+   "units": 2052,
+   "costLC": 79095638.75
+  },
+  {
+   "store": "HAN",
+   "family": "PAP",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 72623006.22,
+   "units": 2470,
+   "costLC": 53471498.35
+  },
+  {
+   "store": "HAN",
+   "family": "SKIN",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 87449700.09,
+   "units": 2047,
+   "costLC": 53341743.86
+  },
+  {
+   "store": "HAN",
+   "family": "HAIR",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 64844343.35,
+   "units": 1621,
+   "costLC": 40098965.1
+  },
+  {
+   "store": "HAN",
+   "family": "DEO",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 64758795.35,
+   "units": 1590,
+   "costLC": 43474510.89
+  },
+  {
+   "store": "HAN",
+   "family": "BAIN",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 53027915.42,
+   "units": 1504,
+   "costLC": 35633397.65
+  },
+  {
+   "store": "HAN",
+   "family": "RAS",
+   "month": "202708",
+   "scenario": "BU",
+   "salesLC": 21303184.81,
+   "units": 477,
+   "costLC": 12777390.13
+  },
+  {
+   "store": "HAN",
+   "family": "HOME",
+   "month": "202709",
+   "scenario": "BU",
+   "salesLC": 154141735.38,
+   "units": 2655,
+   "costLC": 101193355.36
+  },
+  {
+   "store": "HAN",
+   "family": "LESS",
+   "month": "202709",
+   "scenario": "BU",
+   "salesLC": 116458956.77,
+   "units": 2135,
+   "costLC": 83483126.83
+  },
+  {
+   "store": "HAN",
+   "family": "PAP",
+   "month": "202709",
+   "scenario": "BU",
+   "salesLC": 72812488.22,
+   "units": 2499,
+   "costLC": 53197860.66
+  },
+  {
+   "store": "HAN",
+   "family": "SKIN",
+   "month": "202709",
+   "scenario": "BU",
+   "salesLC": 69756387.29,
+   "units": 1609,
+   "costLC": 39728585.39
+  },
+  {
+   "store": "HAN",
+   "family": "HAIR",
+   "month": "202709",
+   "scenario": "BU",
+   "salesLC": 60023630.35,
+   "units": 1551,
+   "costLC": 36603652.11
+  },
+  {
+   "store": "HAN",
+   "family": "DEO",
+   "month": "202709",
+   "scenario": "BU",
+   "salesLC": 49374598.48,
+   "units": 1205,
+   "costLC": 31952720.66
+  },
+  {
+   "store": "HAN",
+   "family": "BAIN",
+   "month": "202709",
+   "scenario": "BU",
+   "salesLC": 45551094.55,
+   "units": 1272,
+   "costLC": 29978748.27
+  },
+  {
+   "store": "HAN",
+   "family": "RAS",
+   "month": "202709",
+   "scenario": "BU",
+   "salesLC": 21396107.81,
+   "units": 485,
+   "costLC": 12644011.74
+  },
+  {
+   "store": "HAN",
+   "family": "HOME",
+   "month": "202710",
+   "scenario": "BU",
+   "salesLC": 153030658.38,
+   "units": 2644,
+   "costLC": 100782873.25
+  },
+  {
+   "store": "HAN",
+   "family": "LESS",
+   "month": "202710",
+   "scenario": "BU",
+   "salesLC": 114331488.77,
+   "units": 2099,
+   "costLC": 81886130.51
+  },
+  {
+   "store": "HAN",
+   "family": "PAP",
+   "month": "202710",
+   "scenario": "BU",
+   "salesLC": 77747418.16,
+   "units": 2652,
+   "costLC": 56573484.84
+  },
+  {
+   "store": "HAN",
+   "family": "SKIN",
+   "month": "202710",
+   "scenario": "BU",
+   "salesLC": 73775198.22,
+   "units": 1770,
+   "costLC": 41781468.54
+  },
+  {
+   "store": "HAN",
+   "family": "HAIR",
+   "month": "202710",
+   "scenario": "BU",
+   "salesLC": 57926824.42,
+   "units": 1522,
+   "costLC": 35313177.18
+  },
+  {
+   "store": "HAN",
+   "family": "DEO",
+   "month": "202710",
+   "scenario": "BU",
+   "salesLC": 52426845.48,
+   "units": 1347,
+   "costLC": 34313322.32
+  },
+  {
+   "store": "HAN",
+   "family": "BAIN",
+   "month": "202710",
+   "scenario": "BU",
+   "salesLC": 48837210.48,
+   "units": 1365,
+   "costLC": 32817861.01
+  },
+  {
+   "store": "HAN",
+   "family": "RAS",
+   "month": "202710",
+   "scenario": "BU",
+   "salesLC": 22657561.74,
+   "units": 494,
+   "costLC": 13445881.03
+  },
+  {
+   "store": "HAN",
+   "family": "HOME",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 151930234.38,
+   "units": 2683,
+   "costLC": 99814681.08
+  },
+  {
+   "store": "HAN",
+   "family": "LESS",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 114213448.77,
+   "units": 2046,
+   "costLC": 82202940.3
+  },
+  {
+   "store": "HAN",
+   "family": "PAP",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 77388672.16,
+   "units": 2649,
+   "costLC": 56453120.81
+  },
+  {
+   "store": "HAN",
+   "family": "SKIN",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 73384240.22,
+   "units": 1757,
+   "costLC": 41574054.37
+  },
+  {
+   "store": "HAN",
+   "family": "HAIR",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 58656535.42,
+   "units": 1491,
+   "costLC": 36230285.78
+  },
+  {
+   "store": "HAN",
+   "family": "DEO",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 52579486.48,
+   "units": 1358,
+   "costLC": 33683992.39
+  },
+  {
+   "store": "HAN",
+   "family": "BAIN",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 49014589.48,
+   "units": 1390,
+   "costLC": 32295659.83
+  },
+  {
+   "store": "HAN",
+   "family": "RAS",
+   "month": "202711",
+   "scenario": "BU",
+   "salesLC": 22713272.74,
+   "units": 503,
+   "costLC": 13250976.55
+  },
+  {
+   "store": "HAN",
+   "family": "HOME",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 153639222.38,
+   "units": 2630,
+   "costLC": 101553682.19
+  },
+  {
+   "store": "HAN",
+   "family": "LESS",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 121209230.71,
+   "units": 2194,
+   "costLC": 86382023.41
+  },
+  {
+   "store": "HAN",
+   "family": "PAP",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 81105791.16,
+   "units": 2820,
+   "costLC": 59699253.16
+  },
+  {
+   "store": "HAN",
+   "family": "SKIN",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 92426494.03,
+   "units": 2187,
+   "costLC": 54859707.38
+  },
+  {
+   "store": "HAN",
+   "family": "HAIR",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 69159473.29,
+   "units": 1747,
+   "costLC": 43770878.46
+  },
+  {
+   "store": "HAN",
+   "family": "DEO",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 52797451.42,
+   "units": 1345,
+   "costLC": 33849551.54
+  },
+  {
+   "store": "HAN",
+   "family": "BAIN",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 56627235.42,
+   "units": 1582,
+   "costLC": 38877282.98
+  },
+  {
+   "store": "HAN",
+   "family": "RAS",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 29565580.68,
+   "units": 682,
+   "costLC": 18641209.78
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "8c64d228f764f0205d1881ccc5cebd80bd2412dc",
+ "status": "Loaded"
+}
