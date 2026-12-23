@@ -1,0 +1,81 @@
+{
+ "entry": "FE-20261223T213631-khpi",
+ "comment": "Toulouse Capitole, Dec 2027, Budget, +20000 EUR",
+ "rows": [
+  {
+   "store": "TLS",
+   "family": "HOME",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 18655,
+   "units": 3163,
+   "costLC": 12323
+  },
+  {
+   "store": "TLS",
+   "family": "LESS",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 16952,
+   "units": 2972,
+   "costLC": 11867
+  },
+  {
+   "store": "TLS",
+   "family": "PAP",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 9122,
+   "units": 3039,
+   "costLC": 6648
+  },
+  {
+   "store": "TLS",
+   "family": "SKIN",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 14856,
+   "units": 3461,
+   "costLC": 8784
+  },
+  {
+   "store": "TLS",
+   "family": "HAIR",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 7718,
+   "units": 1893,
+   "costLC": 5122
+  },
+  {
+   "store": "TLS",
+   "family": "DEO",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 8385,
+   "units": 1996,
+   "costLC": 5341
+  },
+  {
+   "store": "TLS",
+   "family": "BAIN",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 8301,
+   "units": 2266,
+   "costLC": 5721
+  },
+  {
+   "store": "TLS",
+   "family": "RAS",
+   "month": "202712",
+   "scenario": "BU",
+   "salesLC": 3304,
+   "units": 724,
+   "costLC": 2152
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "c4a292024105e146a51721eff5a4c6ebcdd0b47b",
+ "status": "Loaded"
+}
