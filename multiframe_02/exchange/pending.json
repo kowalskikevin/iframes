@@ -1,18 +1,18 @@
 [
  {
-  "entry": "FE-20261223T221100-e011",
+  "entry": "FE-20261223T215900-rst2",
   "user": "kowalskikevin",
-  "enteredAt": "2026-12-23 21:46:53",
+  "enteredAt": "2026-12-23 21:56:37",
   "source": "Board Framy frame (GitHub)",
-  "comment": "Test error: Closed month Nov.26",
-  "commit": "c4a292024105e146a51721eff5a4c6ebcdd0b47b",
+  "comment": "Test campaign: back to the starting value, Oslo Nov 2026",
+  "commit": "19634568e9cc41b94ad62cb53d389636f4d7b75b",
   "store": "OSL",
   "family": "HOME",
   "month": "202611",
   "scenario": "BU",
-  "salesLC": 1000,
-  "units": 10,
-  "costLC": 500,
+  "salesLC": 221550,
+  "units": 2476,
+  "costLC": 149342,
   "flag": 1,
   "rows": 1
  }
