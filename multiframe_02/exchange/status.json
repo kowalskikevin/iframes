@@ -1,4 +1,40 @@
 {
- "updatedAt": "2026-12-23T20:30:00Z",
- "entries": []
+ "updatedAt": "2026-12-23T21:26:17Z",
+ "entries": [
+  {
+   "entry": "BE-23122026-220045",
+   "user": "Board user",
+   "enteredAt": "23/12/2026 22:00:45",
+   "comment": "Budget entry screen (Board)",
+   "status": "Loaded",
+   "loadedAt": "23/12/2026 22:00:46",
+   "rowsSent": "15",
+   "rowsLoaded": "15",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51441766840"
+  },
+  {
+   "entry": "BE-23122026-215817",
+   "user": "Board user",
+   "enteredAt": "23/12/2026 21:58:17",
+   "comment": "Budget entry screen (Board)",
+   "status": "Loaded",
+   "loadedAt": "23/12/2026 21:58:17",
+   "rowsSent": "0",
+   "rowsLoaded": "0",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51441766840"
+  },
+  {
+   "entry": "FE-20261223T212529-lqf7",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51441766840",
+   "user": "kowalskikevin",
+   "commit": "87d7a4aab03c7fbfd0a737037d0bc16b6b8fd388",
+   "enteredAt": "2026-12-23 21:25:30",
+   "comment": "Aarhus Strøget, Jan 2027, Budget, +100000 EUR, Test humain par KKOW",
+   "status": "Loaded",
+   "loadedAt": "23/12/2026 22:26:03",
+   "rowsSent": "7",
+   "rowsLoaded": "7"
+  }
+ ],
+ "liveAt": "2026-12-23T21:26:17Z"
 }
