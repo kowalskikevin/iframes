@@ -1,0 +1,18 @@
+{
+ "entry": "FE-20261223T213642-mxik",
+ "comment": "Dubai Marina, May 2027, Custom, +1 EUR",
+ "rows": [
+  {
+   "store": "DXB",
+   "family": "HOME",
+   "month": "202705",
+   "scenario": "FC_CUSTOM",
+   "salesLC": 117987.2,
+   "units": 4391,
+   "costLC": 79355.82
+  }
+ ],
+ "user": "kowalskikevin",
+ "commit": "c4a292024105e146a51721eff5a4c6ebcdd0b47b",
+ "status": "Loaded"
+}
