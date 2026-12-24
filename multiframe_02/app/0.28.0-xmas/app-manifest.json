@@ -1,0 +1,21 @@
+{
+ "schema": "board-framy/app@1",
+ "frame": "board-international",
+ "version": "0.28.0-xmas",
+ "theme": "xmas",
+ "basedOn": "0.27.0-v3",
+ "data": "multiframe_02/data (unchanged)",
+ "entry": "index.html",
+ "files": [
+  {
+   "name": "index.html",
+   "bytes": 3227507,
+   "sha256": "fb35f6106d47bfb97871f81b3ff3836d801c11541284d3a03d7eb4a0be62e76d"
+  },
+  {
+   "name": "scene.html",
+   "bytes": 74592,
+   "sha256": "2de75e49ae10e6ac5d50dbb94dd1004d4ea17b62e6d4004005500a958396fbe1"
+  }
+ ]
+}
