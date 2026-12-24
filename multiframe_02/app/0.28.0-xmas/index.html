@@ -9820,8 +9820,9 @@ function xmHud(){var h=document.getElementById('xmStop'),st=document.getElementB
     click:function(m,cb){var e=find(m);if(!e){cb(null);return;}var r=box(e);e.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,clientX:r.x+r.w/2,clientY:r.y+r.h/2}));e.click();setTimeout(function(){cb(r);},120);},
     enter:function(m,cb){if(XM.enter)XM.enter();cb(1);},
     /* tour de camera autour de la cible : degres, inclinaison, zoom (.6 = plus pres) */
-    orbit:function(m,cb){if(!GL||!ACTIVE3D){cb(null);return;}var T=GL.THREE,c=GL.camera,tg=GL.controls.target,o=new T.Spherical().setFromVector3(c.position.clone().sub(tg)),th=o.theta,ph=o.phi,ra=o.radius,ar=GL.controls.autoRotate;GL.controls.autoRotate=false;
-      run(m.ms||4000,function(x){o.theta=th+(m.deg||0)*Math.PI/180*x;o.phi=Math.max(.05,Math.min(GL.controls.maxPolarAngle||1.5,ph+(m.tilt||0)*Math.PI/180*x));o.radius=ra*(1+((m.zoom||1)-1)*x);c.position.copy(tg).add(new T.Vector3().setFromSpherical(o));c.lookAt(tg);},function(){GL.controls.autoRotate=ar;cb(1);});}
+    orbit:function(m,cb){if(!GL||!ACTIVE3D){cb(null);return;}var w0=performance.now();(function wt(){if(GL.flying&&performance.now()-w0<2500){requestAnimationFrame(wt);return;}
+      var T=GL.THREE,c=GL.camera,ct=GL.controls,g=ACTIVE3D==='map'&&state.mapMode==='globe',Y=new T.Vector3(0,1,0),O=g?new T.Vector3():ct.target.clone(),p0=c.position.clone().sub(O),t0=ct.target.clone().sub(O),o=new T.Spherical().setFromVector3(p0),th=o.theta,ph=o.phi,ra=o.radius,ar=ct.autoRotate,mx=ct.maxPolarAngle||1.5;ct.autoRotate=false;
+      run(m.ms||4000,function(x){var d=(m.deg||0)*Math.PI/180*x;o.theta=th+d;o.phi=Math.max(.05,Math.min(g?2.6:mx,ph+(m.tilt||0)*Math.PI/180*x));o.radius=ra*(1+((m.zoom||1)-1)*x);c.position.setFromSpherical(o).add(O);ct.target.copy(t0).applyAxisAngle(Y,d).add(O);c.lookAt(ct.target);},function(){ct.autoRotate=ar;cb(1);});})();}
   };
   addEventListener('message',function(e){var m=e.data;if(e.source!==window.parent||window.parent===window||!OK.test(e.origin)||!m||m.type!=='xmas-visit'||!Object.prototype.hasOwnProperty.call(CMD,m.cmd))return;
     var out=function(v){e.source.postMessage({type:'xmas-visit/done',id:m.id,cmd:m.cmd,r:v},e.origin);};try{CMD[m.cmd](m,out);}catch(x){out({error:String(x).slice(0,160)});}});
