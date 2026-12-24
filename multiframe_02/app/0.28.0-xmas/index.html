@@ -9739,7 +9739,7 @@ function xmShell(){if(document.getElementById('xmSnow'))return;var de=document.d
   /* petites etoiles au clic */
   addEventListener('pointerdown',function(e){if(!XM.snow)return;for(var k=0;k<16;k++){var a=k/16*6.283,v=40+Math.random()*90;sp.push([e.clientX,e.clientY,Math.cos(a)*v,Math.sin(a)*v-30,.8,XM_C[k%4]]);}},true);
   var gift=document.getElementById('xmGift'),born=performance.now(),cur='',end=0;if(gift&&(bare||!XM.snow)){gift.remove();gift=null;}
-  function enter(){var s=document.querySelector('.screen.on')||document.querySelector('.screen.enter')||document.getElementById('sc-'+state.screen);if(!s)return;de.classList.add('xm-enter');end=performance.now()+1900;
+  XM.enter=function(){enter();};function enter(){var s=document.querySelector('.screen.on')||document.querySelector('.screen.enter')||document.getElementById('sc-'+state.screen);if(!s)return;de.classList.add('xm-enter');end=performance.now()+1900;
     [].slice.call(s.querySelectorAll('.card svg path[fill="none"]')).slice(0,60).forEach(function(p,n){if(p.getAttribute('stroke-dasharray')||p.style.strokeDasharray)return;var L=0;try{L=p.getTotalLength();}catch(e){}if(L<60||L>6000)return;p.style.strokeDasharray=L+' '+L;p.style.strokeDashoffset=L;p.getBoundingClientRect();p.style.transition='stroke-dashoffset 1.3s ease-out '+(.15+n*.02)+'s';p.style.strokeDashoffset='0';setTimeout(function(){p.style.transition=p.style.strokeDasharray=p.style.strokeDashoffset='';},1800);});}
   var last=0;(function draw(ts){requestAnimationFrame(draw);if(document.hidden)return;ts=ts||0;var dt=Math.min(.05,(ts-last)/1000);last=ts;
     if(state.screen&&state.screen!==cur&&document.querySelector('.screen.on .card,.screen.on .stage,#kpis .kpi')){cur=state.screen;if(gift){var g0=gift;gift=null;setTimeout(function(){g0.className='open';if(XM.snow)enter();setTimeout(function(){g0.remove();},900);},Math.max(0,900-(performance.now()-born)));}else if(XM.snow)enter();}
@@ -9803,6 +9803,29 @@ function xmInside(W){var T=GL.THREE,src=[],box=new T.Box3(),m=new T.Matrix4(),k=
 /* prochaine etape de la tournee : magasin et ventes du mois choisi */
 function xmHud(){var h=document.getElementById('xmStop'),st=document.getElementById('stage-map');if(!st)return;if(!h){h=document.createElement('div');h.id='xmStop';st.appendChild(h);}var k=XM.leg%(XM.stops.length+1),key=k+'|'+XM.stops.join();if(h.dataset.k===key)return;h.dataset.k=key;
   var i=XM.stops[k];h.innerHTML=i==null?'<b>Back to the North Pole</b><span>ten largest stores of the selection visited</span>':'<b>Next stop: '+esc(ST[i].label)+'</b><span>'+(k+1)+' of '+XM.stops.length+', '+esc(money(kv('Magasin',ST[i].code,'sales',state.ver,state.m),dispCurFor('Magasin',ST[i].code)))+' net sales, '+esc(monthLabel(state.m))+'</span>';}
+
+/* ---- visite guidee : la page Board fait defiler, cliquer et tourner la frame pour un film. Affichage seulement : aucune donnee lue ni envoyee.
+   Ordres acceptes du parent seulement, sur un domaine board.com. ---- */
+(function(){if(!XM.on)return;var OK=/^https:\/\/[a-z0-9-]+\.board\.com$/;
+  function ez(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;}
+  function run(ms,f,done){var t0=performance.now();(function st(){var x=Math.min(1,(performance.now()-t0)/Math.max(1,ms));f(ez(x));if(x<1)requestAnimationFrame(st);else done();})();}
+  function vis(e){var r=e.getBoundingClientRect();return r.width>1&&r.height>1;}
+  function find(q){var l=[].slice.call(document.querySelectorAll(q.sel||'button,h3,td,b')).filter(vis);if(q.text)l=l.filter(function(e){return e.textContent.trim().toLowerCase().indexOf(String(q.text).toLowerCase())>=0;});return l[q.n||0]||null;}
+  function box(e){var r=e.getBoundingClientRect();return {x:r.left,y:r.top,w:r.width,h:r.height};}
+  var CMD={
+    info:function(m,cb){var mn=$('main');cb({screen:state.screen,views:BH.views,top:mn.scrollTop,max:mn.scrollHeight-mn.clientHeight,h:mn.clientHeight,W:innerWidth,H:innerHeight,ready:!document.getElementById('xmGift')&&!!document.querySelector('.screen.on'),three:ACTIVE3D,err:XM.err||null});},
+    rect:function(m,cb){var e=find(m);cb(e?box(e):null);},
+    scroll:function(m,cb){var mn=$('main'),a=mn.scrollTop,max=mn.scrollHeight-mn.clientHeight,b=a,e;if(m.sel||m.text){e=find(m);if(!e){cb(null);return;}var r=e.getBoundingClientRect(),q=mn.getBoundingClientRect();b=a+r.top-q.top-(m.pad==null?60:m.pad);}else if(m.to==='end')b=max;else if(m.to!=null)b=m.to;else b=a+(m.by||0);
+      b=Math.max(0,Math.min(max,b));var sb=mn.style.scrollBehavior;mn.style.scrollBehavior='auto';run(m.ms||900,function(x){mn.scrollTop=a+(b-a)*x;},function(){mn.style.scrollBehavior=sb;cb({top:mn.scrollTop,max:max});});},
+    click:function(m,cb){var e=find(m);if(!e){cb(null);return;}var r=box(e);e.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,clientX:r.x+r.w/2,clientY:r.y+r.h/2}));e.click();setTimeout(function(){cb(r);},120);},
+    enter:function(m,cb){if(XM.enter)XM.enter();cb(1);},
+    /* tour de camera autour de la cible : degres, inclinaison, zoom (.6 = plus pres) */
+    orbit:function(m,cb){if(!GL||!ACTIVE3D){cb(null);return;}var T=GL.THREE,c=GL.camera,tg=GL.controls.target,o=new T.Spherical().setFromVector3(c.position.clone().sub(tg)),th=o.theta,ph=o.phi,ra=o.radius,ar=GL.controls.autoRotate;GL.controls.autoRotate=false;
+      run(m.ms||4000,function(x){o.theta=th+(m.deg||0)*Math.PI/180*x;o.phi=Math.max(.05,Math.min(GL.controls.maxPolarAngle||1.5,ph+(m.tilt||0)*Math.PI/180*x));o.radius=ra*(1+((m.zoom||1)-1)*x);c.position.copy(tg).add(new T.Vector3().setFromSpherical(o));c.lookAt(tg);},function(){GL.controls.autoRotate=ar;cb(1);});}
+  };
+  addEventListener('message',function(e){var m=e.data;if(e.source!==window.parent||window.parent===window||!OK.test(e.origin)||!m||m.type!=='xmas-visit'||!Object.prototype.hasOwnProperty.call(CMD,m.cmd))return;
+    var out=function(v){e.source.postMessage({type:'xmas-visit/done',id:m.id,cmd:m.cmd,r:v},e.origin);};try{CMD[m.cmd](m,out);}catch(x){out({error:String(x).slice(0,160)});}});
+})();
 
 /* ---- boot.js ---- */
 /* ===================== boot : navigation, contexte URL, tour guidé, crochets de test ===================== */
