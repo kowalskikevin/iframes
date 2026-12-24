@@ -1,0 +1,27 @@
+name: Frame tests
+
+# On every change of the frames or of the relay, and every morning after the exchange with Board.
+# A failed run sends an e-mail to the owner of the repository (GitHub notification settings).
+on:
+  push:
+    branches: [main]
+    paths: ['multiframe_02/app/**', 'multiframe_02/data/**', '.github/**']
+  workflow_dispatch:
+  schedule:
+    - cron: '47 5 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Relay, with a simulated GitHub and a simulated Board
+        run: node .github/tests/relay.test.mjs
+      - name: Browser driver
+        run: npm install --no-save --no-audit --no-fund playwright-core@1.49.1
+      - name: Frames opened in Chrome, totals compared with Board
+        run: node .github/tests/frame-check.mjs
