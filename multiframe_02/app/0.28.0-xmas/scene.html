@@ -163,7 +163,7 @@ SC.village=function(){W=1920;H=900;var pct=N('v1',100.2),mon=Q.get('m')||'';sky(
   /* title and countdown */
   var now=new Date(),xm=new Date(now.getFullYear(),11,25),dd=Math.ceil((xm-now)/864e5),msg=dd>1?dd+' sleeps until Christmas':dd===1?'One more sleep until Christmas':dd===0?'Merry Christmas':(new Date(now.getFullYear()+1,0,1)-now>0&&now.getMonth()===11)?'Happy holidays':'Happy New Year';
   
-  put(T(60,96,'The Christmas Village',{s:66,f:'d',a:'start',c:P.gold})+T(64,132,'One business, twelve houses, twenty-four doors. Lit doors open a Board screen, gift doors open the frame.',{s:17.5,a:'start',c:'#e7f0f6'})+T(1560,262,msg,{s:27,f:'d',c:P.cream}));put(lights(0,4,640,4,22,26)+lights(640,4,1280,4,22,26)+lights(1280,4,1920,4,22,26));};
+  put(T(60,96,'The Christmas Village',{s:66,f:'d',a:'start',c:P.gold})+T(64,132,'One business, twelve houses, twenty-four doors. Behind each lit window, the key figures. Behind each gift, the details.',{s:17.5,a:'start',c:'#e7f0f6'})+T(1560,262,msg,{s:27,f:'d',c:P.cream}));put(lights(0,4,640,4,22,26)+lights(640,4,1280,4,22,26)+lights(1280,4,1920,4,22,26));};
 
 function train(){var s='',w=function(x,c,g){return '<g transform="translate('+x+' 0)"><rect x="0" y="-26" width="58" height="20" rx="3" fill="'+c+'"/><rect x="0" y="-26" width="58" height="4" fill="#fff" opacity=".85"/>'+g+'<circle class="gear" cx="12" cy="-4" r="6" fill="#1c252d" stroke="#f0c15a" stroke-width="2"/><circle class="gear" cx="46" cy="-4" r="6" fill="#1c252d" stroke="#f0c15a" stroke-width="2"/><path d="M58 -12 h8" stroke="#1c252d" stroke-width="3"/></g>';};
  [P.red,P.fir3,P.ice,P.plum].forEach(function(c,i){s+=w(i*66,c,gift(8,-26,18,16,CAT[(i+2)%8],P.cream)+gift(30,-26,20,20,CAT[(i+4)%8],P.gold));});
