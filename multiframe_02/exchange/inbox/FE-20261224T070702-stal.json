@@ -1,0 +1,86 @@
+{
+ "entry": "FE-20261224T070702-stal",
+ "comment": "Test: value read too early, must be refused",
+ "rows": [
+  {
+   "store": "ATH",
+   "family": "HOME",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 12342,
+   "salesLC": 11365,
+   "units": 2283,
+   "costLC": 7609
+  },
+  {
+   "store": "ATH",
+   "family": "LESS",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 10302,
+   "salesLC": 9321,
+   "units": 2022,
+   "costLC": 6470
+  },
+  {
+   "store": "ATH",
+   "family": "PAP",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 6646,
+   "salesLC": 5657,
+   "units": 2281,
+   "costLC": 4194
+  },
+  {
+   "store": "ATH",
+   "family": "SKIN",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 7893,
+   "salesLC": 6907,
+   "units": 1811,
+   "costLC": 4149
+  },
+  {
+   "store": "ATH",
+   "family": "HAIR",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 5782,
+   "salesLC": 4792,
+   "units": 1381,
+   "costLC": 3009
+  },
+  {
+   "store": "ATH",
+   "family": "DEO",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 5805,
+   "salesLC": 4815,
+   "units": 1416,
+   "costLC": 3152
+  },
+  {
+   "store": "ATH",
+   "family": "BAIN",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 5383,
+   "salesLC": 4392,
+   "units": 1413,
+   "costLC": 2809
+  },
+  {
+   "store": "ATH",
+   "family": "RAS",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 2799,
+   "salesLC": 1803,
+   "units": 464,
+   "costLC": 1071
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "entry": "FE-20261224T070704-dup1",
+ "comment": "Test: Abu Dhabi, Dec 2026, Budget, +100 EUR",
+ "rows": [
+  {
+   "store": "AUH",
+   "family": "HOME",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 69258,
+   "salesLC": 69363.4,
+   "units": 2646,
+   "costLC": 47318.9
+  },
+  {
+   "store": "AUH",
+   "family": "LESS",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 48333,
+   "salesLC": 48405.97,
+   "units": 2023,
+   "costLC": 33036.8
+  },
+  {
+   "store": "AUH",
+   "family": "PAP",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 27191,
+   "salesLC": 27231.54,
+   "units": 2247,
+   "costLC": 20233.12
+  },
+  {
+   "store": "AUH",
+   "family": "SKIN",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 35662,
+   "salesLC": 35718.75,
+   "units": 1869,
+   "costLC": 21749.56
+  },
+  {
+   "store": "AUH",
+   "family": "HAIR",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 26300,
+   "salesLC": 26340.54,
+   "units": 1581,
+   "costLC": 17146.39
+  },
+  {
+   "store": "AUH",
+   "family": "DEO",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 24882,
+   "salesLC": 24918.48,
+   "units": 1472,
+   "costLC": 16281.84
+  },
+  {
+   "store": "AUH",
+   "family": "BAIN",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 20832,
+   "salesLC": 20864.43,
+   "units": 1392,
+   "costLC": 14473.5
+  },
+  {
+   "store": "AUH",
+   "family": "RAS",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 12615,
+   "salesLC": 12635.27,
+   "units": 647,
+   "costLC": 8012.85
+  }
+ ]
+}

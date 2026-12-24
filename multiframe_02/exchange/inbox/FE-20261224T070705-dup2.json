@@ -1,0 +1,86 @@
+{
+ "entry": "FE-20261224T070705-dup2",
+ "comment": "Test: same cells, old value, must be refused",
+ "rows": [
+  {
+   "store": "AUH",
+   "family": "HOME",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 69258,
+   "salesLC": 69468.8,
+   "units": 2650,
+   "costLC": 47390.81
+  },
+  {
+   "store": "AUH",
+   "family": "LESS",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 48333,
+   "salesLC": 48478.94,
+   "units": 2026,
+   "costLC": 33086.6
+  },
+  {
+   "store": "AUH",
+   "family": "PAP",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 27191,
+   "salesLC": 27272.08,
+   "units": 2251,
+   "costLC": 20263.24
+  },
+  {
+   "store": "AUH",
+   "family": "SKIN",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 35662,
+   "salesLC": 35771.45,
+   "units": 1872,
+   "costLC": 21781.65
+  },
+  {
+   "store": "AUH",
+   "family": "HAIR",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 26300,
+   "salesLC": 26381.08,
+   "units": 1584,
+   "costLC": 17172.78
+  },
+  {
+   "store": "AUH",
+   "family": "DEO",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 24882,
+   "salesLC": 24959.02,
+   "units": 1475,
+   "costLC": 16308.33
+  },
+  {
+   "store": "AUH",
+   "family": "BAIN",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 20832,
+   "salesLC": 20896.86,
+   "units": 1394,
+   "costLC": 14495.99
+  },
+  {
+   "store": "AUH",
+   "family": "RAS",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 12615,
+   "salesLC": 12655.54,
+   "units": 648,
+   "costLC": 8025.71
+  }
+ ]
+}

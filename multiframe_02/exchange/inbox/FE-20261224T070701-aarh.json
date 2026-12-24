@@ -1,0 +1,76 @@
+{
+ "entry": "FE-20261224T070701-aarh",
+ "comment": "Aarhus, Jan 2027, Budget back to 219 854 EUR",
+ "rows": [
+  {
+   "store": "AAR",
+   "family": "HOME",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 284618.86,
+   "salesLC": 481881.78,
+   "units": 9175,
+   "costLC": 322000.75
+  },
+  {
+   "store": "AAR",
+   "family": "LESS",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 181679.38,
+   "salesLC": 307600.82,
+   "units": 6083,
+   "costLC": 214134.94
+  },
+  {
+   "store": "AAR",
+   "family": "PAP",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 59696.29,
+   "salesLC": 101075.4,
+   "units": 3926,
+   "costLC": 73202.69
+  },
+  {
+   "store": "AAR",
+   "family": "SKIN",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 130526.76,
+   "salesLC": 220991.09,
+   "units": 5523,
+   "costLC": 125738.86
+  },
+  {
+   "store": "AAR",
+   "family": "HAIR",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 110766.44,
+   "salesLC": 187535.19,
+   "units": 5096,
+   "costLC": 119287.02
+  },
+  {
+   "store": "AAR",
+   "family": "DEO",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 119788.43,
+   "salesLC": 202809.02,
+   "units": 5626,
+   "costLC": 129800.73
+  },
+  {
+   "store": "AAR",
+   "family": "BAIN",
+   "month": "202701",
+   "scenario": "BU",
+   "salesRead": 86339.44,
+   "salesLC": 146181.73,
+   "units": 4560,
+   "costLC": 96695.88
+  }
+ ]
+}

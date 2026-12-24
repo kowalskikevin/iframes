@@ -1,0 +1,16 @@
+{
+ "entry": "FE-20261224T070703-zero",
+ "comment": "Test: one family set to zero",
+ "rows": [
+  {
+   "store": "ABJ",
+   "family": "HOME",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 4984482,
+   "salesLC": 0,
+   "units": 0,
+   "costLC": 0
+  }
+ ]
+}
