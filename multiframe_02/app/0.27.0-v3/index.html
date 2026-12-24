@@ -429,6 +429,10 @@ table.pl th.lc{background:color-mix(in srgb,var(--fin) 70%,#000)}
 #subnav{position:sticky!important;top:0;z-index:40;background:var(--bg,var(--surface));padding-top:6px;margin-top:0!important}
 .screen .grid{gap:24px!important;margin:0 0 24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,540px),1fr))!important}
 .screen .grid.g1{grid-template-columns:minmax(0,1fr)!important}
+/* écrans larges : deux ou trois cartes à côté d'une carte pleine largeur occupent toute la ligne */
+@media (min-width:1180px){.screen .grid:has(>[style*="-1"]):has(> :nth-child(2 of :not([style*="-1"]))){grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media (min-width:1750px){.screen .grid:has(>[style*="-1"]):has(> :nth-child(3 of :not([style*="-1"]))){grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media (min-width:2300px){.screen .grid:has(>[style*="-1"]):has(> :nth-child(4 of :not([style*="-1"]))){grid-template-columns:repeat(4,minmax(0,1fr))!important}}
 .screen .card{padding:20px 24px;border-radius:12px;box-shadow:0 1px 2px rgba(15,26,54,.04)}
 .screen .card>h3{margin:0 0 14px;font-size:15px}
 .screen .cards4{gap:18px!important;margin-bottom:24px!important}
@@ -9451,12 +9455,12 @@ var BSY_TEXT={
     bs_prev:'{s} · {p}: {a} → {b} ({n} cells). Units and cost follow, at constant price and margin rate.',bs_lock:'This store is locked in the forecast workflow: no entry on this version.',bs_zero:'Enter an amount different from zero, for example 100 or -100.',bs_neg:'The decrease is larger than the current value.',
     bs_tok:'GitHub token',bs_tok_ph:'Fine-grained token, repository iframes, Contents: read and write',bs_conn:'Connect',bs_as:'Connected as {u}',bs_off:'Disconnect',bs_tok_note:'Kept in this tab only. It identifies the user in the audit.',bs_bad_tok:'GitHub refused this token.',
     bs_send:'Send to Board',bs_ref:'Refresh from Board',bs_sending:'Sending the entry to GitHub',bs_wait:'Entry {e} sent. Waiting for Board ({s} s)',bs_late:'No answer from Board yet. The entry stays in the queue: use Refresh from Board later.',bs_done:'Board answered: {s}',bs_fail:'The entry was not sent: {m}',
-    bs_live:'Board values applied: {n} cells, published {d}',bs_nolive:'No value published by Board yet.',bs_hist:'Last entries (audit read from Board)',bs_when:'Entered',bs_who:'User',bs_what:'Entry',bs_stat:'Status',bs_rows:'Rows loaded',bs_none:'No entry yet.'},
+    bs_live:'Board values applied: {n} cells, published {d}',bs_nolive:'No value published by Board yet.',bs_hist:'Last entries (audit read from Board)',bs_when:'Entered',bs_who:'User',bs_what:'Entry',bs_stat:'Status',bs_rows:'Rows loaded',bs_none:'No entry yet.',bs_ctl_ok:'Reconciled with Board: {n} totals out of {n} by version and month are equal, checked {d}.',bs_ctl_ko:'Gap with Board on {k} totals out of {n}. Largest: {v} {m}, frame minus Board {a}.'},
   fr:{bs_title:'Saisie envoyée à Board',bs_sub:'Écrite dans BF_MultiFrame_V2, puis relue depuis Board',bs_ver:'Version',bs_site:'Magasin',bs_per:'Période',bs_amt:'Variation en EUR',bs_note:'Commentaire',bs_year:'Année {y}',
     bs_prev:'{s} · {p} : {a} → {b} ({n} cellules). Unités et coût suivent, à prix et taux de marge constants.',bs_lock:'Ce magasin est verrouillé dans le workflow du forecast : pas de saisie sur cette version.',bs_zero:'Saisissez un montant différent de zéro, par exemple 100 ou -100.',bs_neg:'La baisse dépasse la valeur actuelle.',
     bs_tok:'Jeton GitHub',bs_tok_ph:'Jeton fine-grained, dépôt iframes, Contents : lecture et écriture',bs_conn:'Se connecter',bs_as:'Connecté : {u}',bs_off:'Se déconnecter',bs_tok_note:'Conservé dans cet onglet seulement. Il identifie l’utilisateur dans l’audit.',bs_bad_tok:'GitHub a refusé ce jeton.',
     bs_send:'Envoyer à Board',bs_ref:'Rafraîchir depuis Board',bs_sending:'Envoi de la saisie à GitHub',bs_wait:'Saisie {e} envoyée. Attente de Board ({s} s)',bs_late:'Pas encore de réponse de Board. La saisie reste dans la file : utilisez Rafraîchir depuis Board plus tard.',bs_done:'Réponse de Board : {s}',bs_fail:'La saisie n’est pas partie : {m}',
-    bs_live:'Valeurs Board appliquées : {n} cellules, publiées le {d}',bs_nolive:'Aucune valeur publiée par Board pour le moment.',bs_hist:'Dernières saisies (audit lu depuis Board)',bs_when:'Date',bs_who:'Utilisateur',bs_what:'Saisie',bs_stat:'Statut',bs_rows:'Lignes chargées',bs_none:'Aucune saisie pour le moment.'}
+    bs_live:'Valeurs Board appliquées : {n} cellules, publiées le {d}',bs_nolive:'Aucune valeur publiée par Board pour le moment.',bs_hist:'Dernières saisies (audit lu depuis Board)',bs_when:'Date',bs_who:'Utilisateur',bs_what:'Saisie',bs_stat:'Statut',bs_rows:'Lignes chargées',bs_none:'Aucune saisie pour le moment.',bs_ctl_ok:'Rapproché avec Board : {n} totaux sur {n} par version et par mois sont égaux, contrôle du {d}.',bs_ctl_ko:'Écart avec Board sur {k} totaux sur {n}. Le plus grand : {v} {m}, frame moins Board {a}.'}
 };
 Object.keys(I18N).forEach(function(l){Object.assign(I18N[l],BSY_TEXT[l]||BSY_TEXT.en);});
 try{BSY.tok=sessionStorage.getItem('bsy_t')||null;BSY.who=sessionStorage.getItem('bsy_w')||null;}catch(e){}
@@ -9479,10 +9483,18 @@ function bsySet(sc,s,f,mi,lc,u,cl){
     T.ca[k]+=dca;T.u[k]+=du;T.mg[k]+=dca-dco;if(T.lc&&T.lc[k]!=null){T.lc[k]+=dlc;T.mlc[k]+=dml;}});
   return true;}
 /* l'API Board renvoie les montants en texte ('11048.00') : conversion explicite, sinon la valeur est ignorée */
-function bsyNum(x){return typeof x==='string'&&x.trim()!==''?Number(x):x;}
+function bsyNum(x){return x==null||x===''?0:typeof x==='string'?Number(x):x;}
 function bsyApply(j){var n=0;(j&&j.rows||[]).forEach(function(r){var s=SIDX[r[0]],f=FIDX[r[1]],mi=mIndex(r[2]),v=[r[4],r[5],r[6]].map(bsyNum);if(s==null||f==null||mi<0||['BU','FC_CUSTOM'].indexOf(r[3])<0||!v.every(isNum))return;if(bsySet(r[3],s,f,mi,v[0],v[1],v[2]))n++;});
-  BSY.cells=n;BSY.liveAt=j&&j.updatedAt||null;if(n){plCacheReset();rebuildSim();}return n;}
-function bsyRefresh(fresh){return Promise.all([(fresh?bsyRead:bsyRaw)('live.json'),(fresh?bsyRead:bsyRaw)('status.json')]).then(function(a){bsyApply(a[0]);BSY.st=a[1];return a;});}
+  BSY.cells=n;BSY.liveAt=j&&j.updatedAt||null;bsyControl();if(n){plCacheReset();rebuildSim();}return n;}
+function bsyRefresh(fresh){var g=fresh?bsyRead:bsyRaw;return Promise.all([g('live.json'),g('status.json'),g('control.json').catch(function(){return null;})]).then(function(a){BSY.ctl=a[2];bsyApply(a[0]);BSY.st=a[1];return a;});}
+/* rapprochement : totaux de la frame (fichiers publiés + valeurs Board) contre totaux de Board, par version et par mois */
+function bsyControl(){var j=BSY.ctl,w=Object.keys(D.T).find(function(L){return L!=='Format'&&Object.keys(D.T[L]).length===1;});BSY.chk=null;if(!j||!j.rows||!w)return;
+  var T=D.T[w][Object.keys(D.T[w])[0]],c={at:j.updatedAt,n:0,ok:0,gaps:[]},seen={};
+  function cell(sc,mi){var o=T[sc],k=o?mi-o.m0:-1;return o&&k>=0&&k<o.ca.length&&o.ca[k]!=null?[o.ca[k],o.u[k]]:[0,0];}
+  function cmp(sc,m,a,b){c.n++;var d=[Math.round(b[0]-a[0]),Math.round(b[1]-a[1])];if(!d[0]&&!d[1])c.ok++;else c.gaps.push({scenario:sc,month:m,sales:d[0],units:d[1]});}
+  j.rows.forEach(function(r){var mi=mIndex(r[1]);if(mi<0)return;seen[r[0]+mi]=1;cmp(r[0],r[1],[r[2],r[3]],cell(r[0],mi));});
+  Object.keys(T).forEach(function(sc){for(var i=0;i<T[sc].ca.length;i++){var mi=T[sc].m0+i;if(!seen[sc+mi]&&T[sc].ca[i])cmp(sc,mCode(mi),[0,0],cell(sc,mi));}});
+  c.gaps.sort(function(x,y){return Math.abs(y.sales)-Math.abs(x.sales);});BSY.chk=c;}
 /* à l'ouverture : API GitHub (valeurs fraîches), sinon fichier brut (jusqu'à 5 minutes de cache) si la limite horaire est atteinte */
 function bsyStart(){bsyRefresh(true).catch(function(){return bsyRefresh(false);}).then(function(){if(BSY.cells||state.screen==='forecast')refresh();}).catch(function(){});}
 
@@ -9496,7 +9508,7 @@ function bsyPlan(){
   var a=Math.abs(p.amt),sum=0;cells.forEach(function(c){c.x=c.e/tot*a;c.d=Math.floor(c.x);sum+=c.d;});
   cells.slice().sort(function(x,y){return (y.x-y.d)-(x.x-x.d);}).slice(0,a-sum).forEach(function(c){c.d++;});
   p.rows=cells.filter(function(c){return c.d>0;}).map(function(c){var g=c.e+(p.amt>0?c.d:-c.d),nl=Math.round((c.lc+(g-c.e)*c.r)*100)/100;if(Math.round(nl/c.r)!==g)nl=Math.round(g*c.r*100)/100;var k=nl/c.lc;
-    return {store:F.store,family:c.f,month:mCode(c.mi),scenario:F.sc,salesLC:nl,units:Math.round(c.u*k),costLC:Math.round(c.cl*k*(c.r===1?1:100))/(c.r===1?1:100)};});
+    return {store:F.store,family:c.f,month:mCode(c.mi),scenario:F.sc,salesRead:c.lc,salesLC:nl,units:Math.round(c.u*k),costLC:Math.round(c.cl*k*(c.r===1?1:100))/(c.r===1?1:100)};});
   return p;}
 function bsySend(){
   if(BSY.busy||!BSY.tok)return;BSY.busy=t('bs_sending');BSY.err=null;bsyPaint();
@@ -9541,6 +9553,7 @@ function renderBoardSync(sc){
     tk.onkeydown=function(e){if(e.key==='Enter')cn.click();};bar.appendChild(cn);var nt=el('span','cap',t('bs_tok_note'));nt.style.flex='0 1 auto';bar.appendChild(nt);}
   var rf=el('button','btn s');rf.id='bsRef';rf.innerHTML=icon('refresh-cw','sm')+esc(t('bs_ref'));rf.style.marginLeft='auto';rf.onclick=function(){BSY.err=null;rf.disabled=true;bsyRefresh(true).then(function(){refresh();}).catch(function(e){BSY.err=e.message;refresh();});};bar.appendChild(rf);
   var s=el('div','cap');s.id='bsStatus';s.setAttribute('role','status');c.appendChild(s);
+  if(BSY.chk){var k=BSY.chk,g0=k.gaps[0],q=el('div','cap');q.id='bsCheck';q.style.cssText='font-weight:600;color:var('+(g0?'--bad,#b42318':'--good,#1f7a4d')+')';q.textContent=g0?t('bs_ctl_ko',{k:k.gaps.length,n:k.n,m:monthLabel(mIndex(g0.month)),v:shortScen(g0.scenario),a:money(g0.sales,'EUR',true)}):t('bs_ctl_ok',{n:k.n,d:k.at.replace('T',' ').replace('Z',' UTC')});c.appendChild(q);}
   var h=el('div');h.style.marginTop='8px';var E=(BSY.st&&BSY.st.entries||[]).slice(0,6);
   h.innerHTML='<div class="cap" style="font-weight:600">'+esc(t('bs_hist'))+'</div>'+(E.length?'<div class="dvwrap"><table class="dv"><thead><tr>'+['bs_when','bs_who','bs_what','bs_stat','bs_rows'].map(function(k){return '<th style="text-align:'+(k==='bs_rows'?'right':'left')+'">'+esc(t(k))+'</th>';}).join('')+'</tr></thead><tbody>'+E.map(function(e){var ok=e.status==='Loaded';
     return '<tr><td style="text-align:left">'+esc(e.enteredAt||'')+'</td><td style="text-align:left">'+esc(e.user||'')+'</td><td style="text-align:left">'+esc(e.comment||e.entry)+'</td><td style="text-align:left" class="'+(ok?'good':'bad')+'">'+esc(e.status||'')+'</td><td>'+esc(e.rowsSent!=null?e.rowsLoaded+' / '+e.rowsSent:'')+'</td></tr>';}).join('')+'</tbody></table></div>':'<div class="cap">'+esc(t('bs_none'))+'</div>');c.appendChild(h);
