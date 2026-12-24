@@ -1,20 +1,20 @@
 [
  {
-  "entry": "FE-20261224T082120-rgt1",
+  "entry": "FE-20261224T082121-opn1",
   "user": "kowalskikevin",
   "enteredAt": "2026-12-24 08:21:49",
   "source": "Board Framy frame (GitHub)",
-  "comment": "Test of the rights: no right on the December custom forecast",
+  "comment": "Test of the rights: open month, same value",
   "commit": "58be57316a80c2a72437936440e5ef2920ae84a8",
   "store": "ATH",
   "family": "HOME",
   "month": "202612",
-  "scenario": "FC_CUSTOM",
-  "salesLC": 11000,
+  "scenario": "BU",
+  "salesLC": 10964,
   "units": 2122,
   "costLC": 7189,
   "flag": 1,
   "rows": 1,
-  "salesRead": 10990
+  "salesRead": 10964
  }
 ]
