@@ -82,5 +82,8 @@
    "units": 464,
    "costLC": 1071
   }
- ]
+ ],
+ "user": "kowalskikevin",
+ "commit": "86a04e2a0dd99978bb3ab8754ca937b88142af76",
+ "status": "Refused: changed in Board since it was read"
 }
