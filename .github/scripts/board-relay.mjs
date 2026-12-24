@@ -60,8 +60,8 @@ const get = (o, k) => { const f = Object.keys(o).find(x => x.toLowerCase().repla
 const num = v => v == null || v === '' ? 0 : Number(v); // the API returns numbers as text, and nothing at all for zero
 const run = async () => {
   const { sessionId } = await board('POST', '/procedure/Execute/' + encodeURIComponent(PROC));
-  await wait(10);
-  for (let i = 0; i < 60; i++) { const s = await board('GET', '/procedure/Status/' + sessionId); if (s.status === 0) return; await wait(6); }
+  await wait(4);
+  for (let i = 0; i < 48; i++) { const s = await board('GET', '/procedure/Status/' + sessionId); if (s.status === 0) return; await wait(i < 5 ? 3 : 8); }
   throw new Error('the Board procedure is still running after 6 minutes');
 };
 
