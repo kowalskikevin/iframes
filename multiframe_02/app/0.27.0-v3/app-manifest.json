@@ -7,8 +7,8 @@
  "files": [
   {
    "name": "index.html",
-   "bytes": 3166321,
-   "sha256": "9e2b7cfd5159c3665b3c329d633130e2d10636cb42c575de82290852b2823282"
+   "bytes": 3166859,
+   "sha256": "0f00478cb5f84b92fcdb060d2f7c8a9534df5f6d5c0d8c67c488316b7e6d7389"
   }
  ],
  "dataContract": "board-framy/data-contract@1",
