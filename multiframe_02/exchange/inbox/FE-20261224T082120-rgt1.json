@@ -1,0 +1,16 @@
+{
+ "entry": "FE-20261224T082120-rgt1",
+ "comment": "Test of the rights: no right on the December custom forecast",
+ "rows": [
+  {
+   "store": "ATH",
+   "family": "HOME",
+   "month": "202612",
+   "scenario": "FC_CUSTOM",
+   "salesLC": 11000,
+   "units": 2122,
+   "costLC": 7189,
+   "salesRead": 10990
+  }
+ ]
+}

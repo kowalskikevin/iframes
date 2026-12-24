@@ -1,0 +1,16 @@
+{
+ "entry": "FE-20261224T082119-lck1",
+ "comment": "Test of the rights: March 2027 budget is closed",
+ "rows": [
+  {
+   "store": "ATH",
+   "family": "HOME",
+   "month": "202703",
+   "scenario": "BU",
+   "salesLC": 11000,
+   "units": 2122,
+   "costLC": 7189,
+   "salesRead": 10990
+  }
+ ]
+}

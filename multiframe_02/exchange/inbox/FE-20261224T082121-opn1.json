@@ -1,0 +1,16 @@
+{
+ "entry": "FE-20261224T082121-opn1",
+ "comment": "Test of the rights: open month, same value",
+ "rows": [
+  {
+   "store": "ATH",
+   "family": "HOME",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 10964,
+   "units": 2122,
+   "costLC": 7189,
+   "salesRead": 10964
+  }
+ ]
+}
