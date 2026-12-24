@@ -1,0 +1,86 @@
+{
+ "entry": "FE-20261224T083410-l5c6",
+ "comment": "Abidjan Plateau, Feb 2027, Budget, -10000 EUR, Parce que ",
+ "rows": [
+  {
+   "store": "ABJ",
+   "family": "HOME",
+   "month": "202702",
+   "scenario": "BU",
+   "salesRead": 14586074.78,
+   "salesLC": 12727092.64,
+   "units": 7048,
+   "costLC": 8470727.16
+  },
+  {
+   "store": "ABJ",
+   "family": "LESS",
+   "month": "202702",
+   "scenario": "BU",
+   "salesRead": 9223252.76,
+   "salesLC": 8047777.82,
+   "units": 4966,
+   "costLC": 5539195.65
+  },
+  {
+   "store": "ABJ",
+   "family": "PAP",
+   "month": "202702",
+   "scenario": "BU",
+   "salesRead": 5481421.07,
+   "salesLC": 4782826.87,
+   "units": 5523,
+   "costLC": 3512177.56
+  },
+  {
+   "store": "ABJ",
+   "family": "SKIN",
+   "month": "202702",
+   "scenario": "BU",
+   "salesRead": 6379908.53,
+   "salesLC": 5567177.81,
+   "units": 4225,
+   "costLC": 3322845.28
+  },
+  {
+   "store": "ABJ",
+   "family": "HAIR",
+   "month": "202702",
+   "scenario": "BU",
+   "salesRead": 4598721.92,
+   "salesLC": 4012952.32,
+   "units": 3350,
+   "costLC": 2532402.3
+  },
+  {
+   "store": "ABJ",
+   "family": "DEO",
+   "month": "202702",
+   "scenario": "BU",
+   "salesRead": 4792441.84,
+   "salesLC": 4181745.87,
+   "units": 3525,
+   "costLC": 2601059.49
+  },
+  {
+   "store": "ABJ",
+   "family": "BAIN",
+   "month": "202702",
+   "scenario": "BU",
+   "salesRead": 4409057.83,
+   "salesLC": 3846902.68,
+   "units": 3605,
+   "costLC": 2533534.97
+  },
+  {
+   "store": "ABJ",
+   "family": "RAS",
+   "month": "202702",
+   "scenario": "BU",
+   "salesRead": 2004737.28,
+   "salesLC": 1749570.01,
+   "units": 1311,
+   "costLC": 1066419.44
+  }
+ ]
+}
