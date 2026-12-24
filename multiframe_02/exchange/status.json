@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-12-24T07:04:10Z",
+ "updatedAt": "2026-12-24T07:11:00Z",
  "entries": [
+  {
+   "entry": "FE-20261224T070705-dup2",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51533131999",
+   "user": "kowalskikevin",
+   "commit": "86a04e2a0dd99978bb3ab8754ca937b88142af76",
+   "enteredAt": "2026-12-24 07:09:07",
+   "comment": "Test: same cells, old value, must be refused",
+   "status": "Refused: changed in Board since it was read",
+   "loadedAt": "",
+   "rowsSent": "8",
+   "rowsLoaded": "0"
+  },
+  {
+   "entry": "FE-20261224T070704-dup1",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51533131999",
+   "user": "kowalskikevin",
+   "commit": "86a04e2a0dd99978bb3ab8754ca937b88142af76",
+   "enteredAt": "2026-12-24 07:09:07",
+   "comment": "Test: Abu Dhabi, Dec 2026, Budget, +100 EUR",
+   "status": "Loaded",
+   "loadedAt": "24/12/2026 08:10:35",
+   "rowsSent": "8",
+   "rowsLoaded": "8"
+  },
+  {
+   "entry": "FE-20261224T070703-zero",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51533131999",
+   "user": "kowalskikevin",
+   "commit": "86a04e2a0dd99978bb3ab8754ca937b88142af76",
+   "enteredAt": "2026-12-24 07:09:07",
+   "comment": "Test: one family set to zero",
+   "status": "Loaded",
+   "loadedAt": "24/12/2026 08:10:21",
+   "rowsSent": "1",
+   "rowsLoaded": "1"
+  },
+  {
+   "entry": "FE-20261224T070702-stal",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51533131999",
+   "user": "kowalskikevin",
+   "commit": "86a04e2a0dd99978bb3ab8754ca937b88142af76",
+   "enteredAt": "2026-12-24 07:09:07",
+   "comment": "Test: value read too early, must be refused",
+   "status": "Refused: changed in Board since it was read",
+   "loadedAt": "",
+   "rowsSent": "8",
+   "rowsLoaded": "0"
+  },
+  {
+   "entry": "FE-20261224T070701-aarh",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51533131999",
+   "user": "kowalskikevin",
+   "commit": "86a04e2a0dd99978bb3ab8754ca937b88142af76",
+   "enteredAt": "2026-12-24 07:09:07",
+   "comment": "Aarhus, Jan 2027, Budget back to 219 854 EUR",
+   "status": "Loaded",
+   "loadedAt": "24/12/2026 08:09:53",
+   "rowsSent": "7",
+   "rowsLoaded": "7"
+  },
   {
    "entry": "FE-20261223T222200-e012",
    "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51451339719",
@@ -965,10 +1025,10 @@
    "rowsLoaded": "7"
   }
  ],
- "liveAt": "2026-12-24T07:04:09Z",
+ "liveAt": "2026-12-24T07:10:59Z",
  "quota": {
   "day": "2026-12-24",
-  "calls": 3,
+  "calls": 21,
   "limit": 480
  }
 }
