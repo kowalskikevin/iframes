@@ -1,8 +1,10 @@
-# Board Framy, multiframe_02 (frame 0.27.0, Board host mode)
+# Board Framy, multiframe_02 (frame opened from Board)
+
+Active versions: `app/0.27.0-v3/` (reference) and `app/0.28.0-xmas/` (Christmas theme, add `theme=xmas`). See the README at the root for the exchange with Board.
 
 One web frame, 42 screens, opened from Board Web Viewers. **All data is fictitious**: it has no link with the results, sites or organisation of any company.
 
-URL: `https://kowalskikevin.github.io/iframes/multiframe_02/app/0.27.0/index.html?host=board&lang=en&group=fin&month=Nov.26`
+URL: `https://kowalskikevin.github.io/iframes/multiframe_02/app/0.27.0-v3/index.html?host=board&lang=en&views=pnl,balance,costs&month=Nov.26`
 
 | Parameter | Values |
 |---|---|
