@@ -1,0 +1,86 @@
+{
+ "entry": "FE-20261224T071402-rst2",
+ "comment": "Test undone: Abu Dhabi back to its starting value",
+ "rows": [
+  {
+   "store": "AUH",
+   "family": "HOME",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 69258,
+   "units": 2642,
+   "costLC": 47247,
+   "salesRead": 69363.4
+  },
+  {
+   "store": "AUH",
+   "family": "LESS",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 48333,
+   "units": 2020,
+   "costLC": 32987,
+   "salesRead": 48405.97
+  },
+  {
+   "store": "AUH",
+   "family": "PAP",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 27191,
+   "units": 2244,
+   "costLC": 20203,
+   "salesRead": 27231.54
+  },
+  {
+   "store": "AUH",
+   "family": "SKIN",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 35662,
+   "units": 1866,
+   "costLC": 21715,
+   "salesRead": 35718.75
+  },
+  {
+   "store": "AUH",
+   "family": "HAIR",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 26300,
+   "units": 1579,
+   "costLC": 17120,
+   "salesRead": 26340.54
+  },
+  {
+   "store": "AUH",
+   "family": "DEO",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 24882,
+   "units": 1470,
+   "costLC": 16258,
+   "salesRead": 24918.48
+  },
+  {
+   "store": "AUH",
+   "family": "BAIN",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 20832,
+   "units": 1390,
+   "costLC": 14451,
+   "salesRead": 20864.43
+  },
+  {
+   "store": "AUH",
+   "family": "RAS",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 12615,
+   "units": 646,
+   "costLC": 8000,
+   "salesRead": 12635.27
+  }
+ ]
+}

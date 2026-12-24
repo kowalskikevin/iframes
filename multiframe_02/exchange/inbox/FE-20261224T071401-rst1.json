@@ -1,0 +1,16 @@
+{
+ "entry": "FE-20261224T071401-rst1",
+ "comment": "Test undone: Abidjan back to its starting value",
+ "rows": [
+  {
+   "store": "ABJ",
+   "family": "HOME",
+   "month": "202612",
+   "scenario": "BU",
+   "salesLC": 4984482,
+   "units": 2755,
+   "costLC": 3275808,
+   "salesRead": 0
+  }
+ ]
+}

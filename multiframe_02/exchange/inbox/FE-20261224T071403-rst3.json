@@ -1,0 +1,86 @@
+{
+ "entry": "FE-20261224T071403-rst3",
+ "comment": "Test undone: Athina back to its starting value",
+ "rows": [
+  {
+   "store": "ATH",
+   "family": "HOME",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 10985,
+   "salesLC": 10964,
+   "units": 2122,
+   "costLC": 7189
+  },
+  {
+   "store": "ATH",
+   "family": "LESS",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 9038,
+   "salesLC": 9020,
+   "units": 1884,
+   "costLC": 6286
+  },
+  {
+   "store": "ATH",
+   "family": "PAP",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 5425,
+   "salesLC": 5414,
+   "units": 2160,
+   "costLC": 4062
+  },
+  {
+   "store": "ATH",
+   "family": "SKIN",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 8366,
+   "salesLC": 8350,
+   "units": 2184,
+   "costLC": 5263
+  },
+  {
+   "store": "ATH",
+   "family": "HAIR",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 5439,
+   "salesLC": 5428,
+   "units": 1637,
+   "costLC": 3568
+  },
+  {
+   "store": "ATH",
+   "family": "DEO",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 4737,
+   "salesLC": 4728,
+   "units": 1378,
+   "costLC": 3058
+  },
+  {
+   "store": "ATH",
+   "family": "BAIN",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 4900,
+   "salesLC": 4890,
+   "units": 1629,
+   "costLC": 3315
+  },
+  {
+   "store": "ATH",
+   "family": "RAS",
+   "month": "202612",
+   "scenario": "BU",
+   "salesRead": 2244,
+   "salesLC": 2240,
+   "units": 586,
+   "costLC": 1425
+  }
+ ]
+}
