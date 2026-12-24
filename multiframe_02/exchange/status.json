@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-24T08:20:34Z",
+ "updatedAt": "2026-12-24T08:23:05Z",
  "entries": [
+  {
+   "entry": "FE-20261224T082121-opn1",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51544683527",
+   "user": "kowalskikevin",
+   "commit": "58be57316a80c2a72437936440e5ef2920ae84a8",
+   "enteredAt": "2026-12-24 08:21:49",
+   "comment": "Test of the rights: open month, same value",
+   "status": "Loaded",
+   "loadedAt": "24/12/2026 09:22:56",
+   "rowsSent": "1",
+   "rowsLoaded": "1"
+  },
+  {
+   "entry": "FE-20261224T082120-rgt1",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51544683527",
+   "user": "kowalskikevin",
+   "commit": "58be57316a80c2a72437936440e5ef2920ae84a8",
+   "enteredAt": "2026-12-24 08:21:49",
+   "comment": "Test of the rights: no right on the December custom forecast",
+   "status": "Refused: no entry right for this user",
+   "loadedAt": "",
+   "rowsSent": "1",
+   "rowsLoaded": "0"
+  },
+  {
+   "entry": "FE-20261224T082119-lck1",
+   "runUrl": "https://github.com/kowalskikevin/iframes/actions/runs/51544683527",
+   "user": "kowalskikevin",
+   "commit": "58be57316a80c2a72437936440e5ef2920ae84a8",
+   "enteredAt": "2026-12-24 08:21:49",
+   "comment": "Test of the rights: March 2027 budget is closed",
+   "status": "Refused: closed month or version, or unknown store",
+   "loadedAt": "",
+   "rowsSent": "1",
+   "rowsLoaded": "0"
+  },
   {
    "entry": "BE-24122026-092015",
    "user": "Board user",
@@ -1094,10 +1130,10 @@
    "rowsLoaded": "7"
   }
  ],
- "liveAt": "2026-12-24T08:20:33Z",
+ "liveAt": "2026-12-24T08:23:04Z",
  "quota": {
   "day": "2026-12-24",
-  "calls": 42,
+  "calls": 55,
   "limit": 480
  }
 }
