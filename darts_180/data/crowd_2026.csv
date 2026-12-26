@@ -1,0 +1,73 @@
+Month,Omen,OmenName,Value
+202601,O1,Pints sold,1180
+202602,O1,Pints sold,1420
+202603,O1,Pints sold,1610
+202604,O1,Pints sold,1890
+202605,O1,Pints sold,2050
+202606,O1,Pints sold,2380
+202607,O1,Pints sold,2540
+202608,O1,Pints sold,2790
+202609,O1,Pints sold,3120
+202610,O1,Pints sold,3260
+202611,O1,Pints sold,3590
+202612,O1,Pints sold,3880
+202601,O2,Pies eaten,610
+202602,O2,Pies eaten,540
+202603,O2,Pies eaten,720
+202604,O2,Pies eaten,580
+202605,O2,Pies eaten,690
+202606,O2,Pies eaten,530
+202607,O2,Pies eaten,640
+202608,O2,Pies eaten,750
+202609,O2,Pies eaten,560
+202610,O2,Pies eaten,700
+202611,O2,Pies eaten,590
+202612,O2,Pies eaten,660
+202601,O3,Fancy dress outfits,66
+202602,O3,Fancy dress outfits,31
+202603,O3,Fancy dress outfits,52
+202604,O3,Fancy dress outfits,37
+202605,O3,Fancy dress outfits,24
+202606,O3,Fancy dress outfits,29
+202607,O3,Fancy dress outfits,69
+202608,O3,Fancy dress outfits,55
+202609,O3,Fancy dress outfits,98
+202610,O3,Fancy dress outfits,40
+202611,O3,Fancy dress outfits,33
+202612,O3,Fancy dress outfits,22
+202601,O4,Walk-on song tempo,128
+202602,O4,Walk-on song tempo,104
+202603,O4,Walk-on song tempo,141
+202604,O4,Walk-on song tempo,118
+202605,O4,Walk-on song tempo,96
+202606,O4,Walk-on song tempo,133
+202607,O4,Walk-on song tempo,109
+202608,O4,Walk-on song tempo,146
+202609,O4,Walk-on song tempo,122
+202610,O4,Walk-on song tempo,101
+202611,O4,Walk-on song tempo,137
+202612,O4,Walk-on song tempo,115
+202601,O5,Coffees at closing,310
+202602,O5,Coffees at closing,355
+202603,O5,Coffees at closing,290
+202604,O5,Coffees at closing,340
+202605,O5,Coffees at closing,300
+202606,O5,Coffees at closing,365
+202607,O5,Coffees at closing,320
+202608,O5,Coffees at closing,285
+202609,O5,Coffees at closing,350
+202610,O5,Coffees at closing,305
+202611,O5,Coffees at closing,330
+202612,O5,Coffees at closing,360
+202601,O6,Review rounds,2
+202602,O6,Review rounds,4
+202603,O6,Review rounds,1
+202604,O6,Review rounds,5
+202605,O6,Review rounds,3
+202606,O6,Review rounds,2
+202607,O6,Review rounds,5
+202608,O6,Review rounds,1
+202609,O6,Review rounds,4
+202610,O6,Review rounds,3
+202611,O6,Review rounds,5
+202612,O6,Review rounds,2
