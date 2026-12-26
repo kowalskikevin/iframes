@@ -1,0 +1,22 @@
+Target,TargetName,Band,Points
+T20,Treble 20,B1,0
+T20,Treble 20,B2,5
+T20,Treble 20,B3,20
+T20,Treble 20,B4,60
+T20,Treble 20,B5,20
+T20,Treble 20,B6,1
+T20,Treble 20,B7,0
+T19,Treble 19,B1,0
+T19,Treble 19,B2,3
+T19,Treble 19,B3,19
+T19,Treble 19,B4,57
+T19,Treble 19,B5,19
+T19,Treble 19,B6,7
+T19,Treble 19,B7,0
+D12,Double 12,B1,0
+D12,Double 12,B2,9
+D12,Double 12,B3,12
+D12,Double 12,B4,24
+D12,Double 12,B5,12
+D12,Double 12,B6,5
+D12,Double 12,B7,0

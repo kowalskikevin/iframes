@@ -1,0 +1,441 @@
+Month,Player,Site,SiteName,Line
+202602,P01,B1,Net Punt Value,95.3
+202603,P01,B1,Net Punt Value,96.1
+202604,P01,B1,Net Punt Value,96.4
+202605,P01,B1,Net Punt Value,97.1
+202606,P01,B1,Net Punt Value,97.3
+202607,P01,B1,Net Punt Value,97.6
+202608,P01,B1,Net Punt Value,97.7
+202609,P01,B1,Net Punt Value,98.1
+202610,P01,B1,Net Punt Value,98.5
+202611,P01,B1,Net Punt Value,99
+202612,P01,B1,Net Punt Value,99.2
+202602,P02,B1,Net Punt Value,99.2
+202603,P02,B1,Net Punt Value,99.2
+202604,P02,B1,Net Punt Value,99.1
+202605,P02,B1,Net Punt Value,99
+202606,P02,B1,Net Punt Value,98.9
+202607,P02,B1,Net Punt Value,98.5
+202608,P02,B1,Net Punt Value,98.4
+202609,P02,B1,Net Punt Value,98
+202610,P02,B1,Net Punt Value,97.8
+202611,P02,B1,Net Punt Value,97.3
+202612,P02,B1,Net Punt Value,97.1
+202602,P03,B1,Net Punt Value,96.8
+202603,P03,B1,Net Punt Value,97.6
+202604,P03,B1,Net Punt Value,97.2
+202605,P03,B1,Net Punt Value,97.9
+202606,P03,B1,Net Punt Value,97.7
+202607,P03,B1,Net Punt Value,97.8
+202608,P03,B1,Net Punt Value,97.9
+202609,P03,B1,Net Punt Value,97.5
+202610,P03,B1,Net Punt Value,98
+202611,P03,B1,Net Punt Value,97.5
+202612,P03,B1,Net Punt Value,98.3
+202602,P04,B1,Net Punt Value,97.1
+202603,P04,B1,Net Punt Value,97.2
+202604,P04,B1,Net Punt Value,97.5
+202605,P04,B1,Net Punt Value,97.5
+202606,P04,B1,Net Punt Value,97.6
+202607,P04,B1,Net Punt Value,97.4
+202608,P04,B1,Net Punt Value,97.6
+202609,P04,B1,Net Punt Value,97.2
+202610,P04,B1,Net Punt Value,97.1
+202611,P04,B1,Net Punt Value,97.2
+202612,P04,B1,Net Punt Value,97.1
+202602,P05,B1,Net Punt Value,99
+202603,P05,B1,Net Punt Value,98.9
+202604,P05,B1,Net Punt Value,99
+202605,P05,B1,Net Punt Value,99
+202606,P05,B1,Net Punt Value,98.8
+202607,P05,B1,Net Punt Value,98.2
+202608,P05,B1,Net Punt Value,97.9
+202609,P05,B1,Net Punt Value,97.4
+202610,P05,B1,Net Punt Value,97.1
+202611,P05,B1,Net Punt Value,96.5
+202612,P05,B1,Net Punt Value,96.4
+202602,P06,B1,Net Punt Value,88.5
+202603,P06,B1,Net Punt Value,93.2
+202604,P06,B1,Net Punt Value,93.1
+202605,P06,B1,Net Punt Value,95.6
+202606,P06,B1,Net Punt Value,96
+202607,P06,B1,Net Punt Value,97.1
+202608,P06,B1,Net Punt Value,95.7
+202609,P06,B1,Net Punt Value,93
+202610,P06,B1,Net Punt Value,88.8
+202611,P06,B1,Net Punt Value,90.4
+202612,P06,B1,Net Punt Value,91.9
+202602,P07,B1,Net Punt Value,97.2
+202603,P07,B1,Net Punt Value,97.3
+202604,P07,B1,Net Punt Value,97.5
+202605,P07,B1,Net Punt Value,97.4
+202606,P07,B1,Net Punt Value,97.6
+202607,P07,B1,Net Punt Value,97.4
+202608,P07,B1,Net Punt Value,97.5
+202609,P07,B1,Net Punt Value,97.1
+202610,P07,B1,Net Punt Value,97.1
+202611,P07,B1,Net Punt Value,97.2
+202612,P07,B1,Net Punt Value,97.1
+202602,P08,B1,Net Punt Value,91.3
+202603,P08,B1,Net Punt Value,91.2
+202604,P08,B1,Net Punt Value,91.2
+202605,P08,B1,Net Punt Value,91.1
+202606,P08,B1,Net Punt Value,90.9
+202607,P08,B1,Net Punt Value,90.9
+202608,P08,B1,Net Punt Value,91
+202609,P08,B1,Net Punt Value,91
+202610,P08,B1,Net Punt Value,91
+202611,P08,B1,Net Punt Value,90.9
+202612,P08,B1,Net Punt Value,91
+202602,P01,B2,Accrual Odds,95.3
+202603,P01,B2,Accrual Odds,96.9
+202604,P01,B2,Accrual Odds,97.1
+202605,P01,B2,Accrual Odds,97.4
+202606,P01,B2,Accrual Odds,97.5
+202607,P01,B2,Accrual Odds,97.7
+202608,P01,B2,Accrual Odds,97.9
+202609,P01,B2,Accrual Odds,98.8
+202610,P01,B2,Accrual Odds,98.9
+202611,P01,B2,Accrual Odds,99.4
+202612,P01,B2,Accrual Odds,99.4
+202602,P02,B2,Accrual Odds,99.2
+202603,P02,B2,Accrual Odds,99.1
+202604,P02,B2,Accrual Odds,99
+202605,P02,B2,Accrual Odds,98.9
+202606,P02,B2,Accrual Odds,98.8
+202607,P02,B2,Accrual Odds,97.9
+202608,P02,B2,Accrual Odds,98.5
+202609,P02,B2,Accrual Odds,97.5
+202610,P02,B2,Accrual Odds,97.4
+202611,P02,B2,Accrual Odds,97.1
+202612,P02,B2,Accrual Odds,96.9
+202602,P03,B2,Accrual Odds,96.8
+202603,P03,B2,Accrual Odds,98.3
+202604,P03,B2,Accrual Odds,96.5
+202605,P03,B2,Accrual Odds,98.8
+202606,P03,B2,Accrual Odds,97.7
+202607,P03,B2,Accrual Odds,96.9
+202608,P03,B2,Accrual Odds,99.1
+202609,P03,B2,Accrual Odds,96.4
+202610,P03,B2,Accrual Odds,98.4
+202611,P03,B2,Accrual Odds,97.6
+202612,P03,B2,Accrual Odds,98.8
+202602,P04,B2,Accrual Odds,97.1
+202603,P04,B2,Accrual Odds,97.4
+202604,P04,B2,Accrual Odds,98.1
+202605,P04,B2,Accrual Odds,97
+202606,P04,B2,Accrual Odds,97.8
+202607,P04,B2,Accrual Odds,97.3
+202608,P04,B2,Accrual Odds,97.7
+202609,P04,B2,Accrual Odds,96.8
+202610,P04,B2,Accrual Odds,96.8
+202611,P04,B2,Accrual Odds,97.9
+202612,P04,B2,Accrual Odds,96.6
+202602,P05,B2,Accrual Odds,99
+202603,P05,B2,Accrual Odds,98.8
+202604,P05,B2,Accrual Odds,99.3
+202605,P05,B2,Accrual Odds,98.9
+202606,P05,B2,Accrual Odds,98.1
+202607,P05,B2,Accrual Odds,97.5
+202608,P05,B2,Accrual Odds,98
+202609,P05,B2,Accrual Odds,96.7
+202610,P05,B2,Accrual Odds,96.6
+202611,P05,B2,Accrual Odds,96.4
+202612,P05,B2,Accrual Odds,96.2
+202602,P06,B2,Accrual Odds,88.5
+202603,P06,B2,Accrual Odds,97.8
+202604,P06,B2,Accrual Odds,93.1
+202605,P06,B2,Accrual Odds,96
+202606,P06,B2,Accrual Odds,98.9
+202607,P06,B2,Accrual Odds,96.4
+202608,P06,B2,Accrual Odds,91.7
+202609,P06,B2,Accrual Odds,91
+202610,P06,B2,Accrual Odds,83.7
+202611,P06,B2,Accrual Odds,96.6
+202612,P06,B2,Accrual Odds,95.3
+202602,P07,B2,Accrual Odds,97.2
+202603,P07,B2,Accrual Odds,97.4
+202604,P07,B2,Accrual Odds,97.8
+202605,P07,B2,Accrual Odds,97.1
+202606,P07,B2,Accrual Odds,97.8
+202607,P07,B2,Accrual Odds,97.2
+202608,P07,B2,Accrual Odds,97.5
+202609,P07,B2,Accrual Odds,96.7
+202610,P07,B2,Accrual Odds,97
+202611,P07,B2,Accrual Odds,98
+202612,P07,B2,Accrual Odds,96.3
+202602,P08,B2,Accrual Odds,91.3
+202603,P08,B2,Accrual Odds,91.2
+202604,P08,B2,Accrual Odds,91.2
+202605,P08,B2,Accrual Odds,90.8
+202606,P08,B2,Accrual Odds,90.8
+202607,P08,B2,Accrual Odds,91
+202608,P08,B2,Accrual Odds,91.2
+202609,P08,B2,Accrual Odds,90.9
+202610,P08,B2,Accrual Odds,90.9
+202611,P08,B2,Accrual Odds,91
+202612,P08,B2,Accrual Odds,91.1
+202602,P01,B3,Slow and Steady Stakes,95.3
+202603,P01,B3,Slow and Steady Stakes,96.1
+202604,P01,B3,Slow and Steady Stakes,96.4
+202605,P01,B3,Slow and Steady Stakes,96.7
+202606,P01,B3,Slow and Steady Stakes,96.8
+202607,P01,B3,Slow and Steady Stakes,97
+202608,P01,B3,Slow and Steady Stakes,97.1
+202609,P01,B3,Slow and Steady Stakes,97.3
+202610,P01,B3,Slow and Steady Stakes,97.5
+202611,P01,B3,Slow and Steady Stakes,97.7
+202612,P01,B3,Slow and Steady Stakes,97.8
+202602,P02,B3,Slow and Steady Stakes,99.2
+202603,P02,B3,Slow and Steady Stakes,99.2
+202604,P02,B3,Slow and Steady Stakes,99.1
+202605,P02,B3,Slow and Steady Stakes,99
+202606,P02,B3,Slow and Steady Stakes,99
+202607,P02,B3,Slow and Steady Stakes,98.8
+202608,P02,B3,Slow and Steady Stakes,98.8
+202609,P02,B3,Slow and Steady Stakes,98.6
+202610,P02,B3,Slow and Steady Stakes,98.5
+202611,P02,B3,Slow and Steady Stakes,98.3
+202612,P02,B3,Slow and Steady Stakes,98.2
+202602,P03,B3,Slow and Steady Stakes,96.8
+202603,P03,B3,Slow and Steady Stakes,97.6
+202604,P03,B3,Slow and Steady Stakes,97.2
+202605,P03,B3,Slow and Steady Stakes,97.6
+202606,P03,B3,Slow and Steady Stakes,97.6
+202607,P03,B3,Slow and Steady Stakes,97.5
+202608,P03,B3,Slow and Steady Stakes,97.7
+202609,P03,B3,Slow and Steady Stakes,97.6
+202610,P03,B3,Slow and Steady Stakes,97.7
+202611,P03,B3,Slow and Steady Stakes,97.6
+202612,P03,B3,Slow and Steady Stakes,97.8
+202602,P04,B3,Slow and Steady Stakes,97.1
+202603,P04,B3,Slow and Steady Stakes,97.2
+202604,P04,B3,Slow and Steady Stakes,97.5
+202605,P04,B3,Slow and Steady Stakes,97.4
+202606,P04,B3,Slow and Steady Stakes,97.5
+202607,P04,B3,Slow and Steady Stakes,97.4
+202608,P04,B3,Slow and Steady Stakes,97.5
+202609,P04,B3,Slow and Steady Stakes,97.4
+202610,P04,B3,Slow and Steady Stakes,97.3
+202611,P04,B3,Slow and Steady Stakes,97.4
+202612,P04,B3,Slow and Steady Stakes,97.3
+202602,P05,B3,Slow and Steady Stakes,99
+202603,P05,B3,Slow and Steady Stakes,98.9
+202604,P05,B3,Slow and Steady Stakes,99
+202605,P05,B3,Slow and Steady Stakes,99
+202606,P05,B3,Slow and Steady Stakes,98.8
+202607,P05,B3,Slow and Steady Stakes,98.6
+202608,P05,B3,Slow and Steady Stakes,98.5
+202609,P05,B3,Slow and Steady Stakes,98.3
+202610,P05,B3,Slow and Steady Stakes,98.1
+202611,P05,B3,Slow and Steady Stakes,97.9
+202612,P05,B3,Slow and Steady Stakes,97.8
+202602,P06,B3,Slow and Steady Stakes,88.5
+202603,P06,B3,Slow and Steady Stakes,93.2
+202604,P06,B3,Slow and Steady Stakes,93.1
+202605,P06,B3,Slow and Steady Stakes,93.8
+202606,P06,B3,Slow and Steady Stakes,94.9
+202607,P06,B3,Slow and Steady Stakes,95.1
+202608,P06,B3,Slow and Steady Stakes,94.6
+202609,P06,B3,Slow and Steady Stakes,94.2
+202610,P06,B3,Slow and Steady Stakes,93
+202611,P06,B3,Slow and Steady Stakes,93.4
+202612,P06,B3,Slow and Steady Stakes,93.5
+202602,P07,B3,Slow and Steady Stakes,97.2
+202603,P07,B3,Slow and Steady Stakes,97.3
+202604,P07,B3,Slow and Steady Stakes,97.5
+202605,P07,B3,Slow and Steady Stakes,97.4
+202606,P07,B3,Slow and Steady Stakes,97.5
+202607,P07,B3,Slow and Steady Stakes,97.4
+202608,P07,B3,Slow and Steady Stakes,97.4
+202609,P07,B3,Slow and Steady Stakes,97.3
+202610,P07,B3,Slow and Steady Stakes,97.3
+202611,P07,B3,Slow and Steady Stakes,97.4
+202612,P07,B3,Slow and Steady Stakes,97.3
+202602,P08,B3,Slow and Steady Stakes,91.3
+202603,P08,B3,Slow and Steady Stakes,91.2
+202604,P08,B3,Slow and Steady Stakes,91.2
+202605,P08,B3,Slow and Steady Stakes,91.1
+202606,P08,B3,Slow and Steady Stakes,91
+202607,P08,B3,Slow and Steady Stakes,91
+202608,P08,B3,Slow and Steady Stakes,91.1
+202609,P08,B3,Slow and Steady Stakes,91
+202610,P08,B3,Slow and Steady Stakes,91
+202611,P08,B3,Slow and Steady Stakes,91
+202612,P08,B3,Slow and Steady Stakes,91
+202602,P01,B4,Hot Take Wagers,95.3
+202603,P01,B4,Hot Take Wagers,98.4
+202604,P01,B4,Hot Take Wagers,97.2
+202605,P01,B4,Hot Take Wagers,97.8
+202606,P01,B4,Hot Take Wagers,97.5
+202607,P01,B4,Hot Take Wagers,98
+202608,P01,B4,Hot Take Wagers,98
+202609,P01,B4,Hot Take Wagers,99.7
+202610,P01,B4,Hot Take Wagers,99
+202611,P01,B4,Hot Take Wagers,99.9
+202612,P01,B4,Hot Take Wagers,99.3
+202602,P02,B4,Hot Take Wagers,99.2
+202603,P02,B4,Hot Take Wagers,98.9
+202604,P02,B4,Hot Take Wagers,98.9
+202605,P02,B4,Hot Take Wagers,98.7
+202606,P02,B4,Hot Take Wagers,98.7
+202607,P02,B4,Hot Take Wagers,97.1
+202608,P02,B4,Hot Take Wagers,99
+202609,P02,B4,Hot Take Wagers,96.6
+202610,P02,B4,Hot Take Wagers,97.3
+202611,P02,B4,Hot Take Wagers,96.8
+202612,P02,B4,Hot Take Wagers,96.7
+202602,P03,B4,Hot Take Wagers,96.8
+202603,P03,B4,Hot Take Wagers,99.8
+202604,P03,B4,Hot Take Wagers,94.7
+202605,P03,B4,Hot Take Wagers,99.9
+202606,P03,B4,Hot Take Wagers,96.6
+202607,P03,B4,Hot Take Wagers,96.1
+202608,P03,B4,Hot Take Wagers,99.9
+202609,P03,B4,Hot Take Wagers,93.8
+202610,P03,B4,Hot Take Wagers,99.9
+202611,P03,B4,Hot Take Wagers,96.7
+202612,P03,B4,Hot Take Wagers,99.9
+202602,P04,B4,Hot Take Wagers,97.1
+202603,P04,B4,Hot Take Wagers,97.6
+202604,P04,B4,Hot Take Wagers,98.8
+202605,P04,B4,Hot Take Wagers,95.9
+202606,P04,B4,Hot Take Wagers,98.6
+202607,P04,B4,Hot Take Wagers,96.7
+202608,P04,B4,Hot Take Wagers,98.1
+202609,P04,B4,Hot Take Wagers,95.9
+202610,P04,B4,Hot Take Wagers,96.8
+202611,P04,B4,Hot Take Wagers,99.1
+202612,P04,B4,Hot Take Wagers,95.3
+202602,P05,B4,Hot Take Wagers,99
+202603,P05,B4,Hot Take Wagers,98.6
+202604,P05,B4,Hot Take Wagers,99.8
+202605,P05,B4,Hot Take Wagers,98.4
+202606,P05,B4,Hot Take Wagers,97.4
+202607,P05,B4,Hot Take Wagers,96.9
+202608,P05,B4,Hot Take Wagers,98.4
+202609,P05,B4,Hot Take Wagers,95.4
+202610,P05,B4,Hot Take Wagers,96.5
+202611,P05,B4,Hot Take Wagers,96.2
+202612,P05,B4,Hot Take Wagers,96.1
+202602,P06,B4,Hot Take Wagers,88.5
+202603,P06,B4,Hot Take Wagers,99.9
+202604,P06,B4,Hot Take Wagers,88.3
+202605,P06,B4,Hot Take Wagers,99
+202606,P06,B4,Hot Take Wagers,99.9
+202607,P06,B4,Hot Take Wagers,93.8
+202608,P06,B4,Hot Take Wagers,87.1
+202609,P06,B4,Hot Take Wagers,90.3
+202610,P06,B4,Hot Take Wagers,76.4
+202611,P06,B4,Hot Take Wagers,99.9
+202612,P06,B4,Hot Take Wagers,94.1
+202602,P07,B4,Hot Take Wagers,97.2
+202603,P07,B4,Hot Take Wagers,97.5
+202604,P07,B4,Hot Take Wagers,98.2
+202605,P07,B4,Hot Take Wagers,96.5
+202606,P07,B4,Hot Take Wagers,98.6
+202607,P07,B4,Hot Take Wagers,96.7
+202608,P07,B4,Hot Take Wagers,97.7
+202609,P07,B4,Hot Take Wagers,96
+202610,P07,B4,Hot Take Wagers,97.2
+202611,P07,B4,Hot Take Wagers,99
+202612,P07,B4,Hot Take Wagers,94.5
+202602,P08,B4,Hot Take Wagers,91.3
+202603,P08,B4,Hot Take Wagers,91
+202604,P08,B4,Hot Take Wagers,91.2
+202605,P08,B4,Hot Take Wagers,90.5
+202606,P08,B4,Hot Take Wagers,90.7
+202607,P08,B4,Hot Take Wagers,91.2
+202608,P08,B4,Hot Take Wagers,91.4
+202609,P08,B4,Hot Take Wagers,90.6
+202610,P08,B4,Hot Take Wagers,91
+202611,P08,B4,Hot Take Wagers,91
+202612,P08,B4,Hot Take Wagers,91.3
+202602,P01,B5,Me Too Bets,94.8
+202603,P01,B5,Me Too Bets,95.6
+202604,P01,B5,Me Too Bets,95.9
+202605,P01,B5,Me Too Bets,96.6
+202606,P01,B5,Me Too Bets,96.8
+202607,P01,B5,Me Too Bets,97.1
+202608,P01,B5,Me Too Bets,97.2
+202609,P01,B5,Me Too Bets,97.6
+202610,P01,B5,Me Too Bets,98
+202611,P01,B5,Me Too Bets,98.5
+202612,P01,B5,Me Too Bets,98.7
+202602,P02,B5,Me Too Bets,98.7
+202603,P02,B5,Me Too Bets,98.7
+202604,P02,B5,Me Too Bets,98.6
+202605,P02,B5,Me Too Bets,98.5
+202606,P02,B5,Me Too Bets,98.4
+202607,P02,B5,Me Too Bets,98
+202608,P02,B5,Me Too Bets,97.9
+202609,P02,B5,Me Too Bets,97.5
+202610,P02,B5,Me Too Bets,97.3
+202611,P02,B5,Me Too Bets,96.8
+202612,P02,B5,Me Too Bets,96.6
+202602,P03,B5,Me Too Bets,96.3
+202603,P03,B5,Me Too Bets,97.1
+202604,P03,B5,Me Too Bets,96.7
+202605,P03,B5,Me Too Bets,97.4
+202606,P03,B5,Me Too Bets,97.2
+202607,P03,B5,Me Too Bets,97.3
+202608,P03,B5,Me Too Bets,97.4
+202609,P03,B5,Me Too Bets,97
+202610,P03,B5,Me Too Bets,97.5
+202611,P03,B5,Me Too Bets,97
+202612,P03,B5,Me Too Bets,97.8
+202602,P04,B5,Me Too Bets,96.6
+202603,P04,B5,Me Too Bets,96.7
+202604,P04,B5,Me Too Bets,97
+202605,P04,B5,Me Too Bets,97
+202606,P04,B5,Me Too Bets,97.1
+202607,P04,B5,Me Too Bets,96.9
+202608,P04,B5,Me Too Bets,97.1
+202609,P04,B5,Me Too Bets,96.7
+202610,P04,B5,Me Too Bets,96.6
+202611,P04,B5,Me Too Bets,96.7
+202612,P04,B5,Me Too Bets,96.6
+202602,P05,B5,Me Too Bets,98.5
+202603,P05,B5,Me Too Bets,98.4
+202604,P05,B5,Me Too Bets,98.5
+202605,P05,B5,Me Too Bets,98.5
+202606,P05,B5,Me Too Bets,98.3
+202607,P05,B5,Me Too Bets,97.7
+202608,P05,B5,Me Too Bets,97.4
+202609,P05,B5,Me Too Bets,96.9
+202610,P05,B5,Me Too Bets,96.6
+202611,P05,B5,Me Too Bets,96
+202612,P05,B5,Me Too Bets,95.9
+202602,P06,B5,Me Too Bets,88
+202603,P06,B5,Me Too Bets,92.7
+202604,P06,B5,Me Too Bets,92.6
+202605,P06,B5,Me Too Bets,95.1
+202606,P06,B5,Me Too Bets,95.5
+202607,P06,B5,Me Too Bets,96.6
+202608,P06,B5,Me Too Bets,95.2
+202609,P06,B5,Me Too Bets,92.5
+202610,P06,B5,Me Too Bets,88.3
+202611,P06,B5,Me Too Bets,89.9
+202612,P06,B5,Me Too Bets,91.4
+202602,P07,B5,Me Too Bets,96.7
+202603,P07,B5,Me Too Bets,96.8
+202604,P07,B5,Me Too Bets,97
+202605,P07,B5,Me Too Bets,96.9
+202606,P07,B5,Me Too Bets,97.1
+202607,P07,B5,Me Too Bets,96.9
+202608,P07,B5,Me Too Bets,97
+202609,P07,B5,Me Too Bets,96.6
+202610,P07,B5,Me Too Bets,96.6
+202611,P07,B5,Me Too Bets,96.7
+202612,P07,B5,Me Too Bets,96.6
+202602,P08,B5,Me Too Bets,90.8
+202603,P08,B5,Me Too Bets,90.7
+202604,P08,B5,Me Too Bets,90.7
+202605,P08,B5,Me Too Bets,90.6
+202606,P08,B5,Me Too Bets,90.4
+202607,P08,B5,Me Too Bets,90.4
+202608,P08,B5,Me Too Bets,90.5
+202609,P08,B5,Me Too Bets,90.5
+202610,P08,B5,Me Too Bets,90.5
+202611,P08,B5,Me Too Bets,90.4
+202612,P08,B5,Me Too Bets,90.5
